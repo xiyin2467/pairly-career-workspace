@@ -1,0 +1,9 @@
+{
+  "tool": "memory_recall",
+  "args": {
+    "query": "[虚构测试 Pairly-Scenario-B-20261214，林知夏不是账户持有者；禁止视为本人履历。] 访谈 12 名管理员，设计权限申请和审批流程。",
+    "limit": 10,
+    "detailed": true,
+    "sort_by": "relevance"
+  }
+}

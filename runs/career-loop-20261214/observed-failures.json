@@ -1,0 +1,37 @@
+[
+  {
+    "stage": "首次验证",
+    "status": "unverifiable",
+    "reason": "The model reached its tool limit before it could finish checking the Recipe.",
+    "source": "training-current.json"
+  },
+  {
+    "stage": "终态任务显式复测",
+    "tool": "rsi_recipe_test",
+    "code": "invalid_state",
+    "message": "test within an active execution; create a child for a terminal run",
+    "source": "training-explicit-retest.request.json and tool error"
+  },
+  {
+    "stage": "未发布方法作为修订基底",
+    "tool": "rsi_execution_create",
+    "code": "invalid_state",
+    "message": "base Recipe has no available version",
+    "recovery": "以候选方法作为reference创建新执行，随后显式测试原候选版本"
+  },
+  {
+    "stage": "首次简历召回",
+    "status": "missed_required_facts",
+    "reason": "原始文档仍在索引，仅9条短记忆不含工单时长。",
+    "recovery": "从简历补充一条带限制说明的职业记忆，真实写入后重新召回命中2.8与1.9。"
+  },
+  {
+    "stage": "第五场候选方法复用评分",
+    "execution_id": "execution_5f6c2ef0278946089cfad8731c7777fd",
+    "code": "invalid_model_output",
+    "type": "ModelOutputError",
+    "status": "failed",
+    "source": "reuse-current.json",
+    "recovery": "将任务缩为非标准笔记中的事实、不确定信息与行动提取，单独学习与验证。"
+  }
+]

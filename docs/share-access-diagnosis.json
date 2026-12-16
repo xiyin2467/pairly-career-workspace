@@ -1,0 +1,32 @@
+{
+  "initialTokenResponse": 303,
+  "cookieSameSite": "Strict",
+  "crossSiteNavigation": [
+    {
+      "path": "/demo-b.html",
+      "hasAccess": true,
+      "status": 303
+    },
+    {
+      "path": "/demo-b.html",
+      "hasAccess": false,
+      "status": 401
+    },
+    {
+      "path": "/demo-b.html",
+      "hasAccess": false,
+      "status": 401
+    }
+  ],
+  "crossSiteDenied": true,
+  "demoVisible": false,
+  "storedCookie": [
+    {
+      "name": "pairly_access",
+      "sameSite": "Strict",
+      "httpOnly": true,
+      "secure": true
+    }
+  ],
+  "demoVisibleAfterReload": false
+}

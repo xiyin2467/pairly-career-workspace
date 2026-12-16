@@ -1,0 +1,63 @@
+{
+  "id": "execution_5f6c2ef0278946089cfad8731c7777fd",
+  "base_execution_id": null,
+  "status": "queued",
+  "stage": "queued",
+  "input_revision": 1,
+  "questions": [],
+  "answers": {},
+  "recipe_id": "recipe_9d5f94b928c44d96bb4ffe02b6609e6f",
+  "recipe_version_id": null,
+  "rubrics_version_id": null,
+  "test_results": [],
+  "result": null,
+  "error": null,
+  "created_at": 1797217866.7577019,
+  "updated_at": 1797217866.7577019,
+  "name": "首次学习",
+  "progress_percent": 0,
+  "evidence": [
+    {
+      "path": "context.md",
+      "locator": "material_c26d4be577b248688ca6479cc27dbf09/0",
+      "role": "context",
+      "sha256": "102f5bead0e5d54dfc714404e246202c36782357194d390516a22eaefc1960b4",
+      "size": 884
+    },
+    {
+      "path": "heldout-interview-05.json",
+      "locator": "material_c26d4be577b248688ca6479cc27dbf09/1",
+      "role": "input",
+      "sha256": "d3280478be4f13bf17111c87176b81052cd11ce4d68f7a641e0d052304fff34f",
+      "size": 1897
+    },
+    {
+      "path": "fictional-resume.md",
+      "locator": "material_c26d4be577b248688ca6479cc27dbf09/2",
+      "role": "reference",
+      "sha256": "400d920907779c221e915c1d295a98ff262e9d47c0b72732176a41fb6aaaaab5",
+      "size": 3102
+    },
+    {
+      "path": "accepted-heldout-review.json",
+      "locator": "material_c26d4be577b248688ca6479cc27dbf09/3",
+      "role": "artifact",
+      "sha256": "54a7e1fbc4479d39b0e9e060721bc9f75b7ab4b7b7e568f634b685f00b925495",
+      "size": 780
+    },
+    {
+      "path": "published-method.md",
+      "locator": "material_c26d4be577b248688ca6479cc27dbf09/4",
+      "role": "reference",
+      "sha256": "cbd45c4152bd318235fc4b3888e3eb8ca6e093a1e50a1c53c03fa385a23ef310",
+      "size": 8417
+    },
+    {
+      "path": "evaluation-requirements.md",
+      "locator": "material_c26d4be577b248688ca6479cc27dbf09/5",
+      "role": "feedback",
+      "sha256": "68687409ddd1b86f73a950990c53c312dd1c5ea9bcda3883c518ccafa2903061",
+      "size": 713
+    }
+  ]
+}

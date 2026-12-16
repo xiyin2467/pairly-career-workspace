@@ -1,0 +1,324 @@
+Skip to documentation
+AI Avatar
+Build
+Pricing
+Docs
+Blog
+Download
+Console
+Request early access
+Search documentation
+GET STARTED
+Start here
+Account & API key
+CONNECT YOUR AI
+Codex
+Claude Code
+Claude
+ChatGPT
+Other MCP clients
+MEMORY
+Memory guide
+Document options
+Connected apps
+RSI
+Overview
+Quickstart
+SDK API
+PLANS
+Plans & usage
+Docs / SDK API
+SDK PREVIEW
+RSI SDK API reference.
+
+Execution, Rubrics, Recipe, and Memory interfaces for TypeScript and Python.
+
+CoSens RSI SDK · cloud by default, local optional · Python from PyPI · TypeScript from SDK main
+Calling conventions
+
+RSIClient methods use snake_case in both languages and behave the same in cloud and local mode. TypeScript takes an object for create and test requests, a second options object for version archival and clarification, and a positional selector for version reads. Python uses keyword arguments after the object ID. In TypeScript every method is async.
+
+RSIClient() with no arguments is cloud mode: it reads COSENS_API_KEY (create one) and calls https://rsi.cosens.ai/api (or takes api_key and base_url; TypeScript { mode: 'cloud', api_key, base_url }), uploads only the files named in evidence (up to 10 MiB per request) and learns with CoSens models. Local mode takes data_dir and config; passing data_dir selects it, so TypeScript needs no mode field. In local mode config.base_url is your model endpoint, not the CoSens API. Pass null or None as config for reads and recovery. When creating work, pass config={ model, base_url, auto_start }, optionally with max_tokens and timeout. With auto_start=false, the host starts work with recover(). Set the model credential as RSI_MODEL_API_KEY. TypeScript hosts can set RSI_NODE_EXECUTABLE for a standalone Worker binary.
+
+rubrics_list takes offset and archived and returns up to 50 records per page. Execution and Recipe lists accept optional ID filters. Timestamps are Unix seconds.
+
+Quickstart · SDK source · PyPI
+
+For cloud RSI, an API key that submits or continues model work needs the llm.invoke permission as well as the permissions required for that action. Memory operations still require their own memory permissions; a memory-only API key can continue to use the memory operations it is authorized for.
+
+Execution evidence
+
+Pass evidence: { context_path, files } to execution_create. Each entry in files takes path and role. Use [] when there are no attachments. The SDK stores immutable snapshots and reports each file's role, fingerprint, and locator in the Execution's evidence list.
+
+Role	Use
+input	Current task input, available during learning and test replay.
+artifact	The confirmed deliverable, available during learning.
+reference	Historical examples or recalled Memory, available during learning.
+feedback	User feedback, available during learning.
+Revise a Recipe the host followed
+
+When the Agent did the task by following an existing Recipe, pass that file as recipe_reference to execution_create, not as an evidence file. Its snapshot becomes the baseline for the new candidate.
+
+Python · revise the Recipe the Agent followed
+Copy ⧉
+execution = rsi.execution_create(
+    evidence={"context_path": "context.md", "files": [{"path": "orders.csv", "role": "input"}]},
+    idempotency_key=key,
+    recipe_reference={"path": "/work/RECIPE.md", "recipe_id": "recipe_123"},
+)
+
+With recipe_id, the new candidate is stored as the next version of that Recipe, which must have an available version. Without it, the file seeds a new Recipe. TypeScript takes the same recipe_reference field in the request object. Over MCP, send the file in files with role: "recipe" and its recipe_id.
+
+Execution
+
+An Execution represents one learning run, including analysis, generation, testing, and scoring. A run owns its submitted evidence and may reference a prior Execution or a base Recipe version. The host submits the Execution after the user confirms delivery. The SDK uses idempotency_key to identify the submission.
+
+Method	Parameters	Returns and usage
+execution_create	evidence, idempotency_key, optional recipe_reference	Queues learning and returns the Execution with its id and recipe_id.
+execution_get	execution_id	Returns the display name, status, stage, progress, questions, results, test rounds, and error metadata.
+execution_list	Optional query with execution_ids	Returns Execution details, optionally filtered by ID.
+execution_append_evidence	execution_id, evidence	Adds evidence to an active run and restarts analysis.
+execution_clarification_answer	execution_id, question_id, question_revision, answer	Records one answer as a nonempty option ID list or free text. Returns the original execution_id and a nullable continuation_execution_id. The SDK creates one child after all questions are answered.
+execution_cancel	execution_id	Cancels queued or running work and preserves persisted records.
+
+The worker reruns the current task with the generated Recipe and the submitted input files, creates fresh deliverables in an isolated workspace, and scores them using the Rubric. A retry with the same creation payload and idempotency key reuses the original Execution ID, Recipe ID, and snapshots.
+
+For an active Execution, call execution_append_evidence(id, evidence) in TypeScript or execution_append_evidence(id, evidence=evidence) in Python. Submit only the new evidence using the input, artifact, reference, or feedback role. The test input set remains the one selected at creation. A retry of an identical batch reuses the previous snapshots.
+
+Use execution_list({ execution_ids: [id1, id2] }) in TypeScript or execution_list(query={"execution_ids": [id1, id2]}) in Python. With no query, the list returns all unarchived Executions. An explicit filter can also match archived Executions. Duplicate IDs return one row, unknown IDs are skipped, and an empty filter returns []. Rows are ordered from oldest to newest.
+
+Both execution_get and execution_list return an integer progress_percent from 0 to 100. It reflects persisted workflow milestones. Completion is 100, while failure and cancellation retain the last milestone. Progress stays monotonic within an input revision and resets when the SDK starts processing revised inputs.
+
+Read status for the Execution lifecycle (queued, running, completed, failed, cancelled) and result.test_status for the candidate verdict (passed, failed, unverifiable). The Worker attempts up to two generation and testing rounds. A criterion with status: unverified and score: null is excluded from scoring.
+
+Answer multiple clarification questions
+
+Submit each answer to the original Execution using the question ID and revision from execution_get().questions. The SDK saves individual answers and returns continuation_execution_id: null while any question remains unanswered. The host can identify the remaining questions by matching each question's id:revision against the keys in answers.
+
+The final answer creates one child Execution with all the answers. Follow the returned continuation_execution_id for analysis, Recipe generation, and testing. The SDK cancels an original Execution that is still queued or running. For an original Execution that has completed, its test results remain available. Repeating the same final answer returns the same child ID.
+
+Execution response fields
+Fields	Meaning
+id, name, created_at, updated_at	Execution identity, display name, and timestamps.
+base_execution_id, status, stage, input_revision, progress_percent	Parent Execution for an automatic continuation, plus lifecycle, stage, evidence revision, and progress. Direct calls to execution_create return base_execution_id: null.
+evidence	Snapshot entries with path, role, locator, sha256, and size.
+recipe_id, recipe_version_id, rubrics_version_id	The Recipe ID is assigned at acceptance. Candidate and Rubrics version IDs are null until the respective stages produce them.
+questions, answers	Questions and answers keyed by question_id:revision.
+test_results, result, error	Test rounds, final outcome, and error details when present. Read result.published for the publication outcome and recipe_list() for the currently available version.
+Rubrics
+
+Rubrics are versioned scoring criteria. A criterion has id, description, source, evidence, and required. The accepted sources are task, user_feedback, trajectory, and agent_inference. The default pass threshold is 0.8. The worker derives Rubrics from the task and feedback, or checks a specified existing version in recipe_test. Use rubrics_list() for the collection of Rubrics objects and rubrics_get() for the criteria of the latest or a known version.
+
+Method	Parameters	Returns and usage
+rubrics_get	rubrics_id, version	Returns the version selected by "latest" or its ID. Take rubrics_id from a rubrics_list() row.
+rubrics_list	offset, archived	Lists Rubrics metadata, including each latest version ID.
+Recipe
+
+A Recipe holds a stable name and immutable version content. Each version contains name, description (when to use it) and instructions, and is stored as a RECIPE.md file in the Recipe file format. For first-time learning, execution_create creates the Recipe record at acceptance. Analysis determines a name, which clarification, recovery, and retesting reuse. Revisions use the existing Recipe name.
+
+Method	Parameters	Returns and usage
+recipe_get	recipe_id, optional version	Returns the Recipe with selected_version for "active" (the default), "latest", or a specific version ID.
+recipe_list	Optional query with recipe_ids	Returns one summary row per Recipe.
+recipe_insert	path to a Recipe file	Validates the file locally, creates a Recipe and publishes the file as its available version 1. Returns the new Recipe in the same shape as recipe_get: its id and active_version_id, with version 1 as selected_version. In cloud mode the SDK uploads the file; nothing else is sent.
+recipe_test	execution_id, recipe_id, version_id, rubrics_version_id	Schedules a real test of the selected version within the active Execution. Details appear in execution_get().test_results.
+recipe_version_set_archived	recipe_id, version_id, archived	Archive a version with true, or restore the newest qualified version with false. Returns the IDs and archive state.
+Recipe detail response
+
+recipe_get() returns id, name, created_at, updated_at, archived_at, latest_version_id, active_version_id, latest_qualified_version_id, and selected_version. A newly accepted Recipe can be read by ID with "latest" before generation begins, when selected_version is null. For display, use the Recipe's name and the selected version's content.description.
+
+Recipe list response
+
+Use recipe_list({ recipe_ids: [id1, id2] }) in TypeScript or recipe_list(query={"recipe_ids": [id1, id2]}) in Python. Omit the query for the full list. Filtering preserves the list order, deduplicates IDs, skips unknown IDs, and returns [] for an empty filter.
+
+recipe_list() returns an array of objects with these seven fields:
+
+Field	Type	Meaning
+recipe_id	string	Recipe ID, assigned when learning is accepted.
+execution_ids	string array	Associated unarchived Executions, with active learning and clarification first. Use execution_get or execution_list to read their details.
+name	string	Display name.
+status	string	Current display state, such as testing, needs_clarification, or passed.
+active_version_id	string or null	Currently usable version, the same field as in recipe_get. Pass it with recipe_id to recipe_get, or omit version to read it.
+created_at	number	Creation time in Unix seconds.
+updated_at	number	Last update time in Unix seconds, from the same record as created_at.
+
+IDs follow one rule: an object's own ID is id, and a reference to another object is <object>_id. recipe_get and recipe_insert return a Recipe, so its ID is id. A list row refers to a Recipe, so it uses recipe_id.
+
+Each Recipe can have one available version at a time. If v2 needs clarification while v1 remains available, the row has status: needs_clarification and active_version_id still points to v1. When a new version passes and is published, it becomes the available version and the previous version is archived.
+
+A Recipe whose available version was manually archived stays in the list with active_version_id: null. To restore it, read latest_qualified_version_id with recipe_get(recipe_id, "latest") (Python uses version="latest"), then pass that version ID to recipe_version_set_archived. Older versions can be read by ID with recipe_get. The returned selected_version.archived indicates the version's archive state.
+
+Recipe file format
+
+A Recipe file is Markdown with YAML frontmatter, the same format as an Agent Skill. name and description are required nonempty strings; everything after the frontmatter is the instructions. The file must be UTF-8.
+
+RECIPE.md
+Copy ⧉
+---
+name: Weekly sales summary
+description: Use when the user asks for a weekly sales report from the orders export.
+---
+
+1. Load the orders CSV and keep rows from the last seven days.
+2. Group revenue by region and product line.
+3. Report totals, week-over-week change and the three largest movers.
+
+Upload your own with recipe_insert("RECIPE.md"), or over MCP with rsi_recipe_create and the whole file as markdown. A malformed file is rejected with invalid_request before anything is stored.
+
+Recovery and operational helpers
+Method	Behavior
+recover()	Dispatches queued work and schedules takeover of an expired Worker lease. Call once at host startup.
+close() (TypeScript)	Closes the host's SQLite handle. A detached worker can continue processing.
+
+Use the same idempotency key and payload for a retry of the same execution creation. Replaying a matching clarification answer also reuses its existing result. Recovery can repeat an unfinished model request or test. It reuses a candidate or test result already committed to SQLite.
+
+SQLite storage
+
+This section matters only in local mode, where you own the data_dir. Cloud mode stores the same records for you.
+
+Table	Contents
+executions	Execution state, progress, associated version IDs, and details. Worker leases live in owner, lease_until, and fence.
+recipes	Five columns for the Recipe record: id, name, created_at, updated_at, and archived_at.
+versions	Recipe and Rubrics versions, grouped by recipe_id or rubrics_id. Recipe version status is candidate, available, or archived. Rubrics metadata lives in rubrics_metadata.
+evidence_snapshots	Metadata for immutable context and file snapshots.
+slots	Shared concurrency limits for Workers and model requests.
+idempotency	Request keys and their stored responses for retry.
+
+The Recipe query derives latest_version_id from the highest version number, active_version_id from the unique available version, and latest_qualified_version_id from the highest available or archived version number. recipe_list() rows report the same active_version_id.
+
+Each Recipe version is also written as recipes/<recipe_id>/<version>/RECIPE.md in the Recipe file format. Use one SDK version per data_dir, and stop its Workers before upgrading the SDK.
+
+HTTP API and errors
+
+The SDK in cloud mode calls https://rsi.cosens.ai/api with Authorization: Bearer <COSENS_API_KEY> and X-Auth-Type: api_key. The resources are /executions, /rubrics and /recipes, with the same fields as the SDK methods. Prefer the SDK, which validates files and evidence before uploading. Errors return JSON as {"error": {"code", "message"}}:
+
+Status	error.code	Meaning
+401	—	Missing, revoked or expired API key.
+403	permission_denied	The account may not perform this action.
+403	execution_credential_error	The credential cannot authorize the learning run. For an API key, enable Invoke LLM in Console → API Keys.
+404	not_found, resource_not_found	Unknown Execution, Recipe, Rubrics or version ID for this account.
+409	conflict, invalid_state	The same idempotency_key was reused with a different payload, or the action does not fit the current state. Re-read the object, then retry with current values.
+422	invalid_request	The request failed validation; message says why, for example a malformed Recipe file.
+503	dependency_unavailable	A dependency is temporarily unavailable. Retry with the same idempotency_key.
+500	internal_error	Unexpected failure. Retry later.
+502	invalid_model_output	The learning model returned unusable output. The Execution records the failure; start a new one.
+503	memory_dependency_error	A Memory call failed upstream; Memory's own 4xx statuses pass through with the same code.
+
+The Python SDK raises ValueError for invalid_request and RSIError (with code and status) for other request errors. NotFound, Conflict and InvalidState are subclasses you can catch. The SDK refuses requests over 10 MiB before upload.
+
+Cloud RSI model calls use your CoSens credit. If a model call is refused after submission, read the failed Execution with execution_get. The model gateway's refusal is recorded in the Execution's error:
+
+Gateway status	Execution error.code	What to do
+402	model_payment_required	Add credit.
+403	model_requires_recharge	Subscribe to Plus or Pro, or arrange a verified top-up of at least $10 in one payment. The top-up must be credited and unrefunded.
+403	rsi_model_authorization_denied	Re-authorize the account or connector. For an API key, verify Invoke LLM is enabled. Confirm the caller can do the same work in the original workspace. Ask a workspace administrator to restore any revoked permission before retrying.
+429	token_limit_exceeded	Wait for the token limit to reset. Use reset_at if the gateway reports one.
+429	plan_limit_reached	Add top-up credit or wait until the reported reset_at if plan credit will be available then. The error identifies the limit in window as five_hour or week.
+
+If your paid plan ends without renewal, renew it or add top-up credit instead of relying on a reset. After resolving a refusal, create a new Execution with a new idempotency_key. If the refused run was a clarification continuation, read back the accepted answers and resubmit them as evidence with the complete task context, files and any later evidence or feedback. For a Recipe revision, use the original RECIPE.md and recipe_id again. In the SDK, pass them through recipe_reference without a recipe_version_id in cloud mode. For a direct HTTP or MCP call, put the Recipe file in files with role recipe. A new Execution starts fresh, so previous worker checkpoints and clarification IDs do not carry over. Repeating the original clarification request returns the same continuation ID. To repeat a refused recipe_test, create a new Execution from the same task and input files, then queue the same Recipe and Rubrics versions as soon as you have the new Execution ID. The retest itself also uses credit. Any learning that starts before the retest is queued may use additional credit. See Plans & usage.
+
+Memory atoms
+
+Import the six asynchronous functions from cosens-sdk/memory in TypeScript or cosens.memory in Python. They read COSENS_API_KEY and send Authorization: Bearer <key> and X-Auth-Type: api_key to the US gateway at https://rsi.cosens.ai/api. Call them explicitly when integrating Memory with local RSI.
+
+TypeScript	Python	Arguments and defaults	US gateway
+memoryRecall	memory_recall	query, optional tokenBudget / token_budget (default 1000, range 1–8000).	POST /memory/recall
+memoryIngest	memory_ingest	content, requestKey / request_key, optional sourceKind / source_kind (default decision), durable (default true), sourceId / source_id, expectedRevision / expected_revision.	POST /memory/ingest
+getMemoryItems	get_memory_items	Optional limit (default 200, range 1–500).	GET /memory/items
+getMemoryJob	get_memory_job	Write job ID.	GET /memory/jobs/{job_id}
+getMemoryExperience	get_memory_experience	Experience ID and optional revision.	GET /memory/experiences/{experience_id}
+getMemory	get_memory	None.	GET /memory
+
+TypeScript takes an options object for recall, ingest, and items. For experience lookup, pass the ID as the first argument and { revision } as the second. Python uses keyword arguments for the options. Responses retain their gateway field names.
+
+Recall returns matches in items. Ingest submits nonempty text and returns a receipt with source_id, revision, job_id, and state. Reuse the same request key and payload when retrying. Check the job until it reaches committed or failed.
+
+Ingest option	Meaning
+request_key	Your idempotency key, 1–256 characters. Retrying with the same key and payload returns the same receipt.
+source_id, expected_revision	Replace an earlier source: pass its source_id and the revision from its receipt. The new text becomes the next revision and the old one stops being recalled. A stale revision is rejected with 409.
+source_kind	A short label for what the text is, such as decision, rule or note. Stored with the source.
+durable	Marks the source as long-lived knowledge rather than a one-off note. Stored with the source.
+
+get_memory_items lists your sources and experiences: summaries RSI keeps of what earlier learning runs found. Read one with get_memory_experience and its experience_id. get_memory returns your published Memory summary as blocks. Over HTTP, prefix each path with https://rsi.cosens.ai/api, for example POST https://rsi.cosens.ai/api/memory/recall.
+
+TypeScript · write and recall a rule
+Copy ⧉
+import { getMemoryJob, memoryIngest, memoryRecall } from 'cosens-sdk/memory';
+
+const receipt = await memoryIngest({
+  content: 'Calculate shortage as max(ordered - received, 0).',
+  requestKey: 'delivery-42:shortage-rule:v1',
+  durable: false,
+});
+const jobId = receipt.job_id as string;
+for (let attempt = 0; attempt < 20; attempt++) {
+  const job = await getMemoryJob(jobId);
+  if (job.state === 'failed') throw new Error(`Memory write failed: ${jobId}`);
+  if (job.state === 'committed') {
+    const { items } = await memoryRecall({ query: 'order shortage calculation' });
+    console.log(items);
+    break;
+  }
+  if (attempt === 19) throw new Error(`Memory write still pending: ${jobId}`);
+  await new Promise(resolve => setTimeout(resolve, 3000));
+}
+
+Python · write and recall a rule
+Copy ⧉
+import asyncio
+
+from cosens.memory import get_memory_job, memory_ingest, memory_recall
+
+async def main():
+    receipt = await memory_ingest(
+        content="Calculate shortage as max(ordered - received, 0).",
+        request_key="delivery-42:shortage-rule:v1",
+        durable=False,
+    )
+    job_id = receipt["job_id"]
+    for attempt in range(20):
+        job = await get_memory_job(job_id)
+        if job["state"] == "failed":
+            raise RuntimeError(f"Memory write failed: {job_id}")
+        if job["state"] == "committed":
+            recalled = await memory_recall(query="order shortage calculation")
+            print(recalled["items"])
+            return
+        if attempt < 19:
+            await asyncio.sleep(3)
+    raise TimeoutError(f"Memory write still pending: {job_id}")
+
+asyncio.run(main())
+
+Add Memory to the workflow
+← Overview
+Connect CoSens ↗
+ON THIS PAGE
+Calling conventions
+Execution evidence
+Revise a Recipe the host followed
+Execution
+Rubrics
+Recipe
+Recipe file format
+Recovery and operational helpers
+SQLite storage
+HTTP API and errors
+Memory atoms
+Understand the loop
+
+Turn feedback into a candidate. Validate it before reuse.
+
+Candidate → Validate → Reuse
+AI Avatar
+Build
+Pricing
+Docs
+Blog
+Download
+Changelog
+Status
+Support
+Privacy
+Terms
+
+Copyright © 2026 cosens. All rights reserved.

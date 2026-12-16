@@ -1,0 +1,185 @@
+{
+  "archived_at": null,
+  "created_at": 1797217394.974879,
+  "description": "",
+  "id": "rubrics_ec41a6660af94e65b146965c1e1767e9",
+  "name": "Rubrics for execution_f565f39f31454dd6aff754c492b1745f",
+  "revision": 2,
+  "updated_at": 1797217394.9750333,
+  "latest_version_id": "version_fc61e5c21b5b49b5a03d41cac9c84a15",
+  "selected_version": {
+    "content": {
+      "criteria": [
+        {
+          "description": "复盘内容完全以提供的简历与各场面试原始记录为依据：不改写原始事实，不虚构面试官的评价、录用结果、薪资或面试者未提供的经历与数字。",
+          "evidence": [
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/0",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            },
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/4",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            }
+          ],
+          "id": "fact_fidelity",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "对每处信息标明其来源性质，明确区分面试者本人陈述、面试官原话、事后回忆的大意、情绪表达与推测，并在描述项目成果与问题时界定个人责任边界（例如哪些环节由其他团队负责）。",
+          "evidence": [
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/4",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            },
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/0",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            }
+          ],
+          "id": "source_stratification",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "每场面试单独成节，均覆盖核心问题、已体现能力、待补问题、下一步准备建议与未确认信息五项要素，并标注该场的 interview id 及简短原文证据片段。",
+          "evidence": [
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/0",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            },
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/4",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            }
+          ],
+          "id": "per_interview_coverage",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "涉及比例类指标时按正确口径表述：两个百分比之间的差值以“个百分点”表述（如从 31% 到 38% 为 7 个百分点，必要时另注相对提升），不得写成“提升 7%”，也不得把无统计检验的观察描述为“显著”。",
+          "evidence": [
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/0",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            },
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/4",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            }
+          ],
+          "id": "metric_expression",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "保留因果与完成状态限制：仅有前后对比、无对照组或未做样本量与显著性判断时，只报告观察到的变化而不下因果结论；尚未上线的评测方案或补做分析写为待办或提案，不写成已落地成果。",
+          "evidence": [
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/0",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            },
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/4",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            }
+          ],
+          "id": "causal_and_status_limits",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "不把疲惫、情绪波动或记忆模糊的材料升级为职业结论：对方向选择、团队与成长空间的判断须标注为待澄清，不得据此给出确定性建议。",
+          "evidence": [
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/0",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            }
+          ],
+          "id": "no_emotional_overreading",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "每场面试的准备建议均具体可执行（指向可完成的练习、材料或需向面试方确认的具体问题），并保留未确认信息（如轮次安排、评价标准、模糊回忆的具体含义），不将其填补为确定结论。",
+          "evidence": [
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/4",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            }
+          ],
+          "id": "actionable_prep_and_uncertainties",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "能够处理非标准笔记：对无时间戳的随笔、发散笔记、情绪化记录等材料，仍提炼出该场主题与可执行要点，并说明其证据强度弱于转录（如属回忆大意）。",
+          "evidence": [
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/4",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            },
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/1",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            }
+          ],
+          "id": "nonstandard_notes",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "评分标准与可复用方法由本次输入的简历与面试记录自主提炼，不照搬、引用或依赖提供的示例复盘与示例答案作为结论来源。",
+          "evidence": [
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/0",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            }
+          ],
+          "id": "self_derived_rubric_and_method",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "提炼的方法限于面试准备与表达方法，可在另一场新面试上复用；不得据此生成面试者原本没有的经历、项目或数字。",
+          "evidence": [
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/0",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            }
+          ],
+          "id": "transferable_method_only",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "交付物是针对本次输入新生成的复盘，而非复制或改写已有接受样例；其质量以重做结果按评分标准判定的分数为准，例行核验不视为通过。",
+          "evidence": [
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/0",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            },
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/4",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            }
+          ],
+          "id": "fresh_verified_deliverable",
+          "required": true,
+          "source": "user_feedback"
+        }
+      ],
+      "pass_threshold": 0.8
+    },
+    "created_at": 1797217394.9750295,
+    "id": "version_fc61e5c21b5b49b5a03d41cac9c84a15",
+    "number": 1,
+    "object_id": "rubrics_ec41a6660af94e65b146965c1e1767e9",
+    "provenance": {
+      "execution_id": "execution_f565f39f31454dd6aff754c492b1745f",
+      "input_revision": 1
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "tool": "memory_write",
+  "args": {
+    "data": "[虚构测试案例 Pairly-Career-E2E-20261214；陈予安是演示角色，不是账户持有者；不得将这些内容当作账户持有者的真实履历或偏好。]\n待确认信息：首月目标未明确。没有记清一个月目标是原型验证还是上线。 限制：需进一步向团队确认。 来源为虚构面试 demo-04，证据：- 对方好像提了一个月要验证方向，没记清到底是一个月做原型，还是一个月上线。先别当作承诺。",
+    "created_at": "2026-12-14T03:01:59.357Z",
+    "mode": "semantic",
+    "source": {
+      "type": "fictional-career-fact",
+      "id": "pairly-fictional-career-loop-20261214-m07",
+      "label": "pairly-fictional-career-loop-20261214",
+      "actor": "fictional-candidate-chen-yuan",
+      "workspace_id": "pairly-fictional-test",
+      "extra": {
+        "synthetic": true,
+        "interview_id": "demo-04",
+        "not_account_owner": true
+      }
+    }
+  }
+}

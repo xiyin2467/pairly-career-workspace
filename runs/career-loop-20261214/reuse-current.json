@@ -1,0 +1,81 @@
+{
+  "id": "execution_5f6c2ef0278946089cfad8731c7777fd",
+  "base_execution_id": null,
+  "status": "failed",
+  "stage": "failed",
+  "input_revision": 3,
+  "questions": [],
+  "answers": {},
+  "recipe_id": "recipe_b3e04fb5e0be4733995b5b0410ed981e",
+  "recipe_version_id": null,
+  "rubrics_version_id": "version_fc61e5c21b5b49b5a03d41cac9c84a15",
+  "test_results": [],
+  "result": null,
+  "error": {
+    "code": "invalid_model_output",
+    "stage": "evaluate",
+    "type": "ModelOutputError"
+  },
+  "created_at": 1797217866.7577019,
+  "updated_at": 1797218356.4507442,
+  "name": "多场面试记录的结构化复盘生成（含非标准笔记与指标口径处理）",
+  "progress_percent": 55,
+  "evidence": [
+    {
+      "path": "context.md",
+      "locator": "material_c26d4be577b248688ca6479cc27dbf09/0",
+      "role": "context",
+      "sha256": "102f5bead0e5d54dfc714404e246202c36782357194d390516a22eaefc1960b4",
+      "size": 884
+    },
+    {
+      "path": "heldout-interview-05.json",
+      "locator": "material_c26d4be577b248688ca6479cc27dbf09/1",
+      "role": "input",
+      "sha256": "d3280478be4f13bf17111c87176b81052cd11ce4d68f7a641e0d052304fff34f",
+      "size": 1897
+    },
+    {
+      "path": "fictional-resume.md",
+      "locator": "material_c26d4be577b248688ca6479cc27dbf09/2",
+      "role": "reference",
+      "sha256": "400d920907779c221e915c1d295a98ff262e9d47c0b72732176a41fb6aaaaab5",
+      "size": 3102
+    },
+    {
+      "path": "accepted-heldout-review.json",
+      "locator": "material_c26d4be577b248688ca6479cc27dbf09/3",
+      "role": "artifact",
+      "sha256": "54a7e1fbc4479d39b0e9e060721bc9f75b7ab4b7b7e568f634b685f00b925495",
+      "size": 780
+    },
+    {
+      "path": "published-method.md",
+      "locator": "material_c26d4be577b248688ca6479cc27dbf09/4",
+      "role": "reference",
+      "sha256": "cbd45c4152bd318235fc4b3888e3eb8ca6e093a1e50a1c53c03fa385a23ef310",
+      "size": 8417
+    },
+    {
+      "path": "evaluation-requirements.md",
+      "locator": "material_c26d4be577b248688ca6479cc27dbf09/5",
+      "role": "feedback",
+      "sha256": "68687409ddd1b86f73a950990c53c312dd1c5ea9bcda3883c518ccafa2903061",
+      "size": 713
+    },
+    {
+      "path": "context.md",
+      "locator": "material_4957b8a4104c4312ab95c42fb767006e/0",
+      "role": "context",
+      "sha256": "b44495c3802d7d547b8e3d63ff5de06093c5baed541a3eb6707e8ed1df011f90",
+      "size": 1452
+    },
+    {
+      "path": "tool-budget-feedback.md",
+      "locator": "material_4957b8a4104c4312ab95c42fb767006e/1",
+      "role": "feedback",
+      "sha256": "ca79a0a906b24dfc87e5565b3a8716c169039e0f8a1ca3cfdd2b39ef1207fb71",
+      "size": 567
+    }
+  ]
+}

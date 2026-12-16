@@ -1,0 +1,56 @@
+{
+  "id": "execution_6c87a51ca22e4ca2bcde6d90ba8dd5a6",
+  "base_execution_id": null,
+  "status": "queued",
+  "stage": "queued",
+  "input_revision": 1,
+  "questions": [],
+  "answers": {},
+  "recipe_id": "recipe_e1056917f2164b8aa69472ec6586de30",
+  "recipe_version_id": null,
+  "rubrics_version_id": null,
+  "test_results": [],
+  "result": null,
+  "error": null,
+  "created_at": 1797219737.755235,
+  "updated_at": 1797219737.755235,
+  "name": "面试片段要点梳理为三类简洁 JSON",
+  "progress_percent": 0,
+  "evidence": [
+    {
+      "path": "context.md",
+      "locator": "material_1d1b12f86bbe435ea23399319a4aba05/0",
+      "role": "context",
+      "sha256": "25ee9049e9deb8c85432602730cbbe64cfe06d81bae6b045aecf44e99ad29c74",
+      "size": 627
+    },
+    {
+      "path": "note.txt",
+      "locator": "material_1d1b12f86bbe435ea23399319a4aba05/1",
+      "role": "input",
+      "sha256": "6bc90d3c1edec042c8a7b9d57c68ef9e4295e3590c69f975d7297f7713f8d0db",
+      "size": 469
+    },
+    {
+      "path": "accepted.json",
+      "locator": "material_1d1b12f86bbe435ea23399319a4aba05/2",
+      "role": "artifact",
+      "sha256": "f17db8f0a4fd0dfd6f0e103487f3564ff78d12b65a660248ef6d37f4172fe716",
+      "size": 484
+    },
+    {
+      "path": "acceptance.txt",
+      "locator": "material_1d1b12f86bbe435ea23399319a4aba05/3",
+      "role": "feedback",
+      "sha256": "da7b6b744339ccf217f1937b7458b9c88da7a1ba2412640844c5a07c7f64dc0c",
+      "size": 148
+    },
+    {
+      "path": "recipes/recipe_e1056917f2164b8aa69472ec6586de30/version_fe4e08e5a67349dfa9821631489868d0/RECIPE.md",
+      "locator": "material_1d1b12f86bbe435ea23399319a4aba05/4",
+      "role": "recipe",
+      "sha256": "6552e7d1b532d5ec71e5f7335a893ce1304ea1472373ccae7ef887ce787723de",
+      "size": 3642
+    }
+  ]
+}

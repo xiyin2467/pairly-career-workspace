@@ -1,0 +1,46 @@
+{
+  "id": "recipe_83dfd423095d49bfa9e8b8789906c2c7",
+  "created_at": 1797227942.4998496,
+  "updated_at": 1797227943.0659313,
+  "archived_at": null,
+  "name": "Pairly B 面试片段单次交付修订 20261214",
+  "storage_path": "recipes/recipe_83dfd423095d49bfa9e8b8789906c2c7",
+  "latest_version_id": "version_c6fb9065d08d44f491f6436b9d93b5dc",
+  "active_version_id": "version_c6fb9065d08d44f491f6436b9d93b5dc",
+  "latest_qualified_version_id": "version_c6fb9065d08d44f491f6436b9d93b5dc",
+  "catalog_version_id": "version_c6fb9065d08d44f491f6436b9d93b5dc",
+  "selected_version": {
+    "content": {
+      "description": "将给定面试片段整理为明确表达、未确认信息和下一步；每条附原文证据，一次保存并交付简洁中文 JSON。",
+      "instructions": "输入仅为本次任务指定的面试片段。只执行以下流程：\n\n1. 读取面试片段，在内存中形成一个中文 JSON 对象。顶层键固定为“明确表达”“未确认信息”“下一步”，值均为数组，每类最多两条，每条仅有“内容”和“证据”。“证据”逐字截取输入中连续的一小段原文，不改标点、不拼接原文、不补写事实。\n2. “明确表达”保留说话人自述的已完成工作和责任边界，提案不得写成已上线。“未确认信息”保留模糊表态、回忆不清和未获正式确认的安排，不将继续沟通升级为下一轮或录用承诺。“下一步”仅保留原文中尚未执行的具体行动；可把同一句中的行动保留为一条，并引用该完整原句。\n3. 一次性完成这个对象后，使用运行环境的交付工具 write_output（或等价的指定交付工具）仅保存一次 output.json。这个最终交付文件是允许创建的唯一文件。保存后立即结束，不回读文件、不覆盖、不创建辅助文件、不生成第二版。\n4. 最终答复只给出与 output.json 相同的裸 JSON 对象。不要 Markdown 代码围栏、文件路径提示、完成说明、检查清单、评分、解释或其他文字。验收由外部验证器完成。\n\n执行过程中不进行自查、自评分、迭代改写、外部检索或代码运行。不要输出推理过程，不把验收标准转换为交付内容。\n",
+      "name": "Pairly B 面试片段单次交付修订 20261214"
+    },
+    "created_at": 1797227942.5023475,
+    "id": "version_c6fb9065d08d44f491f6436b9d93b5dc",
+    "number": 1,
+    "object_id": "recipe_83dfd423095d49bfa9e8b8789906c2c7",
+    "provenance": {},
+    "archived": false,
+    "file_id": "file_rsi_f83312ada764e1383f8ac0b3ac160615228518d93fd5db28",
+    "object_storage_path": null,
+    "package_sha256": "6b905275339589f082482fe9f2ba85996d7258e5d3a4276c94399e5ff51bf72a",
+    "service_state": "synchronized",
+    "service_sync": {
+      "requestId": "a9a903c928fac22d7f5ba54bd85f3975",
+      "timestamp": "2026-12-14T05:59:03.047394110Z",
+      "data": {
+        "recipeId": "recipe_83dfd423095d49bfa9e8b8789906c2c7",
+        "recipeVersionId": "version_c6fb9065d08d44f491f6436b9d93b5dc",
+        "versionNo": 1,
+        "serviceState": "synchronized"
+      },
+      "error": null
+    },
+    "publication_state": "published",
+    "artifact_format": "friday-markdown-recipe-v1",
+    "artifact_schema_version": null,
+    "download_path": "/recipes/recipe_83dfd423095d49bfa9e8b8789906c2c7/versions/version_c6fb9065d08d44f491f6436b9d93b5dc/download-url"
+  },
+  "account_id": "acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+  "description": "将给定面试片段整理为明确表达、未确认信息和下一步；每条附原文证据，一次保存并交付简洁中文 JSON。"
+}

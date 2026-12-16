@@ -1,0 +1,9 @@
+{
+  "tool": "memory_recall",
+  "args": {
+    "query": "[虚构测试 Pairly-Scenario-B-20261214，林知夏不是账户持有者；禁止视为本人履历。] 使用 SQL 核对 960 个企业试用账户，七日报表完成率从 24% 到 30%。",
+    "limit": 10,
+    "detailed": true,
+    "sort_by": "relevance"
+  }
+}

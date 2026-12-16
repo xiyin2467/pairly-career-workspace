@@ -1,0 +1,14 @@
+{
+  "name": "pairly-career-workspace",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Candidate interview review, evidence-based career memory and reusable preparation methods powered by CoSens.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "build": "node build.mjs",
+    "test": "node verify.cjs",
+    "check:connection": "node check-connection.mjs"
+  },
+  "engines": { "node": ">=24" }
+}

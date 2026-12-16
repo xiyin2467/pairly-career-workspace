@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "url": "https://pairly-career-demo-20261214.getdaijianai.chatgpt.site",
+  "verifiedAt": "2026-12-14T07:58:23.935Z",
+  "publicRootStatus": 200,
+  "noAccessCodeForPages": true,
+  "unauthorizedApiStatus": 401,
+  "cloudStatus": true,
+  "cloudRecall": true,
+  "cleanBrowserContexts": 2,
+  "desktopMobile": true,
+  "physicalOtherDeviceTested": false,
+  "writesPerformed": false,
+  "repairExecutionId": "execution_1d84a5f613a74a909dd8261efc3d9f34",
+  "repairScore": 0.9857142857142858,
+  "originalFailureVisible": true,
+  "externalLinkFirstNavigation": true,
+  "cookieIndependent": true,
+  "allCookieHeadersRemoved": true,
+  "directScopedLinkVerified": true,
+  "legacyQueryLinkVerified": true,
+  "entryResponses": [
+    {
+      "status": 303,
+      "hasAccess": true,
+      "scoped": false
+    },
+    {
+      "status": 200,
+      "hasAccess": false,
+      "scoped": true
+    }
+  ]
+}

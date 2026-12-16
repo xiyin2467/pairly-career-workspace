@@ -1,0 +1,324 @@
+{
+  "synthetic": true,
+  "runId": "Pairly-Scenario-B-20261214",
+  "candidate": "林知夏（虚构，非账户持有者）",
+  "startedAt": "2026-12-14T03:38:58.859Z",
+  "memories": [
+    {
+      "id": "b-memory-1",
+      "sourceId": "b-01",
+      "receipt": {
+        "ok": true,
+        "backend": "memory",
+        "runtime": "memory",
+        "user_id": "acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+        "thread_id": null,
+        "episode_uuid": "f89e8551-c943-4ef5-9597-855e4060db9e",
+        "episode_uuids": [
+          "f89e8551-c943-4ef5-9597-855e4060db9e"
+        ],
+        "uuid": "f89e8551-c943-4ef5-9597-855e4060db9e",
+        "processing_status": "pending",
+        "queued_for_extraction": false,
+        "queued_for_sentence_indexing": true,
+        "sentence_count": 0,
+        "episode_recall_ready": false,
+        "thread_summary_status": "not_requested",
+        "community_summary_status": "not_requested",
+        "recall_ready": false,
+        "mode": "semantic",
+        "distill": false,
+        "effective_mode": "semantic",
+        "effective_distill": false
+      }
+    },
+    {
+      "id": "b-memory-2",
+      "sourceId": "b-02",
+      "receipt": {
+        "ok": true,
+        "backend": "memory",
+        "runtime": "memory",
+        "user_id": "acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+        "thread_id": null,
+        "episode_uuid": "ff5ad12b-e22a-44d1-b61a-bc1aa5310df5",
+        "episode_uuids": [
+          "ff5ad12b-e22a-44d1-b61a-bc1aa5310df5"
+        ],
+        "uuid": "ff5ad12b-e22a-44d1-b61a-bc1aa5310df5",
+        "processing_status": "pending",
+        "queued_for_extraction": false,
+        "queued_for_sentence_indexing": true,
+        "sentence_count": 0,
+        "episode_recall_ready": false,
+        "thread_summary_status": "not_requested",
+        "community_summary_status": "not_requested",
+        "recall_ready": false,
+        "mode": "semantic",
+        "distill": false,
+        "effective_mode": "semantic",
+        "effective_distill": false
+      }
+    },
+    {
+      "id": "b-memory-3",
+      "sourceId": "b-03",
+      "receipt": {
+        "ok": true,
+        "backend": "memory",
+        "runtime": "memory",
+        "user_id": "acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+        "thread_id": null,
+        "episode_uuid": "fd9c7d09-0c67-47ca-86eb-c95111b04378",
+        "episode_uuids": [
+          "fd9c7d09-0c67-47ca-86eb-c95111b04378"
+        ],
+        "uuid": "fd9c7d09-0c67-47ca-86eb-c95111b04378",
+        "processing_status": "pending",
+        "queued_for_extraction": false,
+        "queued_for_sentence_indexing": true,
+        "sentence_count": 0,
+        "episode_recall_ready": false,
+        "thread_summary_status": "not_requested",
+        "community_summary_status": "not_requested",
+        "recall_ready": false,
+        "mode": "semantic",
+        "distill": false,
+        "effective_mode": "semantic",
+        "effective_distill": false
+      }
+    },
+    {
+      "id": "b-memory-4",
+      "sourceId": "b-04",
+      "receipt": {
+        "ok": true,
+        "backend": "memory",
+        "runtime": "memory",
+        "user_id": "acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+        "thread_id": null,
+        "episode_uuid": "f2362928-8431-49fc-b2b1-64e79533045d",
+        "episode_uuids": [
+          "f2362928-8431-49fc-b2b1-64e79533045d"
+        ],
+        "uuid": "f2362928-8431-49fc-b2b1-64e79533045d",
+        "processing_status": "pending",
+        "queued_for_extraction": false,
+        "queued_for_sentence_indexing": true,
+        "sentence_count": 0,
+        "episode_recall_ready": false,
+        "thread_summary_status": "not_requested",
+        "community_summary_status": "not_requested",
+        "recall_ready": false,
+        "mode": "semantic",
+        "distill": false,
+        "effective_mode": "semantic",
+        "effective_distill": false
+      }
+    },
+    {
+      "id": "b-memory-5",
+      "sourceId": "b-05",
+      "receipt": {
+        "ok": true,
+        "backend": "memory",
+        "runtime": "memory",
+        "user_id": "acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+        "thread_id": null,
+        "episode_uuid": "50bb25d1-3571-46e1-aca5-459f83e61a58",
+        "episode_uuids": [
+          "50bb25d1-3571-46e1-aca5-459f83e61a58"
+        ],
+        "uuid": "50bb25d1-3571-46e1-aca5-459f83e61a58",
+        "processing_status": "pending",
+        "queued_for_extraction": false,
+        "queued_for_sentence_indexing": true,
+        "sentence_count": 0,
+        "episode_recall_ready": false,
+        "thread_summary_status": "not_requested",
+        "community_summary_status": "not_requested",
+        "recall_ready": false,
+        "mode": "semantic",
+        "distill": false,
+        "effective_mode": "semantic",
+        "effective_distill": false
+      }
+    }
+  ],
+  "recalls": [
+    {
+      "id": "b-memory-1",
+      "recallId": "a6fd7f56-f68f-42ac-a625-90164dee00b8",
+      "targetId": "f89e8551-c943-4ef5-9597-855e4060db9e",
+      "targetHits": 1,
+      "checks": {
+        "960": true,
+        "24%": true,
+        "30%": true
+      }
+    },
+    {
+      "id": "b-memory-2",
+      "recallId": "17d17ac9-2f29-4392-a1ff-6ff2b26b53ff",
+      "targetId": "ff5ad12b-e22a-44d1-b61a-bc1aa5310df5",
+      "targetHits": 1,
+      "checks": {
+        "12": true,
+        "权限": true,
+        "鉴权": true
+      }
+    },
+    {
+      "id": "b-memory-3",
+      "recallId": "ca5aef08-a216-4cdf-91ac-326d2a4c711f",
+      "targetId": "fd9c7d09-0c67-47ca-86eb-c95111b04378",
+      "targetHits": 1,
+      "checks": {
+        "企业": true
+      }
+    },
+    {
+      "id": "b-memory-4",
+      "recallId": "706770ca-27c6-466f-a1d6-8839d4a20d16",
+      "targetId": "f2362928-8431-49fc-b2b1-64e79533045d",
+      "targetHits": 1,
+      "checks": {
+        "60": true,
+        "没有": true
+      }
+    },
+    {
+      "id": "b-memory-5",
+      "recallId": "553d355a-f051-40e4-94f4-6c67467dc30e",
+      "targetId": "50bb25d1-3571-46e1-aca5-459f83e61a58",
+      "targetHits": 1,
+      "checks": {
+        "60": true,
+        "提案": true
+      }
+    }
+  ],
+  "executions": [
+    {
+      "kind": "learning",
+      "id": "execution_b30097ab2e28409ebed281d572fff7a1",
+      "recipeId": "recipe_e1056917f2164b8aa69472ec6586de30",
+      "initial": {
+        "id": "execution_b30097ab2e28409ebed281d572fff7a1",
+        "base_execution_id": null,
+        "status": "queued",
+        "stage": "queued",
+        "input_revision": 1,
+        "questions": [],
+        "answers": {},
+        "recipe_id": "recipe_e1056917f2164b8aa69472ec6586de30",
+        "recipe_version_id": null,
+        "rubrics_version_id": null,
+        "test_results": [],
+        "result": null,
+        "error": null,
+        "created_at": 1797219539.865697,
+        "updated_at": 1797219539.865697,
+        "name": "首次学习",
+        "progress_percent": 0,
+        "evidence": [
+          {
+            "path": "context.md",
+            "locator": "material_ea5a83cb7d1041619687aaced9d129d8/0",
+            "role": "context",
+            "sha256": "646ebf2687f955ebcf854d909c2c77dc806e65c1fa9212b19b60c53ed83e6256",
+            "size": 633
+          },
+          {
+            "path": "note.txt",
+            "locator": "material_ea5a83cb7d1041619687aaced9d129d8/1",
+            "role": "input",
+            "sha256": "6acffea51b2513ab6284c370d3cba413e578eaba1e5c43cc4e9f6b69eb06288e",
+            "size": 414
+          },
+          {
+            "path": "accepted.json",
+            "locator": "material_ea5a83cb7d1041619687aaced9d129d8/2",
+            "role": "artifact",
+            "sha256": "075346723a900e67bc26f9409dd17fd89e73d2b737bd85c1267fa5b5d5c9c7bc",
+            "size": 537
+          },
+          {
+            "path": "acceptance.txt",
+            "locator": "material_ea5a83cb7d1041619687aaced9d129d8/3",
+            "role": "feedback",
+            "sha256": "da7b6b744339ccf217f1937b7458b9c88da7a1ba2412640844c5a07c7f64dc0c",
+            "size": 148
+          }
+        ]
+      },
+      "status": "completed"
+    },
+    {
+      "kind": "reuse",
+      "id": "execution_6c87a51ca22e4ca2bcde6d90ba8dd5a6",
+      "recipeId": "recipe_e1056917f2164b8aa69472ec6586de30",
+      "initial": {
+        "id": "execution_6c87a51ca22e4ca2bcde6d90ba8dd5a6",
+        "base_execution_id": null,
+        "status": "queued",
+        "stage": "queued",
+        "input_revision": 1,
+        "questions": [],
+        "answers": {},
+        "recipe_id": "recipe_e1056917f2164b8aa69472ec6586de30",
+        "recipe_version_id": null,
+        "rubrics_version_id": null,
+        "test_results": [],
+        "result": null,
+        "error": null,
+        "created_at": 1797219737.755235,
+        "updated_at": 1797219737.755235,
+        "name": "面试片段要点梳理为三类简洁 JSON",
+        "progress_percent": 0,
+        "evidence": [
+          {
+            "path": "context.md",
+            "locator": "material_1d1b12f86bbe435ea23399319a4aba05/0",
+            "role": "context",
+            "sha256": "25ee9049e9deb8c85432602730cbbe64cfe06d81bae6b045aecf44e99ad29c74",
+            "size": 627
+          },
+          {
+            "path": "note.txt",
+            "locator": "material_1d1b12f86bbe435ea23399319a4aba05/1",
+            "role": "input",
+            "sha256": "6bc90d3c1edec042c8a7b9d57c68ef9e4295e3590c69f975d7297f7713f8d0db",
+            "size": 469
+          },
+          {
+            "path": "accepted.json",
+            "locator": "material_1d1b12f86bbe435ea23399319a4aba05/2",
+            "role": "artifact",
+            "sha256": "f17db8f0a4fd0dfd6f0e103487f3564ff78d12b65a660248ef6d37f4172fe716",
+            "size": 484
+          },
+          {
+            "path": "acceptance.txt",
+            "locator": "material_1d1b12f86bbe435ea23399319a4aba05/3",
+            "role": "feedback",
+            "sha256": "da7b6b744339ccf217f1937b7458b9c88da7a1ba2412640844c5a07c7f64dc0c",
+            "size": 148
+          },
+          {
+            "path": "recipes/recipe_e1056917f2164b8aa69472ec6586de30/version_fe4e08e5a67349dfa9821631489868d0/RECIPE.md",
+            "locator": "material_1d1b12f86bbe435ea23399319a4aba05/4",
+            "role": "recipe",
+            "sha256": "6552e7d1b532d5ec71e5f7335a893ce1304ea1472373ccae7ef887ce787723de",
+            "size": 3642
+          }
+        ]
+      },
+      "testQueued": true,
+      "sourceRecipeId": "recipe_e1056917f2164b8aa69472ec6586de30",
+      "sourceVersionId": "version_fe4e08e5a67349dfa9821631489868d0",
+      "sourceRubricsVersionId": "version_c3ca7be561224642a96a7c09fa2d5019",
+      "status": "completed"
+    }
+  ]
+}

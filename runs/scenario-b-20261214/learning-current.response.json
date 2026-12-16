@@ -1,0 +1,125 @@
+{
+  "id": "execution_b30097ab2e28409ebed281d572fff7a1",
+  "base_execution_id": null,
+  "status": "completed",
+  "stage": "done",
+  "input_revision": 1,
+  "questions": [],
+  "answers": {},
+  "recipe_id": "recipe_e1056917f2164b8aa69472ec6586de30",
+  "recipe_version_id": "version_fe4e08e5a67349dfa9821631489868d0",
+  "rubrics_version_id": "version_c3ca7be561224642a96a7c09fa2d5019",
+  "test_results": [
+    {
+      "artifacts": [
+        {
+          "description": "Actual Recipe test output",
+          "locator": "test/interview_points.json",
+          "path": "executions/execution_b30097ab2e28409ebed281d572fff7a1/input-1-lease-1/test-attempt_1d1e3a0428d3495d9a5bba674680e714/outputs/interview_points.json",
+          "role": "artifact",
+          "sha256": "414cc1e5e8ce65515e2af75743c2eb7f0a1d6c363f57ffcd73af54c37f2cfcfb",
+          "size": 834,
+          "snapshot": "executions/execution_b30097ab2e28409ebed281d572fff7a1/input-1-lease-1/test-attempt_1d1e3a0428d3495d9a5bba674680e714/outputs/interview_points.json"
+        }
+      ],
+      "checks": [],
+      "evaluator_trace_path": "executions/execution_b30097ab2e28409ebed281d572fff7a1/input-1-lease-1/test-attempt_1d1e3a0428d3495d9a5bba674680e714/evaluator-trace.json",
+      "execution_id": "execution_b30097ab2e28409ebed281d572fff7a1",
+      "id": "test:execution_b30097ab2e28409ebed281d572fff7a1:1:1:version_fe4e08e5a67349dfa9821631489868d0",
+      "input_revision": 1,
+      "reason": "重放一次即产出单个中文 JSON（interview_points.json），三个顶层键、条目数、逐字原文引用、模糊表态归入「未确认信息」以及「下一步」仅含未执行动作均符合要求，未见缺失的必需要求。唯一附带说明是执行器在对话中汇报的各条检查结果，不在交付文件内，不影响交付的简洁性。",
+      "recipe_id": "recipe_e1056917f2164b8aa69472ec6586de30",
+      "round": 1,
+      "rubrics_version_id": "version_c3ca7be561224642a96a7c09fa2d5019",
+      "score": 1,
+      "scores": [
+        {
+          "criterion_id": "c1",
+          "evidence": "test/interview_points.json (material_id null): single JSON object whose top-level keys are exactly 「明确表达」「未确认信息」「下一步」; the fragment was read from material_ea5a83cb7d1041619687aaced9d129d8/1 (offset 0, end 166, no further pages) per test/executor-trace.json.",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "c2",
+          "evidence": "test/executor-trace.json shows one write_output to interview_points.json (834 bytes) plus one read-back; no external retrieval, no code execution, no auxiliary/intermediate files, no draft versions. Deliverable contains only the JSON object.",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "c3",
+          "evidence": "test/interview_points.json: 明确表达 1 条、未确认信息 1 条、下一步 2 条 (all ≤2); every entry has exactly 「内容」+「证据」, and each 证据 matches the input verbatim, e.g. 「我只完成过 60 条错误样本整理，没有做模型训练。」 and 「下一次先画错误分类与人工复核流程。」 in material_ea5a83cb7d1041619687aaced9d129d8/1.",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "c4",
+          "evidence": "The vague statement 「对方好像说两周看效果，没记清是内部演示还是正式上线，不能当作承诺。」 (material_ea5a83cb7d1041619687aaced9d129d8/1) is placed under 「未确认信息」 in test/interview_points.json, stating the unconfirmed scope and that it cannot be a commitment.",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "c5",
+          "evidence": "test/interview_points.json 「明确表达」 keeps the reported scope exactly: 内容 「只完成过 60 条错误样本整理，没有做模型训练。」 with the same sentence as 证据, no inflation or extrapolation.",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "c6",
+          "evidence": "test/interview_points.json 「下一步」 lists only unexecuted actions: 「下一次先画出错误分类与人工复核流程。」 and 「明天问清交付物和验收负责人。」, both future per the input; the completed sample-sorting action appears only in 「明确表达」, not repeated.",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "c7",
+          "evidence": "test/interview_points.json is entirely Chinese with the specified keys 「明确表达」「未确认信息」「下一步」 and fields 「内容」「证据」, containing no explanatory prose or extra text.",
+          "score": 1,
+          "status": "verified"
+        }
+      ],
+      "status": "passed",
+      "trace_path": "executions/execution_b30097ab2e28409ebed281d572fff7a1/input-1-lease-1/test-attempt_1d1e3a0428d3495d9a5bba674680e714/executor-trace.json",
+      "version_id": "version_fe4e08e5a67349dfa9821631489868d0",
+      "workspace": "executions/execution_b30097ab2e28409ebed281d572fff7a1/input-1-lease-1/test-attempt_1d1e3a0428d3495d9a5bba674680e714/outputs"
+    }
+  ],
+  "result": {
+    "provisional": false,
+    "published": true,
+    "test_status": "passed"
+  },
+  "error": null,
+  "created_at": 1797219539.865697,
+  "updated_at": 1797219631.8369932,
+  "name": "面试片段要点梳理为三类简洁 JSON",
+  "progress_percent": 100,
+  "evidence": [
+    {
+      "path": "context.md",
+      "locator": "material_ea5a83cb7d1041619687aaced9d129d8/0",
+      "role": "context",
+      "sha256": "646ebf2687f955ebcf854d909c2c77dc806e65c1fa9212b19b60c53ed83e6256",
+      "size": 633
+    },
+    {
+      "path": "note.txt",
+      "locator": "material_ea5a83cb7d1041619687aaced9d129d8/1",
+      "role": "input",
+      "sha256": "6acffea51b2513ab6284c370d3cba413e578eaba1e5c43cc4e9f6b69eb06288e",
+      "size": 414
+    },
+    {
+      "path": "accepted.json",
+      "locator": "material_ea5a83cb7d1041619687aaced9d129d8/2",
+      "role": "artifact",
+      "sha256": "075346723a900e67bc26f9409dd17fd89e73d2b737bd85c1267fa5b5d5c9c7bc",
+      "size": 537
+    },
+    {
+      "path": "acceptance.txt",
+      "locator": "material_ea5a83cb7d1041619687aaced9d129d8/3",
+      "role": "feedback",
+      "sha256": "da7b6b744339ccf217f1937b7458b9c88da7a1ba2412640844c5a07c7f64dc0c",
+      "size": 148
+    }
+  ]
+}

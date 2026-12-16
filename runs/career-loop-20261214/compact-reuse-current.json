@@ -1,0 +1,138 @@
+{
+  "id": "execution_a4b9a63f816d482087af226c2e1a276f",
+  "base_execution_id": null,
+  "status": "completed",
+  "stage": "done",
+  "input_revision": 2,
+  "questions": [],
+  "answers": {},
+  "recipe_id": "recipe_9ee8313e2d9848debb52342aa885899d",
+  "recipe_version_id": "version_2dd372ee938644d4b6b039da2754d006",
+  "rubrics_version_id": "version_0f7836d0c4124904b37acece58415373",
+  "test_results": [
+    {
+      "artifacts": [
+        {
+          "description": "Actual Recipe test output",
+          "locator": "test/output.json",
+          "path": "executions/execution_a4b9a63f816d482087af226c2e1a276f/input-2-lease-1/test-attempt_29ce234fba1a4c1d948ebe3b7648f183/outputs/output.json",
+          "role": "artifact",
+          "sha256": "d798f77b80d57696c31d0549d3f88f975ac3bf2ee83a57d363c3569088313d3b",
+          "size": 855,
+          "snapshot": "executions/execution_a4b9a63f816d482087af226c2e1a276f/input-2-lease-1/test-attempt_29ce234fba1a4c1d948ebe3b7648f183/outputs/output.json"
+        }
+      ],
+      "checks": [],
+      "evaluator_trace_path": "executions/execution_a4b9a63f816d482087af226c2e1a276f/input-2-lease-1/test-attempt_29ce234fba1a4c1d948ebe3b7648f183/evaluator-trace.json",
+      "execution_id": "execution_a4b9a63f816d482087af226c2e1a276f",
+      "id": "test:execution_a4b9a63f816d482087af226c2e1a276f:2:1:version_2dd372ee938644d4b6b039da2754d006",
+      "input_revision": 2,
+      "reason": "交付的单个 JSON 三类齐全、每类不超过 2 条、每条附原文证据，并保留了“不确定是否指有下一轮”的待确认状态，未添加片段外事实。唯一小瑕疵是“下一步”两条用“补上…流程”表述略显笼统，但仍有动词、对象与时间约束，整体满足要求。",
+      "recipe_id": "recipe_9ee8313e2d9848debb52342aa885899d",
+      "round": 1,
+      "rubrics_version_id": "version_0f7836d0c4124904b37acece58415373",
+      "score": 0.96875,
+      "scores": [
+        {
+          "criterion_id": "single_json_structure",
+          "evidence": "test/output.json (material_id null) contains one JSON object with exactly the three keys 明确表达/未确认信息/下一步 and 1/1/2 items respectively, all ≤2; written once via write_output in test/executor-trace.json.",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "no_added_facts",
+          "evidence": "Every content string in test/output.json maps to the input material_7a0818b15255417c8d11a4ba9a7e1f48/1 text: 80 条双人标注/草稿非已验证结果, 继续沟通但不确定是否下一轮, 下次要补的两项; no new people, numbers or conclusions.",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "preserve_uncertainty",
+          "evidence": "test/output.json 未确认信息 content: 「对方说可以继续沟通，但是否指有下一轮尚不清楚，先等正式消息」— matches input 「我不确定是不是指有下一轮，先等正式消息」 and is not upgraded to a confirmed next round.",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "each_item_has_evidence",
+          "evidence": "All 4 entries in test/output.json carry 内容 and 证据 with verbatim short excerpts from material_7a0818b15255417c8d11a4ba9a7e1f48/1, e.g. 「下次要补两件事：标注争议处理流程」.",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "actionable_next_steps",
+          "evidence": "下一步 entries in test/output.json are 「下次补上标注争议处理流程。」and「下次补上线上错误回流和回归频率。」— verb + concrete object with the fragment's 下次 time marker, no vague '持续跟进' wording, though 「补上」 is slightly generic rather than a concrete procedure.",
+          "score": 0.85,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "scope_limited_to_fragment",
+          "evidence": "test/output.json contains only the three short arrays; no full interview review, metric accounting or extra analysis, and all content comes from the 164-char input fragment.",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "no_tools_or_aux_files",
+          "evidence": "test/executor-trace.json shows only read_evidence on material_7a0818b15255417c8d11a4ba9a7e1f48/1, read_output on the staged RECIPE.md (left unchanged), write_output/read_output on output.json; no code execution, network or auxiliary files created.",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "no_self_scoring",
+          "evidence": "The delivered test/output.json contains no self-score, self-check note or revision log; the only self-assessment appears in the executor's chat report, which the host prompt required and which is outside the deliverable.",
+          "score": 0.9,
+          "status": "verified"
+        }
+      ],
+      "status": "passed",
+      "trace_path": "executions/execution_a4b9a63f816d482087af226c2e1a276f/input-2-lease-1/test-attempt_29ce234fba1a4c1d948ebe3b7648f183/executor-trace.json",
+      "version_id": "version_2dd372ee938644d4b6b039da2754d006",
+      "workspace": "executions/execution_a4b9a63f816d482087af226c2e1a276f/input-2-lease-1/test-attempt_29ce234fba1a4c1d948ebe3b7648f183/outputs"
+    }
+  ],
+  "result": {
+    "provisional": false,
+    "published": true,
+    "test_status": "passed"
+  },
+  "error": null,
+  "created_at": 1797218478.3630998,
+  "updated_at": 1797218539.8830602,
+  "name": "从面试随笔中抽取明确表达、未确认信息与下一步的简洁 JSON",
+  "progress_percent": 100,
+  "evidence": [
+    {
+      "path": "context.md",
+      "locator": "material_7a0818b15255417c8d11a4ba9a7e1f48/0",
+      "role": "context",
+      "sha256": "34256c97457e701e8bfde9228e5c647b29ddfbf8770d31ddfac1fef1ebfb93b2",
+      "size": 643
+    },
+    {
+      "path": "new-interview-fragment.txt",
+      "locator": "material_7a0818b15255417c8d11a4ba9a7e1f48/1",
+      "role": "input",
+      "sha256": "c5bcf413332bcf5f16b137df2e28c3ba0dea0c1386b0b5ce247ac3bee90aeaaa",
+      "size": 382
+    },
+    {
+      "path": "accepted-fragment.json",
+      "locator": "material_7a0818b15255417c8d11a4ba9a7e1f48/2",
+      "role": "artifact",
+      "sha256": "dd92d2dfd0c6b25025c114cef902868ce7d6bc6cc43924e99712000f6565b93e",
+      "size": 494
+    },
+    {
+      "path": "requirements.txt",
+      "locator": "material_7a0818b15255417c8d11a4ba9a7e1f48/3",
+      "role": "feedback",
+      "sha256": "beef0a78b377dfdb317c591c44ce0d9c209829992b92de0093faf0cb909ede44",
+      "size": 223
+    },
+    {
+      "path": "recipes/recipe_9ee8313e2d9848debb52342aa885899d/version_2dd372ee938644d4b6b039da2754d006/RECIPE.md",
+      "locator": "material_7a0818b15255417c8d11a4ba9a7e1f48/4",
+      "role": "recipe",
+      "sha256": "fdcc0fd356e51ed3e295a1970c595eee983b37626937ebde962aa0cc59571810",
+      "size": 4582
+    }
+  ]
+}

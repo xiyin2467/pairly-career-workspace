@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "backend": "memory",
+  "runtime": "memory",
+  "user_id": "acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+  "thread_id": null,
+  "episode_uuid": "7400109d-b7ed-4be0-b35c-700b979565a9",
+  "episode_uuids": [
+    "7400109d-b7ed-4be0-b35c-700b979565a9"
+  ],
+  "uuid": "7400109d-b7ed-4be0-b35c-700b979565a9",
+  "processing_status": "pending",
+  "queued_for_extraction": false,
+  "queued_for_sentence_indexing": true,
+  "sentence_count": 0,
+  "episode_recall_ready": false,
+  "thread_summary_status": "not_requested",
+  "community_summary_status": "not_requested",
+  "recall_ready": false,
+  "mode": "semantic",
+  "distill": false,
+  "effective_mode": "semantic",
+  "effective_distill": false
+}

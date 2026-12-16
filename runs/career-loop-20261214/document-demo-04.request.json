@@ -1,0 +1,23 @@
+{
+  "tool": "document_upload",
+  "args": {
+    "file_ids": [
+      "file_8f228268a1a64cdfb7a9c9d607b30ab6"
+    ],
+    "mode": "semantic",
+    "distill": false,
+    "source": {
+      "type": "fictional-career-test",
+      "id": "pairly-fictional-career-loop-20261214-demo-04",
+      "label": "pairly-fictional-career-loop-20261214",
+      "actor": "fictional-candidate-chen-yuan",
+      "intent": "user-authorized-integration-test",
+      "workspace_id": "pairly-fictional-test",
+      "extra": {
+        "synthetic": true,
+        "interview_id": "demo-04",
+        "not_account_owner": true
+      }
+    }
+  }
+}

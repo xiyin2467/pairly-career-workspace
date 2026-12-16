@@ -1,0 +1,131 @@
+{
+  "id": "execution_2b2e8d6e87644e418589f325eb97c1c6",
+  "base_execution_id": null,
+  "status": "completed",
+  "stage": "done",
+  "input_revision": 1,
+  "questions": [],
+  "answers": {},
+  "recipe_id": "recipe_9ee8313e2d9848debb52342aa885899d",
+  "recipe_version_id": "version_2dd372ee938644d4b6b039da2754d006",
+  "rubrics_version_id": "version_0f7836d0c4124904b37acece58415373",
+  "test_results": [
+    {
+      "artifacts": [
+        {
+          "description": "Actual Recipe test output",
+          "locator": "test/extraction.json",
+          "path": "executions/execution_2b2e8d6e87644e418589f325eb97c1c6/input-1-lease-1/test-attempt_59f1a21e685849e1a9064f7a73d00b92/outputs/extraction.json",
+          "role": "artifact",
+          "sha256": "7fb54c11942f39eabba1fe14b4a4e5b11647062aa706344c98e8590cc41cdaee",
+          "size": 1024,
+          "snapshot": "executions/execution_2b2e8d6e87644e418589f325eb97c1c6/input-1-lease-1/test-attempt_59f1a21e685849e1a9064f7a73d00b92/outputs/extraction.json"
+        }
+      ],
+      "checks": [],
+      "evaluator_trace_path": "executions/execution_2b2e8d6e87644e418589f325eb97c1c6/input-1-lease-1/test-attempt_59f1a21e685849e1a9064f7a73d00b92/evaluator-trace.json",
+      "execution_id": "execution_2b2e8d6e87644e418589f325eb97c1c6",
+      "id": "test:execution_2b2e8d6e87644e418589f325eb97c1c6:1:1:version_2dd372ee938644d4b6b039da2754d006",
+      "input_revision": 1,
+      "reason": "本次运行从给定随笔片段生成了单个 extraction.json，三类条目数 1/1/2，每条均附原文证据，且保留了“好像/没记清/先别当作承诺”的不确定性，下一步具体可执行。未发现缺失的必需项；唯一无法执行的是 JSON 自动化解析校验，但主机不支持代码执行，结构已通过回读内容人工确认。",
+      "recipe_id": "recipe_9ee8313e2d9848debb52342aa885899d",
+      "round": 1,
+      "rubrics_version_id": "version_0f7836d0c4124904b37acece58415373",
+      "score": 1,
+      "scores": [
+        {
+          "criterion_id": "single_json_structure",
+          "evidence": "test/extraction.json 为单个 JSON 对象，顶层仅有“明确表达”“未确认信息”“下一步”三键，顺序与 Recipe 一致，条目数分别为 1/1/2，均未超过 2 条。",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "no_added_facts",
+          "evidence": "逐条比对 material_560db9bd58fd4572a46738f690f1351e/1 原文：内容仅涉及“今晚先不改求职方向”“一个月做原型/上线”“知识助手的错误分类、样本和验收流程”“下次问三个问题”，无片段外人物、数字或结论。",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "preserve_uncertainty",
+          "evidence": "未确认条目写为“好像提过一个月要验证方向，尚未记清到底是一个月做原型还是一个月上线，暂不当作承诺”，并列保留原型/上线两种说法，未改写成确定承诺。",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "each_item_has_evidence",
+          "evidence": "test/extraction.json 中 4 个条目均含“内容”与“证据”，证据逐字取自片段原句（如“今晚先不改求职方向。”“下次问：第一个月最希望交付什么？…”）。",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "actionable_next_steps",
+          "evidence": "“下一步”两条为“明天只做一件事：把知识助手的错误分类、样本和验收流程画出来”与“下次询问：第一个月最希望交付什么、模型答错时谁做最终判断、有没有接触用户的机会”，均为动词+明确对象+时间点。",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "scope_limited_to_fragment",
+          "evidence": "交付文件仅含三类抽取条目，无面试复盘、指标核算或其他扩展分析，总大小 1024 字节。",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "no_tools_or_aux_files",
+          "evidence": "test/executor-trace.json 显示仅调用 read_evidence、write_output、read_output 生成 extraction.json，无代码执行、无外部检索、未创建或引用辅助文件。",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "no_self_scoring",
+          "evidence": "test/extraction.json 内部无自评分、自检结论或修订记录（执行器结语中的逐条说明属交付文件之外的汇报，未写入交付物）。",
+          "score": 1,
+          "status": "verified"
+        }
+      ],
+      "status": "passed",
+      "trace_path": "executions/execution_2b2e8d6e87644e418589f325eb97c1c6/input-1-lease-1/test-attempt_59f1a21e685849e1a9064f7a73d00b92/executor-trace.json",
+      "version_id": "version_2dd372ee938644d4b6b039da2754d006",
+      "workspace": "executions/execution_2b2e8d6e87644e418589f325eb97c1c6/input-1-lease-1/test-attempt_59f1a21e685849e1a9064f7a73d00b92/outputs"
+    }
+  ],
+  "result": {
+    "provisional": false,
+    "published": true,
+    "test_status": "passed"
+  },
+  "error": null,
+  "created_at": 1797218190.3157911,
+  "updated_at": 1797218423.3336685,
+  "name": "从面试随笔中抽取明确表达、未确认信息与下一步的简洁 JSON",
+  "progress_percent": 100,
+  "evidence": [
+    {
+      "path": "context.md",
+      "locator": "material_560db9bd58fd4572a46738f690f1351e/0",
+      "role": "context",
+      "sha256": "13573ea8c18ac01fd372d31dd202413882a859880077158342cf1e722be8765c",
+      "size": 687
+    },
+    {
+      "path": "note.txt",
+      "locator": "material_560db9bd58fd4572a46738f690f1351e/1",
+      "role": "input",
+      "sha256": "151c2f82bc7f92a5ca05c286a2ac260b2a2e99a75ac14fceb47a77ee46ee0ff0",
+      "size": 430
+    },
+    {
+      "path": "accepted.json",
+      "locator": "material_560db9bd58fd4572a46738f690f1351e/2",
+      "role": "artifact",
+      "sha256": "6524d5e4f9e32ef37905acacc39d10979f9fac5cf2562a597e3bb9cb727c5fae",
+      "size": 517
+    },
+    {
+      "path": "acceptance.txt",
+      "locator": "material_560db9bd58fd4572a46738f690f1351e/3",
+      "role": "feedback",
+      "sha256": "cf44eb49d80a2a6501608d73fffaa2950df17d057f4e455adc609d62fa9e881a",
+      "size": 228
+    }
+  ]
+}

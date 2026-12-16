@@ -1,0 +1,132 @@
+{
+  "id": "execution_6c87a51ca22e4ca2bcde6d90ba8dd5a6",
+  "base_execution_id": null,
+  "status": "completed",
+  "stage": "done",
+  "input_revision": 2,
+  "questions": [],
+  "answers": {},
+  "recipe_id": "recipe_e1056917f2164b8aa69472ec6586de30",
+  "recipe_version_id": "version_fe4e08e5a67349dfa9821631489868d0",
+  "rubrics_version_id": "version_c3ca7be561224642a96a7c09fa2d5019",
+  "test_results": [
+    {
+      "artifacts": [
+        {
+          "description": "Actual Recipe test output",
+          "locator": "test/result.json",
+          "path": "executions/execution_6c87a51ca22e4ca2bcde6d90ba8dd5a6/input-2-lease-1/test-attempt_ec4fb1fbfe0847909abb9814ebdf219e/outputs/result.json",
+          "role": "artifact",
+          "sha256": "3ce8f6ade442776451cc049a67e84b1296446eb598f458c1af370eb1d7c2bc6f",
+          "size": 971,
+          "snapshot": "executions/execution_6c87a51ca22e4ca2bcde6d90ba8dd5a6/input-2-lease-1/test-attempt_ec4fb1fbfe0847909abb9814ebdf219e/outputs/result.json"
+        }
+      ],
+      "checks": [],
+      "evaluator_trace_path": "executions/execution_6c87a51ca22e4ca2bcde6d90ba8dd5a6/input-2-lease-1/test-attempt_ec4fb1fbfe0847909abb9814ebdf219e/evaluator-trace.json",
+      "execution_id": "execution_6c87a51ca22e4ca2bcde6d90ba8dd5a6",
+      "id": "test:execution_6c87a51ca22e4ca2bcde6d90ba8dd5a6:2:1:version_fe4e08e5a67349dfa9821631489868d0",
+      "input_revision": 2,
+      "reason": "回放生成了一个中文 JSON 交付（三类各两条、附原文短引），事实与不确定边界基本忠实；但执行过程多次改写结果文件并在答复中逐条自评分，违反“只输出一次 JSON、不循环改写、不自评分”的要求，答复还夹带大量解释性文字。因此平均分约 0.80，恰在阈值边缘，主要失分在单次输出/简洁性两项。",
+      "recipe_id": "recipe_e1056917f2164b8aa69472ec6586de30",
+      "round": 1,
+      "rubrics_version_id": "version_c3ca7be561224642a96a7c09fa2d5019",
+      "score": 0.7999999999999999,
+      "scores": [
+        {
+          "criterion_id": "c1",
+          "evidence": "test/result.json (material_id null, locator test/result.json) is a single JSON object whose top-level keys are exactly 「明确表达」「未确认信息」「下一步」, no extras.",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "c2",
+          "evidence": "trace test/executor-trace.json shows repeated write_output calls to result.json (first at trace offset ~8377, again at ~10450, ~11631, final sha 3ce8f6…) plus read-backs before the final version, i.e. loop rewriting of the deliverable; the final assistant message also contains an explicit self-scoring list (\"c1 通过… c7 通过…\"). No external retrieval or code execution occurred, but the one-shot/no-self-rating requirement is violated.",
+          "score": 0.2,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "c3",
+          "evidence": "In test/result.json each category has 2 items (≤2), each with exactly 「内容」 and 「证据」; quotes are verbatim substrings of material_1d1b12f86bbe435ea23399319a4aba05/1 (e.g. \"没有，自动评测是这次准备的提案。\", \"我过去只整理过 60 条错误样本。\", \"不确定是否有下一轮，等待正式通知。\") and match their 内容.",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "c4",
+          "evidence": "test/result.json 「未确认信息」 holds \"不确定是否有下一轮，等待正式通知。\" (marked 尚未确认/不能当作承诺) and \"可以继续保持沟通。\" (marked 只是模糊表态，具体安排与承诺均未确认), both quoted from the fragment.",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "c5",
+          "evidence": "test/result.json 「明确表达」 faithfully states the proposal-not-live fact and the limited scope \"过去只整理过 60 条错误样本。\", with quotes \"没有，自动评测是这次准备的提案。\" and \"我过去只整理过 60 条错误样本。\" — no overstatement.",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "c6",
+          "evidence": "Both 「下一步」 items are unexecuted future actions quoted from \"下次先补一份复核分歧记录表，再确认线上抽样频率。\": \"下次先补一份复核分歧记录表。\" and \"之后再确认线上抽样频率。\"; nothing completed is presented as a next step.",
+          "score": 0.9,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "c7",
+          "evidence": "The result.json body is Chinese with the requested key/field names and is concise, but the delivered response (trace test/executor-trace.json, final assistant message) wraps the JSON in a Markdown code block and adds lengthy explanatory and self-check paragraphs, so the output is not free of extra explanatory text.",
+          "score": 0.5,
+          "status": "verified"
+        }
+      ],
+      "status": "failed",
+      "trace_path": "executions/execution_6c87a51ca22e4ca2bcde6d90ba8dd5a6/input-2-lease-1/test-attempt_ec4fb1fbfe0847909abb9814ebdf219e/executor-trace.json",
+      "version_id": "version_fe4e08e5a67349dfa9821631489868d0",
+      "workspace": "executions/execution_6c87a51ca22e4ca2bcde6d90ba8dd5a6/input-2-lease-1/test-attempt_ec4fb1fbfe0847909abb9814ebdf219e/outputs"
+    }
+  ],
+  "result": {
+    "provisional": false,
+    "published": false,
+    "test_status": "failed"
+  },
+  "error": null,
+  "created_at": 1797219737.755235,
+  "updated_at": 1797219854.5960305,
+  "name": "面试片段要点梳理为三类简洁 JSON",
+  "progress_percent": 100,
+  "evidence": [
+    {
+      "path": "context.md",
+      "locator": "material_1d1b12f86bbe435ea23399319a4aba05/0",
+      "role": "context",
+      "sha256": "25ee9049e9deb8c85432602730cbbe64cfe06d81bae6b045aecf44e99ad29c74",
+      "size": 627
+    },
+    {
+      "path": "note.txt",
+      "locator": "material_1d1b12f86bbe435ea23399319a4aba05/1",
+      "role": "input",
+      "sha256": "6bc90d3c1edec042c8a7b9d57c68ef9e4295e3590c69f975d7297f7713f8d0db",
+      "size": 469
+    },
+    {
+      "path": "accepted.json",
+      "locator": "material_1d1b12f86bbe435ea23399319a4aba05/2",
+      "role": "artifact",
+      "sha256": "f17db8f0a4fd0dfd6f0e103487f3564ff78d12b65a660248ef6d37f4172fe716",
+      "size": 484
+    },
+    {
+      "path": "acceptance.txt",
+      "locator": "material_1d1b12f86bbe435ea23399319a4aba05/3",
+      "role": "feedback",
+      "sha256": "da7b6b744339ccf217f1937b7458b9c88da7a1ba2412640844c5a07c7f64dc0c",
+      "size": 148
+    },
+    {
+      "path": "recipes/recipe_e1056917f2164b8aa69472ec6586de30/version_fe4e08e5a67349dfa9821631489868d0/RECIPE.md",
+      "locator": "material_1d1b12f86bbe435ea23399319a4aba05/4",
+      "role": "recipe",
+      "sha256": "6552e7d1b532d5ec71e5f7335a893ce1304ea1472373ccae7ef887ce787723de",
+      "size": 3642
+    }
+  ]
+}

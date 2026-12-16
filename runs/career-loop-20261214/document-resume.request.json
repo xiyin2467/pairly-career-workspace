@@ -1,0 +1,23 @@
+{
+  "tool": "document_upload",
+  "args": {
+    "file_ids": [
+      "file_368052989974477984bb7c18b1e0f32d"
+    ],
+    "mode": "semantic",
+    "distill": false,
+    "source": {
+      "type": "fictional-career-test",
+      "id": "pairly-fictional-career-loop-20261214-resume",
+      "label": "pairly-fictional-career-loop-20261214",
+      "actor": "fictional-candidate-chen-yuan",
+      "intent": "user-authorized-integration-test",
+      "workspace_id": "pairly-fictional-test",
+      "extra": {
+        "synthetic": true,
+        "interview_id": "resume",
+        "not_account_owner": true
+      }
+    }
+  }
+}

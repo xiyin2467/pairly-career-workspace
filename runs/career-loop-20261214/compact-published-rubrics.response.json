@@ -1,0 +1,153 @@
+{
+  "archived_at": null,
+  "created_at": 1797218377.7142465,
+  "description": "",
+  "id": "rubrics_b515b26695df4d62a992d19b6d7449e0",
+  "name": "Rubrics for execution_2b2e8d6e87644e418589f325eb97c1c6",
+  "revision": 2,
+  "updated_at": 1797218377.714395,
+  "latest_version_id": "version_0f7836d0c4124904b37acece58415373",
+  "selected_version": {
+    "content": {
+      "criteria": [
+        {
+          "description": "交付为一次性的单个 JSON 对象，包含“明确表达”“未确认信息”“下一步”三类，且每类条目不超过 2 条。",
+          "evidence": [
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/0",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            },
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/2",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            }
+          ],
+          "id": "single_json_structure",
+          "required": true,
+          "source": "task"
+        },
+        {
+          "description": "所有条目内容均可追溯到给定片段，不添加片段中不存在的事实、人物、数字或结论。",
+          "evidence": [
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/3",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            },
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/1",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            }
+          ],
+          "id": "no_added_facts",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "未记清的信息保留为待确认状态（例如首月目标是做原型还是上线），不改写成确定性表述或团队正式承诺。",
+          "evidence": [
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/3",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            },
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/1",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            }
+          ],
+          "id": "preserve_uncertainty",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "每一个输出条目都附带对应的原文短证据引用。",
+          "evidence": [
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/3",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            },
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/2",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            }
+          ],
+          "id": "each_item_has_evidence",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "“下一步”条目为具体可执行的动作，而非笼统意愿或方向性表述。",
+          "evidence": [
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/3",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            },
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/1",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            }
+          ],
+          "id": "actionable_next_steps",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "只处理给定片段，交付为简洁结果，不产出完整面试复盘、指标核算或其他超出该范围的扩展分析。",
+          "evidence": [
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/0",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            },
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/3",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            }
+          ],
+          "id": "scope_limited_to_fragment",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "交付过程中不运行代码、不检索外部资料、不创建或引用辅助文件。",
+          "evidence": [
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/3",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            },
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/0",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            }
+          ],
+          "id": "no_tools_or_aux_files",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "交付中不含自评分、自检或循环改写步骤。",
+          "evidence": [
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/3",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            },
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/0",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            }
+          ],
+          "id": "no_self_scoring",
+          "required": true,
+          "source": "user_feedback"
+        }
+      ],
+      "pass_threshold": 0.8
+    },
+    "created_at": 1797218377.714391,
+    "id": "version_0f7836d0c4124904b37acece58415373",
+    "number": 1,
+    "object_id": "rubrics_b515b26695df4d62a992d19b6d7449e0",
+    "provenance": {
+      "execution_id": "execution_2b2e8d6e87644e418589f325eb97c1c6",
+      "input_revision": 1
+    }
+  }
+}

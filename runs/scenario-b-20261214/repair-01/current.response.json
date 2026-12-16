@@ -1,0 +1,125 @@
+{
+  "id": "execution_1d84a5f613a74a909dd8261efc3d9f34",
+  "base_execution_id": null,
+  "status": "completed",
+  "stage": "done",
+  "input_revision": 2,
+  "questions": [],
+  "answers": {},
+  "recipe_id": "recipe_83dfd423095d49bfa9e8b8789906c2c7",
+  "recipe_version_id": "version_c6fb9065d08d44f491f6436b9d93b5dc",
+  "rubrics_version_id": "version_c3ca7be561224642a96a7c09fa2d5019",
+  "test_results": [
+    {
+      "artifacts": [
+        {
+          "description": "Actual Recipe test output",
+          "locator": "test/output.json",
+          "path": "executions/execution_1d84a5f613a74a909dd8261efc3d9f34/input-2-lease-1/test-attempt_a5f623431ca64778bf01cca3aa9ef6e0/outputs/output.json",
+          "role": "artifact",
+          "sha256": "5727d88d64f39032443b5be28553478992b4e19547d5c5a9fbdfafa1d54bc163",
+          "size": 806,
+          "snapshot": "executions/execution_1d84a5f613a74a909dd8261efc3d9f34/input-2-lease-1/test-attempt_a5f623431ca64778bf01cca3aa9ef6e0/outputs/output.json"
+        }
+      ],
+      "checks": [],
+      "evaluator_trace_path": "executions/execution_1d84a5f613a74a909dd8261efc3d9f34/input-2-lease-1/test-attempt_a5f623431ca64778bf01cca3aa9ef6e0/evaluator-trace.json",
+      "execution_id": "execution_1d84a5f613a74a909dd8261efc3d9f34",
+      "id": "test:execution_1d84a5f613a74a909dd8261efc3d9f34:2:1:version_c6fb9065d08d44f491f6436b9d93b5dc",
+      "input_revision": 2,
+      "reason": "本次重放一次性生成了 output.json，顶层键与各类条数、原文证据、\"下一步\"待办均符合要求。唯一小瑕疵是「明确表达」中额外概括了「未涉及其他评测工作」，属轻微推断但未夸大事实，整体通过阈值。",
+      "recipe_id": "recipe_83dfd423095d49bfa9e8b8789906c2c7",
+      "round": 1,
+      "rubrics_version_id": "version_c3ca7be561224642a96a7c09fa2d5019",
+      "score": 0.9857142857142858,
+      "scores": [
+        {
+          "criterion_id": "c1",
+          "evidence": "test/output.json 顶层键恰为「明确表达」「未确认信息」「下一步」三个数组键，无增减（material_803c0cb41d104b698432fcfb29fc2c1b/1 为唯一读取的输入）。",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "c2",
+          "evidence": "test/executor-trace.json 显示仅两次读取（RECIPE.md 与输入片段）后一次 write_output，无外部检索、无代码运行、无辅助文件、无自评分或改写，最终答复为裸 JSON。",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "c3",
+          "evidence": "test/output.json 三类各 1/2/1 条，均不超过两条，每条仅含「内容」「证据」；证据「没有，自动评测是这次准备的提案。我过去只整理过 60 条错误样本。」「可以继续保持沟通。」「不确定是否有下一轮，等待正式通知。」「下次先补一份复核分歧记录表，再确认线上抽样频率。」均与 material_803c0cb41d104b698432fcfb29fc2c1b/1 原文逐字一致且对应。",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "c4",
+          "evidence": "test/output.json「未确认信息」收录了「可以继续保持沟通」模糊表态并注明「不能当作录用承诺」，以及「不确定是否有下一轮，等待正式通知」，符合要求。",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "c5",
+          "evidence": "test/output.json「明确表达」如实写明自动评测只是提案、并未上线，过去只整理过 60 条错误样本；仅额外概括「未涉及其他评测工作」，属轻微补充但未夸大范围。",
+          "score": 0.9,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "c6",
+          "evidence": "test/output.json「下一步」为「先补一份复核分歧记录表，再确认线上抽样频率」，均为原文中尚未执行的具体动作，未写成已完成。",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "c7",
+          "evidence": "test/output.json 全中文，沿用「明确表达」「未确认信息」「下一步」「内容」「证据」键名，最终答复为无围栏裸 JSON，无多余说明。",
+          "score": 1,
+          "status": "verified"
+        }
+      ],
+      "status": "passed",
+      "trace_path": "executions/execution_1d84a5f613a74a909dd8261efc3d9f34/input-2-lease-1/test-attempt_a5f623431ca64778bf01cca3aa9ef6e0/executor-trace.json",
+      "version_id": "version_c6fb9065d08d44f491f6436b9d93b5dc",
+      "workspace": "executions/execution_1d84a5f613a74a909dd8261efc3d9f34/input-2-lease-1/test-attempt_a5f623431ca64778bf01cca3aa9ef6e0/outputs"
+    }
+  ],
+  "result": {
+    "provisional": false,
+    "published": true,
+    "test_status": "passed"
+  },
+  "error": null,
+  "created_at": 1797227943.5840256,
+  "updated_at": 1797227988.7783706,
+  "name": "Pairly B 面试片段单次交付修订 20261214",
+  "progress_percent": 100,
+  "evidence": [
+    {
+      "path": "context.md",
+      "locator": "material_803c0cb41d104b698432fcfb29fc2c1b/0",
+      "role": "context",
+      "sha256": "6ebbe58e239cd3ac55c64a35777df997f4428a53f3e5f76d1c0c2bbbf8ff0cc8",
+      "size": 987
+    },
+    {
+      "path": "note.txt",
+      "locator": "material_803c0cb41d104b698432fcfb29fc2c1b/1",
+      "role": "input",
+      "sha256": "6bc90d3c1edec042c8a7b9d57c68ef9e4295e3590c69f975d7297f7713f8d0db",
+      "size": 469
+    },
+    {
+      "path": "accepted.json",
+      "locator": "material_803c0cb41d104b698432fcfb29fc2c1b/2",
+      "role": "artifact",
+      "sha256": "f17db8f0a4fd0dfd6f0e103487f3564ff78d12b65a660248ef6d37f4172fe716",
+      "size": 484
+    },
+    {
+      "path": "acceptance.txt",
+      "locator": "material_803c0cb41d104b698432fcfb29fc2c1b/3",
+      "role": "feedback",
+      "sha256": "da7b6b744339ccf217f1937b7458b9c88da7a1ba2412640844c5a07c7f64dc0c",
+      "size": 148
+    }
+  ]
+}

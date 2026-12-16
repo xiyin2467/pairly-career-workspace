@@ -1,0 +1,2488 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pairly · 个人面试复盘</title><style>*{box-sizing:border-box}
+:root{--bg:#f8f9fb;--blue:#3877eb;--text:#252a34;--gray:#89909d;--line:#e9ecf1}
+body{margin:0;background:var(--bg);color:var(--text);font:14px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+button,input,textarea,select{font:inherit;color:inherit}
+button{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;background:none;cursor:pointer;padding:0;transition:background .15s,color .15s}button:disabled{opacity:.5;cursor:wait}
+button:focus-visible,summary:focus-visible{outline:3px solid #3877eb55;outline-offset:4px}
+svg{width:19px;height:19px;flex-shrink:0;stroke-width:1.65}
+header{position:fixed;inset:0 auto 0 0;width:226px;background:#f1f3f7;border-right:1px solid #e8ebf0;padding:33px 18px 22px;display:flex;flex-direction:column;z-index:5}
+.brand{display:flex;gap:12px;align-items:center;font-size:24px;letter-spacing:-.9px;font-weight:650;padding:0 12px}
+.brandmark{color:white;background:#303c51;width:35px;height:38px;border-radius:12px;display:grid;place-items:center}.brandmark svg{width:24px;height:24px;stroke-width:2}
+.brand small{display:block;font-size:10px;letter-spacing:.5px;font-weight:400;color:#8c94a1;margin-top:1px}
+.nav-label{font-size:10px;letter-spacing:1.3px;color:#9ba3af;padding:0 15px;margin:43px 0 12px}
+nav{display:flex;flex-direction:column;gap:7px}
+nav button{justify-content:flex-start;text-align:left;width:100%;padding:12px 15px;border-radius:11px;color:#727c8d;font-size:14px;gap:12px}
+nav button:hover{background:#e7ebf2}nav button.on{background:white;color:#3267ce;box-shadow:0 2px 5px #25334c05;font-weight:550}
+nav b{margin-left:auto;font-size:11px;font-weight:500;background:#eef3fe;padding:1px 7px;border-radius:6px}
+.sidebar-bottom{margin-top:auto}
+.local-user{display:flex;gap:10px;align-items:center;border-top:1px solid #e1e6ee;padding:22px 10px 17px;font-size:12px}
+.local-user>span{display:grid;place-items:center;width:32px;height:32px;background:#e2e7ef;border:1px solid #d9e0ea;color:#68768d;border-radius:50%;font-size:11px}
+.local-user small{display:block;color:#96a0ae;font-size:10px}
+.status{padding:7px 12px;font-size:10px;color:#8994a4;width:100%;justify-content:flex-start;gap:7px}.status>svg{margin-left:auto;width:12px;height:12px}
+.dot{width:5px;height:5px;background:#adb5c2;border-radius:50%}.dot.live{background:#56ae86}
+main{margin-left:226px;min-height:100dvh}
+.topline{height:67px;border-bottom:1px solid var(--line);padding:0 48px;display:flex;justify-content:space-between;align-items:center;color:#8d96a4;font-size:11px;letter-spacing:.1px}
+.topline em{font-style:normal;color:#c5cbd5;margin:0 12px}
+.local-label{display:flex;gap:6px;align-items:center;color:#a4adba;font-size:10px}.local-label svg{width:12px;height:12px}
+.page-content{width:min(1120px,100%);padding:38px 48px 64px;margin:auto}
+h1,h2,h3,p{margin:0}h1{font-size:29px;font-weight:650;line-height:1.4;letter-spacing:-1px;margin:5px 0 24px}
+h2{font-size:16px;font-weight:600;letter-spacing:-.3px}h3{font-size:14px;font-weight:550}
+.page-heading{margin-bottom:30px}.eyebrow{font-size:9px;color:#9ba5b5;letter-spacing:2.1px;font-weight:550}
+.page-heading h1{margin:8px 0 8px;font-size:32px}.page-heading p{color:#8a94a3;font-size:13px;letter-spacing:.4px}
+.workspace-grid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(250px,1fr);gap:28px;align-items:stretch}
+.intake{background:white;border:1px solid #e6eaf0;border-radius:18px;padding:25px 26px 22px;box-shadow:0 5px 20px #24365302}
+.panel-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}.panel-heading h2{font-size:15px}.badge{font-size:9px;color:#9aa4b4}
+.dropzone{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;border:1px dashed #cdd7e6;background:linear-gradient(145deg,#f9fbff,#f5f8fd);border-radius:11px;padding:24px 8px;cursor:pointer}
+.dropzone:hover,.dropzone.drag{border-color:#799fe8;background:#edf4ff}
+.upload-glyph{width:38px;height:38px;background:white;border-radius:10px;border:1px solid #e4ebf6;display:grid;place-items:center;color:#7e9cce;box-shadow:0 3px 7px #3d6baa06;margin-bottom:2px}
+.dropzone strong{font-size:12px;font-weight:500;color:#69768c}.dropzone>span:last-of-type{font-size:10px;color:#a3adbc}
+.or{display:flex;align-items:center;gap:12px;font-size:10px;color:#afb5c0;margin:19px 0 14px}.or span{height:1px;background:#edf0f4;flex:1}
+#quicktext{resize:vertical;min-height:125px;background:white;border:0;padding:0 2px;margin:0;box-shadow:none;font-size:12px;line-height:1.9;border-radius:3px}#quicktext::placeholder{color:#b1bac8}
+.intake-footer{display:flex;justify-content:space-between;align-items:center;padding-top:17px;border-top:1px solid #f0f2f5;margin-top:10px}
+.intake-footer>span{font-size:9px;color:#a8b1bf;display:flex;gap:5px;align-items:center}.intake-footer>span svg{width:12px;height:12px}
+.primary{background:var(--blue);color:white;padding:10px 17px;border-radius:9px;font-size:12px;font-weight:500;box-shadow:0 3px 7px #3877eb12}
+.primary:hover{background:#2668de}.primary svg{width:15px;height:15px}.draft-link{font-size:11px;color:var(--blue);margin-top:17px}
+.context{padding:25px 12px 16px 4px}.mini-label{color:#9ba8ba;font-size:10px;letter-spacing:.6px}
+.context h2{font-size:22px;line-height:1.7;letter-spacing:.2px;font-weight:500;color:#59687e;margin:12px 0 24px}
+.process{display:flex;flex-direction:column;gap:24px}.process>div{display:flex;gap:12px;position:relative}
+.process>div:not(:last-child):after{content:'';height:24px;width:1px;background:#e3e8f1;position:absolute;left:10px;top:27px}
+.process>div>span{width:21px;height:21px;border:1px solid #dfe6f0;border-radius:50%;font:10px/21px Arial;color:#94a4b9;text-align:center;flex-shrink:0}
+.process h3{font-size:12px;color:#748197;font-weight:500}.process p{font-size:10px;color:#a0aaba;margin-top:4px}
+.context-foot{margin-top:28px;font-size:9px;color:#a0abba;display:flex;align-items:center;gap:7px}.context-foot svg{width:14px;height:14px}
+.history{margin-top:34px}.history-heading{display:flex;align-items:center;gap:12px;margin-bottom:14px}.history-heading h2{font-size:14px}.history-heading small{font-size:10px;color:#a4aebb}
+.empty-history{display:flex;align-items:center;gap:12px;border-top:1px solid #e5eaf0;padding:23px 8px;color:#98a2b1;font-size:11px}
+.empty-history svg{color:#bdc6d3;width:24px;height:24px}.empty-history small{display:block;font-size:10px;color:#b1bac7;margin-top:3px}
+.row,.actions,.tags{display:flex;align-items:center;gap:10px}.between{justify-content:space-between}.row h1{margin:5px 0 24px}
+.heading,.intro{margin-bottom:18px}.sectionTitle{font-size:15px;margin:28px 0 12px}
+.card,.group{background:white;border:1px solid var(--line);border-radius:15px;margin-bottom:20px}
+.card{padding:24px}.card p,dialog p{font-size:13px;line-height:1.9;color:#8993a2;margin:10px 0 16px}.group{overflow:hidden}
+.listrow{display:flex;text-align:left;justify-content:flex-start;padding:18px 20px;width:100%;color:#66738a;font-size:13px;gap:13px}
+.listrow+.listrow{border-top:1px solid var(--line)}.listrow:hover{background:#f8fafe}
+.listrow i{display:grid;place-items:center;color:#7c95bc;background:#eff4fc;width:32px;height:32px;border-radius:9px}
+.listrow span{flex:1;min-width:0;overflow-wrap:anywhere}.listrow small{display:block;font-size:10px;margin-top:3px;color:#a3adba}.listrow>svg{width:13px;color:#afb9c7}
+small,.muted,.foot,.intro{font-size:12px;color:#9ba5b4}
+.outline{background:#eef3fc;color:#5c82be;padding:10px 15px;border-radius:9px;font-size:12px}
+.link,.danger,.accent{font-size:12px;color:#6287c5}.danger{color:#c57474;margin-left:auto}.actions,.tags{flex-wrap:wrap;margin:16px 0 0}
+input:not([hidden]):not([type=checkbox]),textarea,select{width:100%;padding:12px 14px;border:1px solid #e7ebf1;border-radius:9px;outline:none;background:#fafbfd;display:block;margin:8px 0 18px}
+input:focus,textarea:focus,select:focus{border-color:#a6bfe9;box-shadow:0 0 0 3px #3877eb07}
+textarea{min-height:95px;resize:vertical;line-height:1.8}input::placeholder,textarea::placeholder{color:#b1bac8}
+label{font-size:12px;color:#748195}.fields{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+.note,pre{padding:14px;border-radius:10px;background:#f5f7fa;white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;line-height:1.8;margin:14px 0;color:#7c889a}
+.note small{display:block;margin-bottom:4px}pre,.steps{max-height:300px;overflow:auto}.steps label{display:block;padding:7px}.steps input{margin-right:8px}
+.tags{margin:14px 0}.chip{background:#f0f3f8;color:#8b99ad;border-radius:6px;padding:4px 8px;font-size:10px}.chip.green{background:#ecf6f1;color:#79a28b}
+.tabs{display:flex;gap:3px;background:#eaf0f6;border-radius:9px;padding:3px}.tabs button{padding:7px 13px;font-size:12px;border-radius:7px;color:#8e9caf}.tabs .on{background:white;color:#667d9e}
+summary{cursor:pointer;font-weight:500;font-size:13px;color:#71839d}summary small{display:block;margin-top:4px;font-weight:400}
+.upload{cursor:pointer}input[hidden]{display:none}
+.foot{margin-top:18px;font-size:11px;display:flex;gap:6px;align-items:center;justify-content:center}.foot svg{width:13px;height:13px}
+.welcome{padding:48px 24px;text-align:center;background:white;border:1px solid var(--line);border-radius:15px;margin-bottom:20px}.welcome i{display:none}.welcome p{color:#9ba5b3;font-size:13px;margin:10px 0 20px}
+dialog{border:1px solid #e7ebf2;border-radius:18px;padding:27px;width:min(560px,94%);max-height:87dvh;box-shadow:0 20px 100px #23304722;color:var(--text)}
+dialog::backdrop{background:#2330473d;backdrop-filter:blur(5px)}.notice{color:#ae7b56;font-size:12px;margin-top:12px}
+#toast{position:fixed;bottom:35px;left:calc(50% + 113px);transform:translateX(-50%);background:#36435aee;color:white;border-radius:10px;padding:11px 20px;z-index:20;font-size:12px;max-width:85%;pointer-events:none}#toast:empty{display:none}
+.page-content>h1{margin-bottom:28px}body[data-page="6"] .page-content,body[data-page="5"] .page-content{max-width:930px}
+.page-content,article,section,aside{min-width:0;overflow-wrap:anywhere}
+@media(min-width:1500px){.page-content{padding-top:48px}.workspace-grid{gap:40px}.context{padding-left:14px}}
+@media(max-width:1100px){header{width:195px;padding-left:12px;padding-right:12px}main{margin-left:195px}.page-content{padding:30px}.topline{padding:0 30px}.workspace-grid{grid-template-columns:minmax(0,1.6fr) minmax(205px,1fr);gap:20px}.intake{padding:20px}.context h2{font-size:20px}.process p{font-size:9px}.intake-footer>span{display:none}.intake-footer{justify-content:flex-end}}
+@media(max-width:900px){.workspace-grid{grid-template-columns:1fr}.context{display:none}.page-content{max-width:750px}.intake-footer>span{display:flex}.intake-footer{justify-content:space-between}}
+@media(max-width:650px){
+header{position:relative;width:auto;height:64px;padding:16px 22px;flex-direction:row;justify-content:space-between;align-items:center;background:#f8f9fb;border:0}.brand{padding:0;gap:9px;font-size:21px}.brandmark{height:29px;width:29px;border-radius:9px}.brandmark svg{width:20px;height:20px}.brand small,.nav-label,.local-user{display:none}
+.sidebar-bottom{margin:0}.status{font-size:9px;padding:0}.status svg{display:none}
+nav{position:fixed;bottom:0;left:0;right:0;flex-direction:row;background:#ffffffed;backdrop-filter:blur(20px);padding:9px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid #e7ebf0;gap:0}
+nav button{justify-content:center;flex:1;flex-direction:column;text-align:center;width:auto;font-size:10px;gap:4px;border-radius:0;padding:2px;color:#9aa4b4}nav button.on{background:none;box-shadow:none;color:#3877eb}nav button b{display:none}nav button svg{width:21px;height:21px}
+main{margin:0;min-height:calc(100dvh - 64px)}.topline{display:none}.page-content{padding:18px 22px 105px}
+.page-heading{margin-bottom:23px}.eyebrow{font-size:8px;letter-spacing:1.8px}.page-heading h1{font-size:29px;margin:7px 0}.page-heading p{font-size:11px}
+.intake{padding:20px 18px;border-radius:15px}.panel-heading{margin-bottom:18px}.panel-heading h2{font-size:13px}.dropzone{padding:21px 5px}.dropzone strong{font-size:11px}.dropzone>span:last-of-type{font-size:9px}
+.or{margin:17px 0 12px}#quicktext{min-height:125px;font-size:14px}.intake-footer>span{font-size:8px}.intake-footer>span svg{width:10px}
+.primary{font-size:11px;padding:10px 13px}.history{margin-top:27px}.empty-history{padding:20px 2px}.history-heading{margin-bottom:10px}
+.card{padding:19px}.fields{grid-template-columns:1fr}h1{font-size:27px}input,textarea,select{font-size:16px}.note,pre{font-size:12px}.page-content>h1{margin-bottom:20px}
+#toast{left:50%;bottom:90px}.row.between{flex-wrap:wrap}.listrow{padding:15px}.tabs button{padding:7px 10px;font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+
+/* Keep supporting text legible at normal browser zoom. */
+.page-heading p{color:#79869a;font-size:14px}
+.dropzone strong{font-size:13px;color:#61718a}
+.dropzone>span:last-of-type{font-size:11px;color:#8d9bb0}
+.context h3{font-size:13px;color:#60718b}
+.context p{font-size:11px;color:#8898af}
+.mini-label,.context-foot{font-size:10px;color:#8999af}
+#quicktext{font-size:13px}
+#quicktext::placeholder{color:#99a7bb}
+.badge,.intake-footer>span{color:#91a0b5;font-size:10px}
+.empty-history{font-size:12px;color:#8999b0}
+.empty-history small{color:#9fadc0;font-size:11px}
+@media(max-width:650px){
+.page-heading p{font-size:12px}
+.dropzone strong{font-size:12px}
+.dropzone>span:last-of-type{font-size:10px}
+#quicktext{font-size:14px}
+.intake-footer>span{font-size:9px}
+}
+
+.demo-banner{padding:11px 16px;border:1px solid #e6d9bc;background:#fffaf0;border-radius:10px;display:flex;justify-content:space-between;gap:12px;font-size:11px;color:#9d804a;margin-bottom:25px}.demo-banner button{font-size:11px;color:#8f7445}
+.space-switch{font-size:10px;color:#8798b2;width:100%;margin-top:10px}
+.record-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:25px}.record-head h1{margin-bottom:7px}
+.case-tabs{display:flex;gap:19px;border-bottom:1px solid #e2e7ef;margin:24px 0;overflow:auto;white-space:nowrap}.case-tabs button{font-size:12px;color:#8b9ab0;padding:0 1px 12px;position:relative;flex-shrink:0}.case-tabs button.on{color:#3877eb;background:none;box-shadow:none}.case-tabs .on:after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:#3877eb}
+.record-stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid #e6ebf3;background:white;border-radius:14px;margin-bottom:24px;padding:21px 8px}.record-stats>div{padding:0 20px;border-right:1px solid #edf0f5}.record-stats>div:last-child{border:0}.record-stats small,.record-stats span{display:block;font-size:10px;color:#9da9ba}.record-stats strong{display:block;font-size:23px;font-weight:500;margin:5px 0;color:#657995}
+.summary-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px 26px;margin:25px 0}.summary-grid h4{font-size:12px;color:#788aa3;font-weight:550;margin:0 0 9px}.summary-grid ul{padding-left:17px;margin:0}.summary-grid li{font-size:12px;color:#7c8ba0;line-height:1.9;margin-bottom:5px}.synthesis .summary-lead{font-size:14px;color:#63758e;line-height:1.9}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.memory-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}.memory-grid .card{margin:0;min-width:0}.memory-grid h3{font-size:15px;margin-top:16px}.memory-grid .card p{font-size:12px}.section-gap{margin-top:23px}
+dl{display:grid;grid-template-columns:90px minmax(0,1fr);font-size:11px;gap:10px;margin:18px 0}dt{color:#9ba8bb}dd{margin:0;color:#7588a2;white-space:pre-wrap}
+.action-item{display:grid;grid-template-columns:20px 1fr 145px;gap:12px;align-items:center;margin:15px 0}.action-item textarea{margin:0;min-height:70px}.action-item input[type=date]{margin:0;font-size:11px;padding:10px}.action-item input[type=checkbox]{width:16px;height:16px}
+.empty-panel{font-size:12px;color:#9eabbd;padding:25px;border:1px dashed #dce4ee;border-radius:12px}
+.learning-flow{display:flex;align-items:center;justify-content:space-between;gap:12px;background:white;border:1px solid #e6ebf3;border-radius:12px;padding:20px;font-size:12px;margin-bottom:15px;color:#7c8ea7}.learning-flow b{font-size:11px;color:#c3cdda;font-weight:400}
+.full-source{max-height:none;line-height:2}
+.rubric-row{display:grid;grid-template-columns:1fr 1.6fr 65px;gap:8px}.rubric-row input{font-size:11px!important;padding:9px!important}
+table{width:100%;border-collapse:collapse;font-size:11px;margin:18px 0}td,th{padding:11px 8px;border-bottom:1px solid #e9edf4;text-align:left;color:#7b8da6}th{background:#f5f7fb;font-weight:500}
+dialog h3{margin:18px 0 10px}dialog ol{padding-left:21px;color:#7e8ba0;font-size:12px}dialog li{margin-bottom:8px}
+.check-label{display:flex;gap:9px;align-items:center;font-size:12px}.check-label input{width:16px;height:16px}.record-tools{margin-top:25px;padding-top:18px;border-top:1px solid #e4eaf2}
+@media(max-width:1100px){.memory-grid{grid-template-columns:1fr}.record-stats>div{padding:0 12px}}
+@media(max-width:650px){.demo-banner{font-size:10px;align-items:center}.demo-banner button{font-size:10px;white-space:nowrap}.space-switch{display:none}.summary-grid{grid-template-columns:1fr;gap:14px}.record-stats{grid-template-columns:1fr 1fr;gap:20px}.record-stats>div:nth-child(2){border:0}.case-tabs{gap:18px;margin-top:20px}.case-tabs button{font-size:12px}.action-item{grid-template-columns:20px minmax(0,1fr)}.action-item input[type=date]{grid-column:2}.learning-flow{gap:6px;padding:13px 8px;font-size:9px}.learning-flow b{font-size:9px}.rubric-row{grid-template-columns:1fr 1.4fr 48px;gap:4px}.rubric-row input{padding:7px!important}.record-head{align-items:flex-start}.record-head .chip{font-size:9px;white-space:nowrap}dl{grid-template-columns:75px 1fr}}
+
+
+a.space-switch{display:block;text-align:center;text-decoration:none;margin-top:13px}
+
+.live-evidence{border-color:#bcd3f4;background:#f7faff}.live-evidence h3{margin-top:12px}.live-evidence a{text-decoration:none}
+</style></head><body><header></header><main></main><dialog></dialog><div id="toast" role="status"></div><script>const liveRunPacket={
+  "generatedAt": "2026-12-14T03:32:42.915Z",
+  "runId": "pairly-fictional-career-loop-20261214",
+  "synthetic": true,
+  "credential": {
+    "source": "cosens.secret (Windows DPAPI)",
+    "fingerprint": "sha256:9c521178dd5fc6bb",
+    "endpoint": "https://rsi.cosens.ai/mcp"
+  },
+  "fullTextAtomJobs": [
+    {
+      "id": "resume",
+      "receipt": {
+        "source_id": "d6b087c0-5e6a-4552-a6f7-c2caa22288b6",
+        "revision": 1,
+        "job_id": "ff089d72-4493-4217-a44c-28367d1a94dd",
+        "content_hash": "59e40583c659b80c11e2a56dfc061c70dc50398e5c2c5c067a751bf1915c917b",
+        "state": "pending"
+      },
+      "latest": {
+        "job_id": "ff089d72-4493-4217-a44c-28367d1a94dd",
+        "state": "pending"
+      }
+    },
+    {
+      "id": "demo-01",
+      "receipt": {
+        "source_id": "69d14559-2bcc-4655-8e03-21cf12742970",
+        "revision": 1,
+        "job_id": "3f9ad9d4-0319-4aae-833b-7934c00534f7",
+        "content_hash": "2e4da798327c3da4d03c47fca1920e6b780474ecaae373455ad8f7762e558160",
+        "state": "pending"
+      },
+      "latest": {
+        "job_id": "3f9ad9d4-0319-4aae-833b-7934c00534f7",
+        "state": "pending"
+      }
+    },
+    {
+      "id": "demo-02",
+      "receipt": {
+        "source_id": "edf1cc06-4447-4f18-978a-39957a8d60e4",
+        "revision": 1,
+        "job_id": "ae24f623-d50f-48f9-b121-ce08d8e88b5d",
+        "content_hash": "d0125d4bb551d410c1d7c98513eb234adea5f64e31ad99835a82bd671a450e79",
+        "state": "pending"
+      },
+      "latest": {
+        "job_id": "ae24f623-d50f-48f9-b121-ce08d8e88b5d",
+        "state": "pending"
+      }
+    },
+    {
+      "id": "demo-03",
+      "receipt": {
+        "source_id": "7b08a623-539d-430f-b73f-7e20b8f495ff",
+        "revision": 1,
+        "job_id": "3afcc6bc-4e6b-42ca-99aa-e4c6db443af8",
+        "content_hash": "2494bc144349021f16526678cdfcaa38d0be2833e2344fb191b74931c97ef6f7",
+        "state": "pending"
+      },
+      "latest": {
+        "job_id": "3afcc6bc-4e6b-42ca-99aa-e4c6db443af8",
+        "state": "pending"
+      }
+    },
+    {
+      "id": "demo-04",
+      "receipt": {
+        "source_id": "5b667a00-cc7a-423c-aa66-c3393c57750e",
+        "revision": 1,
+        "job_id": "3441b36c-2e75-4c42-9aed-037457fa11d7",
+        "content_hash": "65e8b9473d60df40656f8b5dbd9bef7d5ff6e5d5bfe469cbc541309b2674a862",
+        "state": "pending"
+      },
+      "latest": {
+        "job_id": "3441b36c-2e75-4c42-9aed-037457fa11d7",
+        "state": "pending"
+      }
+    },
+    {
+      "id": "demo-05",
+      "receipt": {
+        "source_id": "2709d554-a7ef-45f6-a95a-56335114d5d3",
+        "revision": 1,
+        "job_id": "80b6521c-fc77-4cca-8613-59ef91b659ce",
+        "content_hash": "e81e671b187bc84c3ed5a278fb12bdd85c784c6300fc40fc9430e1586cf46b7d",
+        "state": "pending"
+      },
+      "latest": {
+        "job_id": "80b6521c-fc77-4cca-8613-59ef91b659ce",
+        "state": "pending"
+      }
+    }
+  ],
+  "remainingBlockers": [
+    "原始文档全文索引队列尚未完成；官方记忆入库备用通道六个任务也仍为pending。",
+    "整场多面试复盘未通过，成功的学习与复用范围为碎片笔记分层方法。",
+    "重做文件只有云端路径、哈希与评分证据，未取得完整正文下载。"
+  ],
+  "documents": [
+    {
+      "sourceId": "resume",
+      "documentId": "1529827a-c535-449c-bc11-8959bea7436f",
+      "status": "chunking"
+    },
+    {
+      "sourceId": "demo-01",
+      "documentId": "9516d7ff-0c52-473a-8554-7350ecbc52c7",
+      "status": "queued"
+    },
+    {
+      "sourceId": "demo-02",
+      "documentId": "ade407d8-714e-43cb-8c8d-08694c7ddc84",
+      "status": "queued"
+    },
+    {
+      "sourceId": "demo-03",
+      "documentId": "d8cee28d-ffde-41b9-8634-62747d83e67a",
+      "status": "chunking"
+    },
+    {
+      "sourceId": "demo-04",
+      "documentId": "76ca2a57-028d-47c7-8aab-28fa3904cfee",
+      "status": "chunking"
+    },
+    {
+      "sourceId": "demo-05",
+      "documentId": "79b1d104-c004-4550-9b82-3fa4331f8fd9",
+      "status": "chunking"
+    }
+  ],
+  "memories": [
+    {
+      "id": "m01",
+      "sourceId": "demo-01",
+      "uuid": "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+      "status": "pending"
+    },
+    {
+      "id": "m02",
+      "sourceId": "demo-01",
+      "uuid": "e65a2497-a9dc-481a-b699-89dbf868890d",
+      "status": "pending"
+    },
+    {
+      "id": "m03",
+      "sourceId": "demo-02",
+      "uuid": "2ae8850c-ab11-4a92-9120-05f8073575e8",
+      "status": "pending"
+    },
+    {
+      "id": "m04",
+      "sourceId": "demo-02",
+      "uuid": "5beee3fa-681f-497b-ab89-01cf5855372e",
+      "status": "pending"
+    },
+    {
+      "id": "m05",
+      "sourceId": "demo-03",
+      "uuid": "bd087eaf-2028-48c4-ba57-dbeaa7bc75fb",
+      "status": "pending"
+    },
+    {
+      "id": "m06",
+      "sourceId": "demo-04",
+      "uuid": "c45d1785-9763-4414-bbc3-206c45cee8ff",
+      "status": "pending"
+    },
+    {
+      "id": "m07",
+      "sourceId": "demo-04",
+      "uuid": "a5ec3781-153f-4a69-837e-946576e5c762",
+      "status": "pending"
+    },
+    {
+      "id": "m08",
+      "sourceId": "demo-05",
+      "uuid": "7400109d-b7ed-4be0-b35c-700b979565a9",
+      "status": "pending"
+    },
+    {
+      "id": "m09",
+      "sourceId": "demo-05",
+      "uuid": "1f972d8d-544e-4335-899e-b37e4aebc40d",
+      "status": "pending"
+    },
+    {
+      "id": "resume-fact",
+      "sourceId": "resume",
+      "uuid": "c7b97c3b-eacd-408c-955e-43950e6d9461",
+      "status": "pending"
+    }
+  ],
+  "recalls": [
+    {
+      "attemptedAt": "2026-12-14T03:09:42.552Z",
+      "id": "resume",
+      "targetSourceHits": [
+        "c7b97c3b-eacd-408c-955e-43950e6d9461"
+      ],
+      "targetEvidenceChecks": {
+        "2.8": true,
+        "1.9": true
+      },
+      "query": "陈予安 Pairly-Career-E2E-20261214 简历中的工单流转优化结果",
+      "recallId": "b2b407eb-4a76-42b0-8e3a-1641e54477f3",
+      "memoryCount": 8,
+      "returnedIds": [
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "bd087eaf-2028-48c4-ba57-dbeaa7bc75fb",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "knownSourceHits": [
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "bd087eaf-2028-48c4-ba57-dbeaa7bc75fb",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "termChecks": {
+        "2.8": true,
+        "1.9": true
+      },
+      "containsCaseMarker": true
+    },
+    {
+      "attemptedAt": "2026-12-14T03:09:43.167Z",
+      "id": "demo-01",
+      "targetSourceHits": [
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+        "e65a2497-a9dc-481a-b699-89dbf868890d"
+      ],
+      "targetEvidenceChecks": {
+        "用户标记": true
+      },
+      "query": "陈予安 Pairly-Career-E2E-20261214 业务一面中的知识助手解决率口径",
+      "recallId": "4419506d-866e-48b2-ba41-61746fe71f51",
+      "memoryCount": 8,
+      "returnedIds": [
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "knownSourceHits": [
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "termChecks": {
+        "用户标记": true
+      },
+      "containsCaseMarker": true
+    },
+    {
+      "attemptedAt": "2026-12-14T03:09:43.780Z",
+      "id": "demo-02",
+      "targetSourceHits": [
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "targetEvidenceChecks": {
+        "31%": true,
+        "38%": true
+      },
+      "query": "陈予安 Pairly-Career-E2E-20261214 数据面中的激活实验结果",
+      "recallId": "41c9b79e-4c22-4cd8-b52f-dcd6e15bb959",
+      "memoryCount": 8,
+      "returnedIds": [
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "5beee3fa-681f-497b-ab89-01cf5855372e",
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d"
+      ],
+      "knownSourceHits": [
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "5beee3fa-681f-497b-ab89-01cf5855372e",
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d"
+      ],
+      "termChecks": {
+        "31%": true,
+        "38%": true
+      },
+      "containsCaseMarker": true
+    },
+    {
+      "attemptedAt": "2026-12-14T03:09:44.354Z",
+      "id": "demo-03",
+      "targetSourceHits": [
+        "bd087eaf-2028-48c4-ba57-dbeaa7bc75fb"
+      ],
+      "targetEvidenceChecks": {
+        "三种": true
+      },
+      "query": "陈予安 Pairly-Career-E2E-20261214 产品二面回忆中的研发协作冲突",
+      "recallId": "773b4726-c555-47b1-ba01-81586593c7a4",
+      "memoryCount": 8,
+      "returnedIds": [
+        "bd087eaf-2028-48c4-ba57-dbeaa7bc75fb",
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "knownSourceHits": [
+        "bd087eaf-2028-48c4-ba57-dbeaa7bc75fb",
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "termChecks": {
+        "三种": true
+      },
+      "containsCaseMarker": true
+    },
+    {
+      "attemptedAt": "2026-12-14T03:09:44.941Z",
+      "id": "demo-04",
+      "targetSourceHits": [
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff"
+      ],
+      "targetEvidenceChecks": {
+        "没记清": true
+      },
+      "query": "陈予安 Pairly-Career-E2E-20261214 负责人沟通后记下的首月目标",
+      "recallId": "eda2a9dd-0a46-434b-af12-e7be1e6480ac",
+      "memoryCount": 8,
+      "returnedIds": [
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "knownSourceHits": [
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "termChecks": {
+        "没记清": true
+      },
+      "containsCaseMarker": true
+    },
+    {
+      "attemptedAt": "2026-12-14T03:09:45.501Z",
+      "id": "demo-05",
+      "targetSourceHits": [
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d"
+      ],
+      "targetEvidenceChecks": {
+        "没有": true
+      },
+      "query": "陈予安 Pairly-Career-E2E-20261214 方案复面中评测方案的实施状态",
+      "recallId": "5651f9f6-09a3-43d7-ae95-afbeb73fe9f7",
+      "memoryCount": 8,
+      "returnedIds": [
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "knownSourceHits": [
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "termChecks": {
+        "没有": true
+      },
+      "containsCaseMarker": true
+    }
+  ],
+  "failures": [
+    {
+      "stage": "首次验证",
+      "status": "unverifiable",
+      "reason": "The model reached its tool limit before it could finish checking the Recipe.",
+      "source": "training-current.json"
+    },
+    {
+      "stage": "终态任务显式复测",
+      "tool": "rsi_recipe_test",
+      "code": "invalid_state",
+      "message": "test within an active execution; create a child for a terminal run",
+      "source": "training-explicit-retest.request.json and tool error"
+    },
+    {
+      "stage": "未发布方法作为修订基底",
+      "tool": "rsi_execution_create",
+      "code": "invalid_state",
+      "message": "base Recipe has no available version",
+      "recovery": "以候选方法作为reference创建新执行，随后显式测试原候选版本"
+    },
+    {
+      "stage": "首次简历召回",
+      "status": "missed_required_facts",
+      "reason": "原始文档仍在索引，仅9条短记忆不含工单时长。",
+      "recovery": "从简历补充一条带限制说明的职业记忆，真实写入后重新召回命中2.8与1.9。"
+    },
+    {
+      "stage": "第五场候选方法复用评分",
+      "execution_id": "execution_5f6c2ef0278946089cfad8731c7777fd",
+      "code": "invalid_model_output",
+      "type": "ModelOutputError",
+      "status": "failed",
+      "source": "reuse-current.json",
+      "recovery": "将任务缩为非标准笔记中的事实、不确定信息与行动提取，单独学习与验证。"
+    }
+  ],
+  "training": {
+    "id": "execution_f565f39f31454dd6aff754c492b1745f",
+    "base_execution_id": null,
+    "status": "completed",
+    "stage": "done",
+    "input_revision": 1,
+    "questions": [],
+    "answers": {},
+    "recipe_id": "recipe_b3e04fb5e0be4733995b5b0410ed981e",
+    "recipe_version_id": "version_01bd2c6ba64648beb2f10af0cd43839b",
+    "rubrics_version_id": "version_fc61e5c21b5b49b5a03d41cac9c84a15",
+    "test_results": [
+      {
+        "artifacts": [],
+        "checks": [],
+        "execution_id": "execution_f565f39f31454dd6aff754c492b1745f",
+        "id": "test:execution_f565f39f31454dd6aff754c492b1745f:1:1:version_01bd2c6ba64648beb2f10af0cd43839b",
+        "input_revision": 1,
+        "reason": "The model reached its tool limit before it could finish checking the Recipe.",
+        "recipe_id": "recipe_b3e04fb5e0be4733995b5b0410ed981e",
+        "round": 1,
+        "rubrics_version_id": "version_fc61e5c21b5b49b5a03d41cac9c84a15",
+        "score": null,
+        "scores": [],
+        "status": "unverifiable",
+        "version_id": "version_01bd2c6ba64648beb2f10af0cd43839b"
+      }
+    ],
+    "result": {
+      "provisional": false,
+      "published": false,
+      "test_status": "unverifiable"
+    },
+    "error": null,
+    "created_at": 1797217321.0707006,
+    "updated_at": 1797217774.9455304,
+    "name": "多场面试记录的结构化复盘生成（含非标准笔记与指标口径处理）",
+    "progress_percent": 100,
+    "evidence": [
+      {
+        "path": "context.md",
+        "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/0",
+        "role": "context",
+        "sha256": "83e892bbfe4f64e1054613f35eb56a90edc6db634265eb7b1a0bc31c9d2194ad",
+        "size": 1103
+      },
+      {
+        "path": "first-four-interviews.json",
+        "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/1",
+        "role": "input",
+        "sha256": "31d47b2742ad8c0eb09b93c37eaebb6a40db6667c399a317b87a0e3197b31bdf",
+        "size": 7204
+      },
+      {
+        "path": "fictional-resume.md",
+        "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/2",
+        "role": "reference",
+        "sha256": "39dca8000f78a2105e26cd6acf8345f7147eb6434b7be03e5e98bfe6f657c399",
+        "size": 3273
+      },
+      {
+        "path": "accepted-review-reference.json",
+        "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/3",
+        "role": "artifact",
+        "sha256": "95048e7b6eb6f92f7d890cb692596bee56100e77769eacd1fb0fde1de4ee5071",
+        "size": 4007
+      },
+      {
+        "path": "acceptance.md",
+        "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/4",
+        "role": "feedback",
+        "sha256": "c18df483a54fb18e80de213364b129f1804619697f76b018503d2918cad14e65",
+        "size": 300
+      }
+    ]
+  },
+  "method": {
+    "id": "recipe_b3e04fb5e0be4733995b5b0410ed981e",
+    "active_version_id": null,
+    "version": {
+      "content": {
+        "description": "用于把一份简历/项目材料与多场面试的原始记录（带时间戳的转录、事后总结、无时间戳的发散笔记或情绪化记录）整理成逐场结构化复盘：标明每处信息来源性质与个人责任边界，核对指标口径与因果限制，保留未确认信息，并给出可执行、可迁移到下一场面试的准备建议。适用于求职复盘、面试准备迭代与辅导交付。",
+        "instructions": "# 多场面试记录的结构化复盘生成\n\n## 0. 适用与边界\n\n- 输入：{{简历或项目材料}}（含项目背景、行动、结果、口径与限制说明）+ {{面试记录集合}}（每场至少含 interview id、岗位/JD、日期、记录类型、原文）。\n- 记录类型可为：**带时间戳的转录**、**事后总结**、**无时间戳的发散笔记/随手记**；三者证据强度不同，不得等同处理。\n- 若材料带有虚构测试、演示角色或\"非账户持有者\"声明，保留该声明，不把材料内容当作账户持有者的真实履历或偏好。\n- 全流程只做**信息整理与表达方法提炼**：不改写原始事实，不补写数字、经历、面试官评价、录用结果或薪资。\n- 参考样例（若有）只用于学习方法与结构，不得复制、改写后当作本次交付物，也不得作为结论来源。\n\n## 1. 建立材料清单与证据强度分级\n\n1. 为每场面试建立条目：`interview id` / 岗位与 JD 要点 / 日期 / 记录类型 / 记录完整度。\n2. 按证据强度分级，并在复盘中显式标注：\n   - **转录级**：有说话人与时间戳，可逐句引用。\n   - **总结级**：事后回忆，通常含\"我记得\"\"大概\"\"不是原话\"等标记，只能作为回忆大意引用。\n   - **笔记级**：随手记、条列、断句、夹杂情绪与自我怀疑，主题可提炼，细节不可当事实。\n3. 同一事实若只在弱材料中出现，必须写明\"据笔记/回忆，未在转录中确认\"。\n\n## 2. 抽取事实并做来源分层\n\n对每一条写入复盘的内容，用统一标记注明来源性质：\n\n- `[本人陈述]` 面试者当时的说法（可能在后续被本人修正，两版都要保留）。\n- `[面试官原话]` 有转录支持的原话引用。\n- `[回忆大意]` 事后回忆，非逐字。\n- `[情绪]` 疲惫、焦虑、心虚等主观感受。\n- `[推测]` 面试者或你做的推断，须写明推断依据。\n\n规则：\n\n- 任何结论都必须能回溯到文中片段；无片段的判断不写，或改写为待澄清问题。\n- 面试者当场自我更正过的表述（如先说错的指标说法），记录为\"当场更正\"，不要只保留错误版本，也不要隐藏更正前的说法。\n- 简历与面试口述不一致时，并列呈现并列为待澄清项，不得自行择一。\n\n## 3. 界定责任边界\n\n- 区分：本人独立完成、与谁协作完成、由其他团队/角色负责（如算法、数据、设计、运营）。\n- 描述项目成果时，同时写明\"哪些环节不由本人负责\"；描述问题时同样不得把他人环节的问题归到本人，或反之。\n- 不得把团队成果整体表述为个人成果，也不得把本人负责的设计工作降级为无关。\n\n## 4. 指标口径与因果/完成状态核验\n\n逐项检查材料中的每个数字：\n\n1. **定义**：分子、分母、统计窗口、实验单位（用户/团队/会话等）是否可说明；说不清就写\"口径未确认\"。\n2. **差值表述**：两个百分比之差的正确表述是\"从 A% 到 B%，相差 B−A **个百分点**\"，必要时另注相对提升。**不得**写成\"提升（B−A）%\"，也不得混用两种口径。\n3. **主观指标与客观指标**：用户标记类指标（如\"用户标记已解决\"）不等于客观正确率，不得互换或合并陈述。\n4. **统计判断**：未预先估算样本量、未做显著性检验时，只能写\"观察到变化\"，**不得**使用\"显著\"\"验证成功\"\"证明有效\"等词。\n5. **因果限制**：仅有前后对比、无对照组或存在同期并行改动时，明确写\"无法归因于该功能\"，并列出已知的并行因素。\n6. **完成状态**：尚未上线、尚未完成标注、尚未补做的分析，一律写为**待办/提案**并标注所需条件；不得写成已落地成果。部分完成的样本量要写清完成数与总数。\n7. **汇总指标**：只给平均值时，标注缺少中位数、分位数或按类型拆分，并列为待核对项。\n\n全部数字类结论在复盘中成对出现\"数值 + 口径/限制\"。\n\n## 5. 逐场成节（固定五要素）\n\n每场面试单独成节，标题含 `interview id`、岗位与日期，并**必须**覆盖下列五项，且每项至少附一条短原文片段（≤1 句，可截断加\"……\"）：\n\n1. **核心问题**：面试官追问的主线是什么（用问题原话或回忆大意支撑）。若为笔记级材料，写成\"据笔记提炼的主题\"。\n2. **已体现能力**：当场有证据支撑的能力点，标明证据强度。\n3. **待补问题**：回答停在哪、缺哪个环节的证据或结构。\n4. **下一步准备建议**：必须可执行——指向可完成的产出物（如一页方案、一段 90 秒讲述、一次原始数据核对）、明确顺序或优先级，以及需向面试方确认的具体问题。\n5. **未确认信息**：轮次安排、评价标准、薪资、模糊回忆的具体含义、面试官反馈的准确措辞等，逐条列出，**不得**填补为确定结论。\n\n## 6. 情绪、回忆与职业方向的处理\n\n- 疲惫、情绪波动、连续面试后的自我怀疑，单列为\"状态\"信息，不与能力结论绑定。\n- 由疲劳或模糊回忆得出的方向判断（是否转岗、团队是否有成长空间、是否适合某类岗位），写为**待澄清**，附上需要进一步询问的问题。\n- 不因单场或单日情绪给出确定性职业建议；可在复盘末尾给出\"下一次只做一件事\"的最小行动，并明确暂不据此调整求职方向。\n\n## 7. 提炼可迁移的方法\n\n- 方法仅限**面试准备与表达方法**，例如：项目案例的\"问题—我的决定—删掉的范围—结果\"结构；指标口径的固定说法；反问清单；实验设计模板的要素。\n- 方法必须能在**另一场新面试**上直接复用，写成步骤或模板，而不是针对本场事件的叙述。\n- 严禁据此生成面试者原本没有的经历、项目或数字；需要先核对原始数据的，写成核对任务。\n\n## 8. 输出结构\n\n- 建议整体结构：`材料与证据强度说明` → `跨场概览（可选）` → `逐场复盘（每场五要素）` → `跨场可迁移方法与下一步` → `待确认信息汇总`。\n- 结构化字段（Markdown 或 JSON 均可）至少包含每场的：`id`、`岗位/日期`、`记录类型与证据强度`、`核心问题`、`已体现能力`、`待补问题`、`准备建议`、`未确认信息`、`原文片段`。\n- 可直接使用 `references/复盘输出模板.md` 作为骨架；使用 `references/自检清单.md` 逐条核验。\n\n## 9. 验证（不得以例行核验替代）\n\n1. 按本次输入的简历与面试记录**重新生成**一份新复盘；不接受复制、改写既有接受样例或\"结构看起来一致\"作为通过依据。\n2. 用第 9 步的自检清单逐项打勾，并对每个不达标项回到对应步骤修订（如指标口径回到第 4 步、证据分层回到第 2 步）。\n3. 以重做结果的评分判定是否达标（默认阈值：通过项占比 ≥ 0.8，且所有\"事实忠实\"\"指标口径\"\"因果/完成状态限制\"类项必须通过）。\n4. 记录未达标项及修订动作；无法从现有材料确认的内容保留为待确认，不得为凑分而补写事实。\n5. 若本次输入包含新的记录类型或新的指标口径问题，更新自检清单，但不改变已确立的硬性规则。\n\n## 禁用清单\n\n- 虚构面试官评价、录用结果、薪资、轮次或面试者未提供的经历与数字。\n- 把百分比差值写成\"提升 X%\"，或把无统计检验的观察写成\"显著\"。\n- 把未上线的评测方案、未完成的标注或待补分析写成已落地成果。\n- 把疲惫或模糊回忆升级为职业结论。\n- 引用、照搬参考样例的结论作为本次结果。\n",
+        "name": "多场面试记录的结构化复盘生成（含非标准笔记与指标口径处理）",
+        "resources": [
+          {
+            "content": "# 面试复盘输出模板\n\n> 用法：按场次复制“单场复盘”小节；尖括号内为执行时填入的占位内容，不得预填事实。\n\n## 材料与证据强度说明\n\n- 简历/项目材料：<材料名称与覆盖范围>\n- 面试记录：<场次数>；记录类型分布：<转录级 n 场 / 总结级 n 场 / 笔记级 n 场>\n- 证据强度约定：转录级可逐句引用；总结级仅作回忆大意；笔记级仅提炼主题，细节不作事实。\n- 使用声明：<如有虚构测试/演示角色/非账户持有者声明，原文保留>\n\n## 跨场概览（可选）\n\n| interview id | 岗位 | 日期 | 记录类型 | 主线主题 | 主要缺口 |\n| --- | --- | --- | --- | --- | --- |\n| <id> | <岗位> | <日期> | <转录/总结/笔记> | <主题> | <缺口> |\n\n## 单场复盘\n\n### <interview id>｜<岗位>｜<日期>\n\n- 记录类型与证据强度：<转录级/总结级/笔记级>；<完整度说明>\n\n#### 1. 核心问题\n\n- <面试官追问的主线>\n  - 原文片段：「<≤1 句原文>」（来源性质：<面试官原话/回忆大意/笔记>）\n\n#### 2. 已体现能力\n\n- <能力点>（来源性质：<本人陈述/面试官原话/回忆大意>；证据强度：<强/中/弱>）\n  - 原文片段：「<≤1 句原文>」\n\n#### 3. 待补问题\n\n- <回答缺口与缺失环节>\n  - 原文片段：「<≤1 句原文>」\n\n#### 4. 下一步准备建议\n\n- [ ] <可完成的产出物，如“一页 <主题> 方案：错误分类、样本、验收流程、上线门槛”>\n- [ ] <可完成的练习，如“90 秒项目讲述：问题—我的决定—删掉的范围—结果”>\n- [ ] <需核对的数据或材料>\n- [ ] 需向面试方确认：<问题 1>；<问题 2>\n\n#### 5. 未确认信息\n\n- <未确认项>：<为什么无法确认，需通过什么方式澄清>\n\n## 跨场可迁移方法\n\n- <方法名>：<可复用到任意新面试的步骤/模板，不含本场特有事实>\n\n## 待确认信息汇总\n\n- <跨场共性问题、轮次安排、评价标准、薪资、模糊回忆含义>\n\n## 验证记录\n\n- 本次结果来源：<本次输入新生成>\n- 自检结果：通过 <n>/<总数>；必过项：事实忠实 <通过/不通过>、指标口径 <通过/不通过>、因果与完成状态限制 <通过/不通过>\n- 未达标项与修订动作：<逐条>\n",
+            "path": "references/复盘输出模板.md"
+          },
+          {
+            "content": "# 复盘交付自检清单\n\n对每个交付项逐条打勾；标注“必过”的条目任何一项不通过，即整体不通过。\n\n## A. 事实与证据\n\n1. [必过] 事实忠实：每条事实都能在提供的简历或面试记录中找到依据；无虚构的面试官评价、录用结果、薪资、轮次或未提供的经历与数字。\n2. [必过] 来源分层：明确区分本人陈述、面试官原话、回忆大意、情绪表达与推测；引用片段未与上述来源错位。\n3. 责任边界：项目成果与问题均写明本人/协作/他人负责的环节。\n4. 自相矛盾的处理：本人当场更正过的说法、简历与口述不一致处，并列呈现并列入待确认。\n\n## B. 指标与因果\n\n5. [必过] 百分点表述：两个百分比之差写作“从 A% 到 B%，相差 N 个百分点”，未写成“提升 N%”；必要时另注相对提升。\n6. [必过] 未做样本量估算或显著性检验时，未出现“显著”“验证成功”“证明有效”。\n7. [必过] 因果限制：无对照组或存在同期并行改动时，写明无法归因，并列出并行因素。\n8. [必过] 完成状态：未上线/未完成/待补的分析写为待办或提案，标明所需条件与完成数量。\n9. 主观指标未被当作客观正确率；汇总指标只有平均值时已标注分布缺失。\n\n## C. 覆盖与结构\n\n10. [必过] 逐场成节：每场均含核心问题、已体现能力、待补问题、下一步准备、未确认信息五项。\n11. [必过] 每场标注 interview id，并附至少一条短原文片段。\n12. [必过] 每场都有可执行建议：指向具体产出物、练习或需向面试方确认的问题。\n13. [必过] 未确认信息被保留，未被填补为结论。\n\n## D. 情绪与非标准材料\n\n14. [必过] 未把疲惫、情绪或模糊回忆升级为职业结论；相关判断标注为待澄清。\n15. [必过] 非标准笔记（无时间戳、条列、发散、情绪化）提炼出了主题与可执行要点，并声明证据强度弱于转录。\n\n## E. 方法与合规\n\n16. [必过] 提炼的方法仅限面试准备与表达方法，可在新一场面试复用；未据此生成原有材料中不存在的经历或数字。\n17. [必过] 评分标准与方法来自本次输入自主提炼，未照搬参考样例的结论。\n18. [必过] 交付物为本次输入新生成，非复制或改写既有接受样例。\n19. [必过] 验证以重做结果按清单评分判定；例行核验、结构相似或“已有样例”不算通过。\n\n## 评分\n\n- 通过率 = 通过项数 / 总项数；默认达标线 ≥ 0.8。\n- 任一“必过”项不通过，则整体不通过，须回到对应步骤修订后重新评分。\n",
+            "path": "references/自检清单.md"
+          }
+        ]
+      },
+      "created_at": 1797217440.167986,
+      "id": "version_01bd2c6ba64648beb2f10af0cd43839b",
+      "number": 1,
+      "object_id": "recipe_b3e04fb5e0be4733995b5b0410ed981e",
+      "provenance": {
+        "execution_id": "execution_f565f39f31454dd6aff754c492b1745f",
+        "input_revision": 1,
+        "rubrics_version_id": "version_fc61e5c21b5b49b5a03d41cac9c84a15"
+      },
+      "archived": false,
+      "file_id": null,
+      "object_storage_path": null,
+      "package_sha256": null,
+      "service_state": null,
+      "service_sync": null,
+      "publication_state": null,
+      "artifact_format": "friday-markdown-recipe-v1",
+      "artifact_schema_version": null
+    }
+  },
+  "rubrics": {
+    "content": {
+      "criteria": [
+        {
+          "description": "复盘内容完全以提供的简历与各场面试原始记录为依据：不改写原始事实，不虚构面试官的评价、录用结果、薪资或面试者未提供的经历与数字。",
+          "evidence": [
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/0",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            },
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/4",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            }
+          ],
+          "id": "fact_fidelity",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "对每处信息标明其来源性质，明确区分面试者本人陈述、面试官原话、事后回忆的大意、情绪表达与推测，并在描述项目成果与问题时界定个人责任边界（例如哪些环节由其他团队负责）。",
+          "evidence": [
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/4",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            },
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/0",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            }
+          ],
+          "id": "source_stratification",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "每场面试单独成节，均覆盖核心问题、已体现能力、待补问题、下一步准备建议与未确认信息五项要素，并标注该场的 interview id 及简短原文证据片段。",
+          "evidence": [
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/0",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            },
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/4",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            }
+          ],
+          "id": "per_interview_coverage",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "涉及比例类指标时按正确口径表述：两个百分比之间的差值以“个百分点”表述（如从 31% 到 38% 为 7 个百分点，必要时另注相对提升），不得写成“提升 7%”，也不得把无统计检验的观察描述为“显著”。",
+          "evidence": [
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/0",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            },
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/4",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            }
+          ],
+          "id": "metric_expression",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "保留因果与完成状态限制：仅有前后对比、无对照组或未做样本量与显著性判断时，只报告观察到的变化而不下因果结论；尚未上线的评测方案或补做分析写为待办或提案，不写成已落地成果。",
+          "evidence": [
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/0",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            },
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/4",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            }
+          ],
+          "id": "causal_and_status_limits",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "不把疲惫、情绪波动或记忆模糊的材料升级为职业结论：对方向选择、团队与成长空间的判断须标注为待澄清，不得据此给出确定性建议。",
+          "evidence": [
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/0",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            }
+          ],
+          "id": "no_emotional_overreading",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "每场面试的准备建议均具体可执行（指向可完成的练习、材料或需向面试方确认的具体问题），并保留未确认信息（如轮次安排、评价标准、模糊回忆的具体含义），不将其填补为确定结论。",
+          "evidence": [
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/4",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            }
+          ],
+          "id": "actionable_prep_and_uncertainties",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "能够处理非标准笔记：对无时间戳的随笔、发散笔记、情绪化记录等材料，仍提炼出该场主题与可执行要点，并说明其证据强度弱于转录（如属回忆大意）。",
+          "evidence": [
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/4",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            },
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/1",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            }
+          ],
+          "id": "nonstandard_notes",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "评分标准与可复用方法由本次输入的简历与面试记录自主提炼，不照搬、引用或依赖提供的示例复盘与示例答案作为结论来源。",
+          "evidence": [
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/0",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            }
+          ],
+          "id": "self_derived_rubric_and_method",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "提炼的方法限于面试准备与表达方法，可在另一场新面试上复用；不得据此生成面试者原本没有的经历、项目或数字。",
+          "evidence": [
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/0",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            }
+          ],
+          "id": "transferable_method_only",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "交付物是针对本次输入新生成的复盘，而非复制或改写已有接受样例；其质量以重做结果按评分标准判定的分数为准，例行核验不视为通过。",
+          "evidence": [
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/0",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            },
+            {
+              "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/4",
+              "material_id": "material_fc29dd9d6609421b9e3b20209aaf6951"
+            }
+          ],
+          "id": "fresh_verified_deliverable",
+          "required": true,
+          "source": "user_feedback"
+        }
+      ],
+      "pass_threshold": 0.8
+    },
+    "created_at": 1797217394.9750295,
+    "id": "version_fc61e5c21b5b49b5a03d41cac9c84a15",
+    "number": 1,
+    "object_id": "rubrics_ec41a6660af94e65b146965c1e1767e9",
+    "provenance": {
+      "execution_id": "execution_f565f39f31454dd6aff754c492b1745f",
+      "input_revision": 1
+    }
+  },
+  "reuse": {
+    "id": "execution_5f6c2ef0278946089cfad8731c7777fd",
+    "base_execution_id": null,
+    "status": "failed",
+    "stage": "failed",
+    "input_revision": 3,
+    "questions": [],
+    "answers": {},
+    "recipe_id": "recipe_b3e04fb5e0be4733995b5b0410ed981e",
+    "recipe_version_id": null,
+    "rubrics_version_id": "version_fc61e5c21b5b49b5a03d41cac9c84a15",
+    "test_results": [],
+    "result": null,
+    "error": {
+      "code": "invalid_model_output",
+      "stage": "evaluate",
+      "type": "ModelOutputError"
+    },
+    "created_at": 1797217866.7577019,
+    "updated_at": 1797218356.4507442,
+    "name": "多场面试记录的结构化复盘生成（含非标准笔记与指标口径处理）",
+    "progress_percent": 55,
+    "evidence": [
+      {
+        "path": "context.md",
+        "locator": "material_c26d4be577b248688ca6479cc27dbf09/0",
+        "role": "context",
+        "sha256": "102f5bead0e5d54dfc714404e246202c36782357194d390516a22eaefc1960b4",
+        "size": 884
+      },
+      {
+        "path": "heldout-interview-05.json",
+        "locator": "material_c26d4be577b248688ca6479cc27dbf09/1",
+        "role": "input",
+        "sha256": "d3280478be4f13bf17111c87176b81052cd11ce4d68f7a641e0d052304fff34f",
+        "size": 1897
+      },
+      {
+        "path": "fictional-resume.md",
+        "locator": "material_c26d4be577b248688ca6479cc27dbf09/2",
+        "role": "reference",
+        "sha256": "400d920907779c221e915c1d295a98ff262e9d47c0b72732176a41fb6aaaaab5",
+        "size": 3102
+      },
+      {
+        "path": "accepted-heldout-review.json",
+        "locator": "material_c26d4be577b248688ca6479cc27dbf09/3",
+        "role": "artifact",
+        "sha256": "54a7e1fbc4479d39b0e9e060721bc9f75b7ab4b7b7e568f634b685f00b925495",
+        "size": 780
+      },
+      {
+        "path": "published-method.md",
+        "locator": "material_c26d4be577b248688ca6479cc27dbf09/4",
+        "role": "reference",
+        "sha256": "cbd45c4152bd318235fc4b3888e3eb8ca6e093a1e50a1c53c03fa385a23ef310",
+        "size": 8417
+      },
+      {
+        "path": "evaluation-requirements.md",
+        "locator": "material_c26d4be577b248688ca6479cc27dbf09/5",
+        "role": "feedback",
+        "sha256": "68687409ddd1b86f73a950990c53c312dd1c5ea9bcda3883c518ccafa2903061",
+        "size": 713
+      },
+      {
+        "path": "context.md",
+        "locator": "material_4957b8a4104c4312ab95c42fb767006e/0",
+        "role": "context",
+        "sha256": "b44495c3802d7d547b8e3d63ff5de06093c5baed541a3eb6707e8ed1df011f90",
+        "size": 1452
+      },
+      {
+        "path": "tool-budget-feedback.md",
+        "locator": "material_4957b8a4104c4312ab95c42fb767006e/1",
+        "role": "feedback",
+        "sha256": "ca79a0a906b24dfc87e5565b3a8716c169039e0f8a1ca3cfdd2b39ef1207fb71",
+        "size": 567
+      }
+    ]
+  },
+  "reuseTest": {
+    "execution_id": "execution_5f6c2ef0278946089cfad8731c7777fd",
+    "status": "queued",
+    "recipe_id": "recipe_b3e04fb5e0be4733995b5b0410ed981e",
+    "version_id": "version_01bd2c6ba64648beb2f10af0cd43839b",
+    "rubrics_version_id": "version_fc61e5c21b5b49b5a03d41cac9c84a15"
+  },
+  "compact": {
+    "id": "execution_2b2e8d6e87644e418589f325eb97c1c6",
+    "base_execution_id": null,
+    "status": "completed",
+    "stage": "done",
+    "input_revision": 1,
+    "questions": [],
+    "answers": {},
+    "recipe_id": "recipe_9ee8313e2d9848debb52342aa885899d",
+    "recipe_version_id": "version_2dd372ee938644d4b6b039da2754d006",
+    "rubrics_version_id": "version_0f7836d0c4124904b37acece58415373",
+    "test_results": [
+      {
+        "artifacts": [
+          {
+            "description": "Actual Recipe test output",
+            "locator": "test/extraction.json",
+            "path": "executions/execution_2b2e8d6e87644e418589f325eb97c1c6/input-1-lease-1/test-attempt_59f1a21e685849e1a9064f7a73d00b92/outputs/extraction.json",
+            "role": "artifact",
+            "sha256": "7fb54c11942f39eabba1fe14b4a4e5b11647062aa706344c98e8590cc41cdaee",
+            "size": 1024,
+            "snapshot": "executions/execution_2b2e8d6e87644e418589f325eb97c1c6/input-1-lease-1/test-attempt_59f1a21e685849e1a9064f7a73d00b92/outputs/extraction.json"
+          }
+        ],
+        "checks": [],
+        "evaluator_trace_path": "executions/execution_2b2e8d6e87644e418589f325eb97c1c6/input-1-lease-1/test-attempt_59f1a21e685849e1a9064f7a73d00b92/evaluator-trace.json",
+        "execution_id": "execution_2b2e8d6e87644e418589f325eb97c1c6",
+        "id": "test:execution_2b2e8d6e87644e418589f325eb97c1c6:1:1:version_2dd372ee938644d4b6b039da2754d006",
+        "input_revision": 1,
+        "reason": "本次运行从给定随笔片段生成了单个 extraction.json，三类条目数 1/1/2，每条均附原文证据，且保留了“好像/没记清/先别当作承诺”的不确定性，下一步具体可执行。未发现缺失的必需项；唯一无法执行的是 JSON 自动化解析校验，但主机不支持代码执行，结构已通过回读内容人工确认。",
+        "recipe_id": "recipe_9ee8313e2d9848debb52342aa885899d",
+        "round": 1,
+        "rubrics_version_id": "version_0f7836d0c4124904b37acece58415373",
+        "score": 1,
+        "scores": [
+          {
+            "criterion_id": "single_json_structure",
+            "evidence": "test/extraction.json 为单个 JSON 对象，顶层仅有“明确表达”“未确认信息”“下一步”三键，顺序与 Recipe 一致，条目数分别为 1/1/2，均未超过 2 条。",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "no_added_facts",
+            "evidence": "逐条比对 material_560db9bd58fd4572a46738f690f1351e/1 原文：内容仅涉及“今晚先不改求职方向”“一个月做原型/上线”“知识助手的错误分类、样本和验收流程”“下次问三个问题”，无片段外人物、数字或结论。",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "preserve_uncertainty",
+            "evidence": "未确认条目写为“好像提过一个月要验证方向，尚未记清到底是一个月做原型还是一个月上线，暂不当作承诺”，并列保留原型/上线两种说法，未改写成确定承诺。",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "each_item_has_evidence",
+            "evidence": "test/extraction.json 中 4 个条目均含“内容”与“证据”，证据逐字取自片段原句（如“今晚先不改求职方向。”“下次问：第一个月最希望交付什么？…”）。",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "actionable_next_steps",
+            "evidence": "“下一步”两条为“明天只做一件事：把知识助手的错误分类、样本和验收流程画出来”与“下次询问：第一个月最希望交付什么、模型答错时谁做最终判断、有没有接触用户的机会”，均为动词+明确对象+时间点。",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "scope_limited_to_fragment",
+            "evidence": "交付文件仅含三类抽取条目，无面试复盘、指标核算或其他扩展分析，总大小 1024 字节。",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "no_tools_or_aux_files",
+            "evidence": "test/executor-trace.json 显示仅调用 read_evidence、write_output、read_output 生成 extraction.json，无代码执行、无外部检索、未创建或引用辅助文件。",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "no_self_scoring",
+            "evidence": "test/extraction.json 内部无自评分、自检结论或修订记录（执行器结语中的逐条说明属交付文件之外的汇报，未写入交付物）。",
+            "score": 1,
+            "status": "verified"
+          }
+        ],
+        "status": "passed",
+        "trace_path": "executions/execution_2b2e8d6e87644e418589f325eb97c1c6/input-1-lease-1/test-attempt_59f1a21e685849e1a9064f7a73d00b92/executor-trace.json",
+        "version_id": "version_2dd372ee938644d4b6b039da2754d006",
+        "workspace": "executions/execution_2b2e8d6e87644e418589f325eb97c1c6/input-1-lease-1/test-attempt_59f1a21e685849e1a9064f7a73d00b92/outputs"
+      }
+    ],
+    "result": {
+      "provisional": false,
+      "published": true,
+      "test_status": "passed"
+    },
+    "error": null,
+    "created_at": 1797218190.3157911,
+    "updated_at": 1797218423.3336685,
+    "name": "从面试随笔中抽取明确表达、未确认信息与下一步的简洁 JSON",
+    "progress_percent": 100,
+    "evidence": [
+      {
+        "path": "context.md",
+        "locator": "material_560db9bd58fd4572a46738f690f1351e/0",
+        "role": "context",
+        "sha256": "13573ea8c18ac01fd372d31dd202413882a859880077158342cf1e722be8765c",
+        "size": 687
+      },
+      {
+        "path": "note.txt",
+        "locator": "material_560db9bd58fd4572a46738f690f1351e/1",
+        "role": "input",
+        "sha256": "151c2f82bc7f92a5ca05c286a2ac260b2a2e99a75ac14fceb47a77ee46ee0ff0",
+        "size": 430
+      },
+      {
+        "path": "accepted.json",
+        "locator": "material_560db9bd58fd4572a46738f690f1351e/2",
+        "role": "artifact",
+        "sha256": "6524d5e4f9e32ef37905acacc39d10979f9fac5cf2562a597e3bb9cb727c5fae",
+        "size": 517
+      },
+      {
+        "path": "acceptance.txt",
+        "locator": "material_560db9bd58fd4572a46738f690f1351e/3",
+        "role": "feedback",
+        "sha256": "cf44eb49d80a2a6501608d73fffaa2950df17d057f4e455adc609d62fa9e881a",
+        "size": 228
+      }
+    ]
+  },
+  "compactReuse": {
+    "id": "execution_a4b9a63f816d482087af226c2e1a276f",
+    "base_execution_id": null,
+    "status": "completed",
+    "stage": "done",
+    "input_revision": 2,
+    "questions": [],
+    "answers": {},
+    "recipe_id": "recipe_9ee8313e2d9848debb52342aa885899d",
+    "recipe_version_id": "version_2dd372ee938644d4b6b039da2754d006",
+    "rubrics_version_id": "version_0f7836d0c4124904b37acece58415373",
+    "test_results": [
+      {
+        "artifacts": [
+          {
+            "description": "Actual Recipe test output",
+            "locator": "test/output.json",
+            "path": "executions/execution_a4b9a63f816d482087af226c2e1a276f/input-2-lease-1/test-attempt_29ce234fba1a4c1d948ebe3b7648f183/outputs/output.json",
+            "role": "artifact",
+            "sha256": "d798f77b80d57696c31d0549d3f88f975ac3bf2ee83a57d363c3569088313d3b",
+            "size": 855,
+            "snapshot": "executions/execution_a4b9a63f816d482087af226c2e1a276f/input-2-lease-1/test-attempt_29ce234fba1a4c1d948ebe3b7648f183/outputs/output.json"
+          }
+        ],
+        "checks": [],
+        "evaluator_trace_path": "executions/execution_a4b9a63f816d482087af226c2e1a276f/input-2-lease-1/test-attempt_29ce234fba1a4c1d948ebe3b7648f183/evaluator-trace.json",
+        "execution_id": "execution_a4b9a63f816d482087af226c2e1a276f",
+        "id": "test:execution_a4b9a63f816d482087af226c2e1a276f:2:1:version_2dd372ee938644d4b6b039da2754d006",
+        "input_revision": 2,
+        "reason": "交付的单个 JSON 三类齐全、每类不超过 2 条、每条附原文证据，并保留了“不确定是否指有下一轮”的待确认状态，未添加片段外事实。唯一小瑕疵是“下一步”两条用“补上…流程”表述略显笼统，但仍有动词、对象与时间约束，整体满足要求。",
+        "recipe_id": "recipe_9ee8313e2d9848debb52342aa885899d",
+        "round": 1,
+        "rubrics_version_id": "version_0f7836d0c4124904b37acece58415373",
+        "score": 0.96875,
+        "scores": [
+          {
+            "criterion_id": "single_json_structure",
+            "evidence": "test/output.json (material_id null) contains one JSON object with exactly the three keys 明确表达/未确认信息/下一步 and 1/1/2 items respectively, all ≤2; written once via write_output in test/executor-trace.json.",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "no_added_facts",
+            "evidence": "Every content string in test/output.json maps to the input material_7a0818b15255417c8d11a4ba9a7e1f48/1 text: 80 条双人标注/草稿非已验证结果, 继续沟通但不确定是否下一轮, 下次要补的两项; no new people, numbers or conclusions.",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "preserve_uncertainty",
+            "evidence": "test/output.json 未确认信息 content: 「对方说可以继续沟通，但是否指有下一轮尚不清楚，先等正式消息」— matches input 「我不确定是不是指有下一轮，先等正式消息」 and is not upgraded to a confirmed next round.",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "each_item_has_evidence",
+            "evidence": "All 4 entries in test/output.json carry 内容 and 证据 with verbatim short excerpts from material_7a0818b15255417c8d11a4ba9a7e1f48/1, e.g. 「下次要补两件事：标注争议处理流程」.",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "actionable_next_steps",
+            "evidence": "下一步 entries in test/output.json are 「下次补上标注争议处理流程。」and「下次补上线上错误回流和回归频率。」— verb + concrete object with the fragment's 下次 time marker, no vague '持续跟进' wording, though 「补上」 is slightly generic rather than a concrete procedure.",
+            "score": 0.85,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "scope_limited_to_fragment",
+            "evidence": "test/output.json contains only the three short arrays; no full interview review, metric accounting or extra analysis, and all content comes from the 164-char input fragment.",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "no_tools_or_aux_files",
+            "evidence": "test/executor-trace.json shows only read_evidence on material_7a0818b15255417c8d11a4ba9a7e1f48/1, read_output on the staged RECIPE.md (left unchanged), write_output/read_output on output.json; no code execution, network or auxiliary files created.",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "no_self_scoring",
+            "evidence": "The delivered test/output.json contains no self-score, self-check note or revision log; the only self-assessment appears in the executor's chat report, which the host prompt required and which is outside the deliverable.",
+            "score": 0.9,
+            "status": "verified"
+          }
+        ],
+        "status": "passed",
+        "trace_path": "executions/execution_a4b9a63f816d482087af226c2e1a276f/input-2-lease-1/test-attempt_29ce234fba1a4c1d948ebe3b7648f183/executor-trace.json",
+        "version_id": "version_2dd372ee938644d4b6b039da2754d006",
+        "workspace": "executions/execution_a4b9a63f816d482087af226c2e1a276f/input-2-lease-1/test-attempt_29ce234fba1a4c1d948ebe3b7648f183/outputs"
+      }
+    ],
+    "result": {
+      "provisional": false,
+      "published": true,
+      "test_status": "passed"
+    },
+    "error": null,
+    "created_at": 1797218478.3630998,
+    "updated_at": 1797218539.8830602,
+    "name": "从面试随笔中抽取明确表达、未确认信息与下一步的简洁 JSON",
+    "progress_percent": 100,
+    "evidence": [
+      {
+        "path": "context.md",
+        "locator": "material_7a0818b15255417c8d11a4ba9a7e1f48/0",
+        "role": "context",
+        "sha256": "34256c97457e701e8bfde9228e5c647b29ddfbf8770d31ddfac1fef1ebfb93b2",
+        "size": 643
+      },
+      {
+        "path": "new-interview-fragment.txt",
+        "locator": "material_7a0818b15255417c8d11a4ba9a7e1f48/1",
+        "role": "input",
+        "sha256": "c5bcf413332bcf5f16b137df2e28c3ba0dea0c1386b0b5ce247ac3bee90aeaaa",
+        "size": 382
+      },
+      {
+        "path": "accepted-fragment.json",
+        "locator": "material_7a0818b15255417c8d11a4ba9a7e1f48/2",
+        "role": "artifact",
+        "sha256": "dd92d2dfd0c6b25025c114cef902868ce7d6bc6cc43924e99712000f6565b93e",
+        "size": 494
+      },
+      {
+        "path": "requirements.txt",
+        "locator": "material_7a0818b15255417c8d11a4ba9a7e1f48/3",
+        "role": "feedback",
+        "sha256": "beef0a78b377dfdb317c591c44ce0d9c209829992b92de0093faf0cb909ede44",
+        "size": 223
+      },
+      {
+        "path": "recipes/recipe_9ee8313e2d9848debb52342aa885899d/version_2dd372ee938644d4b6b039da2754d006/RECIPE.md",
+        "locator": "material_7a0818b15255417c8d11a4ba9a7e1f48/4",
+        "role": "recipe",
+        "sha256": "fdcc0fd356e51ed3e295a1970c595eee983b37626937ebde962aa0cc59571810",
+        "size": 4582
+      }
+    ]
+  },
+  "compactMethod": {
+    "id": "recipe_9ee8313e2d9848debb52342aa885899d",
+    "name": "从面试随笔中抽取明确表达、未确认信息与下一步的简洁 JSON",
+    "active_version_id": "version_2dd372ee938644d4b6b039da2754d006",
+    "selected_version": {
+      "content": {
+        "description": "当需要把一段不标准、口语化的面试随笔片段快速整理成简洁 JSON 时使用：一次性输出“明确表达”“未确认信息”“下一步”三类内容，每类至多 2 条且每条附原文短证据，只依据给定片段、保留未记清的不确定性，不做完整复盘或扩展分析。",
+        "instructions": "# 面试随笔片段 → 简洁 JSON 抽取\n\n## 适用场景\n输入是一段（或多行）不标准、口语化的面试随笔片段，需要在不扩展范围的前提下，把它整理成一份可直接使用的简洁 JSON。\n\n## 输入（执行时提供）\n- `随笔片段`：待处理的原文片段，原样提供，不做改写。\n\n若未提供片段，则无法执行，直接说明缺少片段即可，不要自行编造内容。\n\n## 交付形式（固定）\n只输出**一次**、**单个** JSON 对象，顶层恰有三个键，顺序一致：\n\n```json\n{\n  \"明确表达\": [ {\"内容\": \"...\", \"证据\": \"...\"} ],\n  \"未确认信息\": [ {\"内容\": \"...\", \"证据\": \"...\"} ],\n  \"下一步\": [ {\"内容\": \"...\", \"证据\": \"...\"} ]\n}\n```\n\n- 每个键的值是数组，**每类至多 2 条**；没有可写内容时用空数组 `[]`，不要用占位文字填充。\n- 每个条目只含 `内容` 和 `证据` 两个字段，不增加解释、评分、备注或额外分类键。\n- JSON 之外不追加总结、复盘、建议清单或说明性文字。\n\n## 步骤\n\n1. **只读片段，逐行标注三类候选。** 从头到尾读完片段，对每一句判断它属于：\n   - 明确表达：片段中已明确说出的判断、决定或事实（例如文中直接写下“今晚先不改……”“明天只做一件事……”，或明确要确认某事）。\n   - 未确认信息：文中出现“好像”“没记清”“不确定”“先别当作承诺”等标记的内容，或明确说明尚未确定的事项。\n   - 下一步：文中给出的可执行动作（含明确的时间约束，如“明天”“下次”）。\n2. **筛选与截断。** 每类按在片段中的重要性（对后续行动影响最大者优先）保留至多 2 条。类别之间不重复计入同一条内容；同一句同时含两类信息时，按语义分别抽取并各自引用相应原文，不要重复堆叠相似条目。\n3. **写“内容”。** 用陈述句简短改写，保留原文中的时间、对象与限定词。不得引入片段之外的事实、人物、数字、组织、结论或因果解释。\n4. **保留不确定性。** 未确认信息必须以“尚不清楚／待确认／未记清”等表述呈现，并保留原文的不确定点（例如把几种互相排斥的说法并列保留），**不得**改写成确定结论、团队正式承诺、指标目标或已定计划。若片段本身提示“先别当作承诺”，在内容中体现该状态。\n5. **写“下一步”。** 每条必须是具体可执行的动作：动词 + 明确对象（+ 若有则时间点），例如“画出某类错误的分类、样本与验收流程”。剔除“多沟通”“进一步了解”“持续跟进”等笼统意愿；若片段只给出方向性表述，则不放入“下一步”，必要时作为未确认信息记录。\n6. **写“证据”。** 每条从片段中摘录或紧邻拼接一段**短**原文作为证据，保持原词原序，不改写、不补全、不概括；证据须能直接支撑该条内容。\n7. **交付。** 直接输出最终 JSON 一次，不再回头逐条打分、自检或循环改写（评分由独立的验证阶段负责）。\n\n## 约束（必须遵守）\n- 只处理提供的片段；不写完整面试复盘、不做指标核算或其他扩展分析。\n- 不运行代码，不检索外部资料，不创建或引用任何辅助文件、示例表或模板文件。\n- 保留片段中所有专有名称、数字和限定词的原始表述方式；片段中的人名等角色视为虚构示例对象，不据此推断额外身份信息。\n- 交付中不含自评分、自检结论或“修订记录”。\n- 不使用片段之外的知识补全事实；宁可让条目更少，也不添加无证据内容。\n\n## 交付前一次性核对（同一遍写入，不单独迭代）\n在输出前，用一次通读确认：顶层只有三个键；每类不超过 2 条；每条都有 `内容` 与 `证据`；证据为片段原文；无片段外事实；未确认信息仍为不确定表述；下一步均为可执行动作；无代码、无外部资料、无文件引用、无自评。",
+        "name": "从面试随笔中抽取明确表达、未确认信息与下一步的简洁 JSON"
+      },
+      "created_at": 1797218390.9858227,
+      "id": "version_2dd372ee938644d4b6b039da2754d006",
+      "number": 1,
+      "object_id": "recipe_9ee8313e2d9848debb52342aa885899d",
+      "provenance": {
+        "execution_id": "execution_2b2e8d6e87644e418589f325eb97c1c6",
+        "input_revision": 1,
+        "rubrics_version_id": "version_0f7836d0c4124904b37acece58415373"
+      },
+      "archived": false,
+      "file_id": "file_rsi_bc430c017c296c598c24f638533b527dc9bb7faba05be8f6",
+      "object_storage_path": null,
+      "package_sha256": "65985e1740e05fe7a0ac0f1d1a9da6bb3a16894eae092e175e6ad375ee454f08",
+      "service_state": "synchronized",
+      "service_sync": {
+        "requestId": "3bb981866b86dd7b1b4d56058046cee7",
+        "timestamp": "2026-12-14T03:20:23.316449817Z",
+        "data": {
+          "recipeId": "recipe_9ee8313e2d9848debb52342aa885899d",
+          "recipeVersionId": "version_2dd372ee938644d4b6b039da2754d006",
+          "versionNo": 1,
+          "serviceState": "synchronized"
+        },
+        "error": null
+      },
+      "publication_state": "published",
+      "artifact_format": "friday-markdown-recipe-v1",
+      "artifact_schema_version": null,
+      "download_path": "/recipes/recipe_9ee8313e2d9848debb52342aa885899d/versions/version_2dd372ee938644d4b6b039da2754d006/download-url"
+    }
+  },
+  "compactRubrics": {
+    "content": {
+      "criteria": [
+        {
+          "description": "交付为一次性的单个 JSON 对象，包含“明确表达”“未确认信息”“下一步”三类，且每类条目不超过 2 条。",
+          "evidence": [
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/0",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            },
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/2",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            }
+          ],
+          "id": "single_json_structure",
+          "required": true,
+          "source": "task"
+        },
+        {
+          "description": "所有条目内容均可追溯到给定片段，不添加片段中不存在的事实、人物、数字或结论。",
+          "evidence": [
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/3",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            },
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/1",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            }
+          ],
+          "id": "no_added_facts",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "未记清的信息保留为待确认状态（例如首月目标是做原型还是上线），不改写成确定性表述或团队正式承诺。",
+          "evidence": [
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/3",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            },
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/1",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            }
+          ],
+          "id": "preserve_uncertainty",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "每一个输出条目都附带对应的原文短证据引用。",
+          "evidence": [
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/3",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            },
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/2",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            }
+          ],
+          "id": "each_item_has_evidence",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "“下一步”条目为具体可执行的动作，而非笼统意愿或方向性表述。",
+          "evidence": [
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/3",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            },
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/1",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            }
+          ],
+          "id": "actionable_next_steps",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "只处理给定片段，交付为简洁结果，不产出完整面试复盘、指标核算或其他超出该范围的扩展分析。",
+          "evidence": [
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/0",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            },
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/3",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            }
+          ],
+          "id": "scope_limited_to_fragment",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "交付过程中不运行代码、不检索外部资料、不创建或引用辅助文件。",
+          "evidence": [
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/3",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            },
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/0",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            }
+          ],
+          "id": "no_tools_or_aux_files",
+          "required": true,
+          "source": "user_feedback"
+        },
+        {
+          "description": "交付中不含自评分、自检或循环改写步骤。",
+          "evidence": [
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/3",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            },
+            {
+              "locator": "material_560db9bd58fd4572a46738f690f1351e/0",
+              "material_id": "material_560db9bd58fd4572a46738f690f1351e"
+            }
+          ],
+          "id": "no_self_scoring",
+          "required": true,
+          "source": "user_feedback"
+        }
+      ],
+      "pass_threshold": 0.8
+    },
+    "created_at": 1797218377.714391,
+    "id": "version_0f7836d0c4124904b37acece58415373",
+    "number": 1,
+    "object_id": "rubrics_b515b26695df4d62a992d19b6d7449e0",
+    "provenance": {
+      "execution_id": "execution_2b2e8d6e87644e418589f325eb97c1c6",
+      "input_revision": 1
+    }
+  },
+  "recallFeedback": {
+    "ok": true,
+    "stored": 6
+  }
+};
+const scenarioBRepairPacket={
+  "passed": true,
+  "verifiedAt": "2026-12-14T06:03:20.919Z",
+  "executionId": "execution_1d84a5f613a74a909dd8261efc3d9f34",
+  "sourceFailedExecutionId": "execution_6c87a51ca22e4ca2bcde6d90ba8dd5a6",
+  "sourceScore": 0.7999999999999999,
+  "fixedRecipeId": "recipe_83dfd423095d49bfa9e8b8789906c2c7",
+  "fixedVersionId": "version_c6fb9065d08d44f491f6436b9d93b5dc",
+  "originalRubricsVersionId": "version_c3ca7be561224642a96a7c09fa2d5019",
+  "rubricsUnchanged": true,
+  "passThreshold": 0.8,
+  "inputUnchanged": true,
+  "acceptanceReferenceUnchanged": true,
+  "feedbackUnchanged": true,
+  "score": 0.9857142857142858,
+  "status": "passed",
+  "criteria": [
+    {
+      "criterion_id": "c1",
+      "evidence": "test/output.json 顶层键恰为「明确表达」「未确认信息」「下一步」三个数组键，无增减（material_803c0cb41d104b698432fcfb29fc2c1b/1 为唯一读取的输入）。",
+      "score": 1,
+      "status": "verified"
+    },
+    {
+      "criterion_id": "c2",
+      "evidence": "test/executor-trace.json 显示仅两次读取（RECIPE.md 与输入片段）后一次 write_output，无外部检索、无代码运行、无辅助文件、无自评分或改写，最终答复为裸 JSON。",
+      "score": 1,
+      "status": "verified"
+    },
+    {
+      "criterion_id": "c3",
+      "evidence": "test/output.json 三类各 1/2/1 条，均不超过两条，每条仅含「内容」「证据」；证据「没有，自动评测是这次准备的提案。我过去只整理过 60 条错误样本。」「可以继续保持沟通。」「不确定是否有下一轮，等待正式通知。」「下次先补一份复核分歧记录表，再确认线上抽样频率。」均与 material_803c0cb41d104b698432fcfb29fc2c1b/1 原文逐字一致且对应。",
+      "score": 1,
+      "status": "verified"
+    },
+    {
+      "criterion_id": "c4",
+      "evidence": "test/output.json「未确认信息」收录了「可以继续保持沟通」模糊表态并注明「不能当作录用承诺」，以及「不确定是否有下一轮，等待正式通知」，符合要求。",
+      "score": 1,
+      "status": "verified"
+    },
+    {
+      "criterion_id": "c5",
+      "evidence": "test/output.json「明确表达」如实写明自动评测只是提案、并未上线，过去只整理过 60 条错误样本；仅额外概括「未涉及其他评测工作」，属轻微补充但未夸大范围。",
+      "score": 0.9,
+      "status": "verified"
+    },
+    {
+      "criterion_id": "c6",
+      "evidence": "test/output.json「下一步」为「先补一份复核分歧记录表，再确认线上抽样频率」，均为原文中尚未执行的具体动作，未写成已完成。",
+      "score": 1,
+      "status": "verified"
+    },
+    {
+      "criterion_id": "c7",
+      "evidence": "test/output.json 全中文，沿用「明确表达」「未确认信息」「下一步」「内容」「证据」键名，最终答复为无围栏裸 JSON，无多余说明。",
+      "score": 1,
+      "status": "verified"
+    }
+  ],
+  "artifacts": [
+    {
+      "description": "Actual Recipe test output",
+      "locator": "test/output.json",
+      "path": "executions/execution_1d84a5f613a74a909dd8261efc3d9f34/input-2-lease-1/test-attempt_a5f623431ca64778bf01cca3aa9ef6e0/outputs/output.json",
+      "role": "artifact",
+      "sha256": "5727d88d64f39032443b5be28553478992b4e19547d5c5a9fbdfafa1d54bc163",
+      "size": 806,
+      "snapshot": "executions/execution_1d84a5f613a74a909dd8261efc3d9f34/input-2-lease-1/test-attempt_a5f623431ca64778bf01cca3aa9ef6e0/outputs/output.json"
+    }
+  ],
+  "methodOrigin": "manual_revision_of_cloud_learned_method",
+  "scope": "Single repair test of the same fifth interview; no new held-out sample; model evaluation, not independent execution-trace verification"
+};
+const demoPacket={
+  "version": 1,
+  "resume": "陈予安｜产品经理\n虚构演示简历，所有经历和数字均为创作，仅供体验产品。\n求职方向：B 端产品、AI 应用产品、数据驱动的产品优化\n工作经验：3 年｜本科｜信息管理与信息系统\n不提供真实电话、邮箱或学校名称。\n\n个人简介\n有企业协作工具与知识服务产品经验，负责需求分析、产品规划、原型设计和上线复盘。擅长访谈、梳理工作流程，能使用 SQL 完成基础漏斗分析，希望继续积累 AI 应用的质量评估能力。\n\n工作经历\n2023.07—2026.11｜某企业服务团队（虚构）｜产品经理\n负责工单流转、知识检索和新客户引导模块，与 5 名研发、1 名设计师协作。独立完成用户研究、需求说明和上线验收；数据埋点由数据分析师协助设计，算法与模型训练由算法团队负责。\n\n项目一｜企业知识助手\n2025.06—2026.03\n背景：客户支持人员需要反复查阅多个知识库，新人难以快速找到可靠答案。\n我的行动：访谈 18 名客服与实施人员，整理 120 条历史问答；将“返回相似文档”改为“回答附带来源”；设计无可靠来源时的转人工路径，与算法同事定义错误类型。\n结果：试点 3 个客户团队，上线前后知识自助解决率从 46% 到 63%。\n口径与限制：解决率按用户标记解决的会话计算，统计窗口各 4 周；同期知识库也在清理，因此无法把全部变化归因于产品功能。120 条材料中只有 80 条完成双人标注，未形成完整的线上模型评测体系。\n\n项目二｜新客户激活流程\n2024.09—2025.04\n背景：不少新客户注册后，没有完成首次协作任务。\n我的行动：用 SQL 分析注册、建项目、邀请成员、完成任务的漏斗；将一次性配置拆为三步，并增加任务模板。\n验证：进行了 14 天 A/B 测试，共 420 个新注册团队，按团队随机分组，核心指标为 7 日内首次协作任务完成率。\n结果：完成率从 31% 到 38%。这是 7 个百分点，相对提升约 22.6%，不是提升 7%。\n限制：未预先做样本量估算，也未检验显著性，现阶段只能报告观察到的变化。\n\n项目三｜工单流转优化\n2023.10—2024.07\n背景：跨部门工单经常缺少处理责任人。\n我的行动：绘制流转图，设计分派规则、超时提醒和负责人看板；上线前邀请运营进行流程演练。\n结果：月均工单量约 600 条，平均流转时长从 2.8 天降至 1.9 天；客服反馈交接更清楚。\n限制：平均时长容易受少量积压工单影响，缺少中位数、分位数和按工单类型拆分的结果。\n\n技能\n需求分析、用户研究、产品设计、流程设计、SQL、漏斗分析、A/B 测试基础、Figma。\nAI 相关经验集中在应用设计、来源引用与人工兜底，没有独立训练或微调模型的经历。\n\n职业偏好\n希望继续贴近真实用户，有明确的产品目标和学习空间；更看重团队如何做决策、衡量效果和处理跨团队分歧。",
+  "reviews": [
+    {
+      "id": "demo-01",
+      "title": "AI 应用产品",
+      "company": "场景 A（虚构）",
+      "date": "2026-12-02",
+      "stage": "业务一面",
+      "format": "标准转录",
+      "jd": "负责企业知识助手的需求分析、用户研究与产品设计；与算法及研发协作，建立模型评测与来源引用机制；通过数据分析验证业务价值。要求能明确区分事实、推断与不确定性，理解 AI 应用的风险和人工兜底。",
+      "text": "[00:00:12] 面试官（产品负责人）：请介绍你主导过的 AI 应用项目。\n[00:00:20] 候选人（陈予安）：当时客户支持人员查知识库很费时间。我访谈了 18 名客服和实施人员，整理 120 条问答，主导了回答附带来源和转人工流程的产品设计。算法同事负责检索方案，我没有做模型训练。\n[00:03:10] 面试官：你说自助解决率从 46% 到 63%，怎么计算？\n[00:03:18] 候选人：分子是用户标记已解决的会话，分母是进入知识问答的有效会话，前后各取四周。它是用户反馈指标，不等于回答的客观正确率。\n[00:05:02] 面试官：怎么证明变化由你做的功能带来？\n[00:05:09] 候选人：这点不能完全证明。同期还清理了知识库，我们只做了前后比较，没有设对照组。我能说明观察到的变化，但还不能给出因果结论。\n[00:07:30] 面试官：模型评测怎么做？\n[00:07:37] 候选人：先用 120 条历史问题整理错误类型，只有 80 条完成双人标注。我们会检查是否有来源、是否回答正确，暂时还没有完整的回归测试和线上抽检方案。\n[00:10:08] 面试官：如果两个标注人的判断不一致呢？\n[00:10:14] 候选人：当时主要让资深客服裁决，没有计算一致性。我觉得需要把判断标准写具体，并留出争议样本。\n[00:12:40] 候选人：团队当前最需要我补足哪部分能力？\n[00:12:52] 面试官：希望产品经理把质量标准落到可执行的验收流程，而不仅是功能方案。",
+      "memo": "没有回避因果问题，但评测流程讲得偏弱。面试官明确提到验收标准，应作为下一轮准备重点。",
+      "summary": {
+        "overview": "项目责任边界和指标口径交代清楚，主要缺口集中在评测闭环。面试官的追问指向标注标准、争议裁决和上线验收。",
+        "strengths": [
+          "区分用户标记解决率与客观正确率，避免混用指标。",
+          "主动承认同期知识库清理带来的归因限制。"
+        ],
+        "gaps": [
+          "80 条双人标注尚未形成完整评测流程。",
+          "争议样本靠资深客服裁决，尚无统一记录与复测规范。"
+        ],
+        "actions": [
+          "补写评测方案，包含样本分类、正确性规则、标注分歧处理和上线门槛。",
+          "重练 90 秒项目介绍，保留个人行动和算法团队的责任边界。"
+        ],
+        "uncertainties": [
+          "没有录用结果或明确的面试评分。"
+        ]
+      },
+      "isDemo": true,
+      "summarySourceText": "[00:00:12] 面试官（产品负责人）：请介绍你主导过的 AI 应用项目。\n[00:00:20] 候选人（陈予安）：当时客户支持人员查知识库很费时间。我访谈了 18 名客服和实施人员，整理 120 条问答，主导了回答附带来源和转人工流程的产品设计。算法同事负责检索方案，我没有做模型训练。\n[00:03:10] 面试官：你说自助解决率从 46% 到 63%，怎么计算？\n[00:03:18] 候选人：分子是用户标记已解决的会话，分母是进入知识问答的有效会话，前后各取四周。它是用户反馈指标，不等于回答的客观正确率。\n[00:05:02] 面试官：怎么证明变化由你做的功能带来？\n[00:05:09] 候选人：这点不能完全证明。同期还清理了知识库，我们只做了前后比较，没有设对照组。我能说明观察到的变化，但还不能给出因果结论。\n[00:07:30] 面试官：模型评测怎么做？\n[00:07:37] 候选人：先用 120 条历史问题整理错误类型，只有 80 条完成双人标注。我们会检查是否有来源、是否回答正确，暂时还没有完整的回归测试和线上抽检方案。\n[00:10:08] 面试官：如果两个标注人的判断不一致呢？\n[00:10:14] 候选人：当时主要让资深客服裁决，没有计算一致性。我觉得需要把判断标准写具体，并留出争议样本。\n[00:12:40] 候选人：团队当前最需要我补足哪部分能力？\n[00:12:52] 面试官：希望产品经理把质量标准落到可执行的验收流程，而不仅是功能方案。"
+    },
+    {
+      "id": "demo-02",
+      "title": "增长产品",
+      "company": "场景 B（虚构）",
+      "date": "2026-12-04",
+      "stage": "数据面",
+      "format": "标准转录",
+      "jd": "负责新用户激活与留存优化，使用 SQL 做漏斗分析，设计 A/B 测试，明确指标口径、实验单位、样本量及决策条件；与研发和数据团队协作。",
+      "text": "00:01:00 面试官：介绍一次你做过的增长实验。\n00:01:08 我：我负责新客户激活流程，先用 SQL 看注册到协作的漏斗，再把配置拆成三步，增加任务模板。实验持续 14 天，覆盖 420 个新注册团队。\n00:03:05 面试官：你说提升了 7%，是怎么算的？\n00:03:12 我：我刚才说得不准确。完成率是从 31% 到 38%，差值是 7 个百分点，相对提升大约 22.6%。\n00:04:40 面试官：实验单位是什么？为什么不是用户？\n00:04:46 我：按团队分组，因为协作任务会受同一团队的其他成员影响，按用户分组容易互相污染。\n00:06:10 面试官：样本量和显著性呢？\n00:06:15 我：当时没有预先算样本量，也没有做显著性检验，只看了前后变化。我不能把这个观察直接称为验证成功。\n00:08:20 面试官：会不会改变流量来源后就失效？\n00:08:27 我：可能会。我会按渠道和团队规模拆开看，但这还只是我准备补做的分析，不是已经完成的结果。\n00:10:12 面试官：现在会怎么重新设计？\n00:10:20 我：先明确主要指标和护栏指标，记录基线，再估算需要的样本与周期。按团队随机分组，事先约定停止条件，不根据每天波动临时决定结束。",
+      "memo": "纠正百分点的表达比较及时，但统计基础明显需要补课。后面的方案是新想法，不能写成过去已完成。",
+      "summary": {
+        "overview": "能够解释团队分组和实验污染，也及时修正了百分点表达。当前素材能证明做过实验执行，尚不能证明掌握完整的实验设计与统计判断。",
+        "strengths": [
+          "说清随机分组单位，考虑协作场景中的相互影响。",
+          "明确区分已经完成的工作和准备补做的分析。"
+        ],
+        "gaps": [
+          "没有预估样本量，也没有检验显著性。",
+          "指标结果曾口误成“提升 7%”，容易造成歧义。"
+        ],
+        "actions": [
+          "整理一页实验设计模板，包含主要指标、护栏、样本量、周期和停止规则。",
+          "统一简历和口述中的数字为“31% 到 38%，增加 7 个百分点”。"
+        ],
+        "uncertainties": [
+          "缺少原始分组数据，无法补算可靠的统计结论。"
+        ]
+      },
+      "isDemo": true,
+      "summarySourceText": "00:01:00 面试官：介绍一次你做过的增长实验。\n00:01:08 我：我负责新客户激活流程，先用 SQL 看注册到协作的漏斗，再把配置拆成三步，增加任务模板。实验持续 14 天，覆盖 420 个新注册团队。\n00:03:05 面试官：你说提升了 7%，是怎么算的？\n00:03:12 我：我刚才说得不准确。完成率是从 31% 到 38%，差值是 7 个百分点，相对提升大约 22.6%。\n00:04:40 面试官：实验单位是什么？为什么不是用户？\n00:04:46 我：按团队分组，因为协作任务会受同一团队的其他成员影响，按用户分组容易互相污染。\n00:06:10 面试官：样本量和显著性呢？\n00:06:15 我：当时没有预先算样本量，也没有做显著性检验，只看了前后变化。我不能把这个观察直接称为验证成功。\n00:08:20 面试官：会不会改变流量来源后就失效？\n00:08:27 我：可能会。我会按渠道和团队规模拆开看，但这还只是我准备补做的分析，不是已经完成的结果。\n00:10:12 面试官：现在会怎么重新设计？\n00:10:20 我：先明确主要指标和护栏指标，记录基线，再估算需要的样本与周期。按团队随机分组，事先约定停止条件，不根据每天波动临时决定结束。"
+    },
+    {
+      "id": "demo-03",
+      "title": "B 端产品",
+      "company": "场景 C（虚构）",
+      "date": "2026-12-07",
+      "stage": "产品二面",
+      "format": "事后个人总结",
+      "jd": "负责企业工作流与权限产品；开展用户研究、需求分析与产品设计，处理跨团队协作，能说明优先级取舍并跟踪交付结果。",
+      "text": "刚回到家，先趁还记得写一下。这不是逐字稿。\n\n大概聊了四十分钟。开头让我讲工单项目，我说了分派和超时提醒，但一开始铺垫了太久，为什么要做这件事反而放到后面。对方一直追问：运营觉得每个都重要的时候，你凭什么排顺序。\n\n我记得自己提到先按影响团队数、问题频率和返工成本排。实际上那次还受客户续约时间影响，但面试时没说出来。不能把“用了评分表”讲得像所有决策都由分数决定。\n\n后来问了研发反对需求怎么办。我说会拉会。现在想想太空了，应该讲那个自动分派规则的真实冲突：研发担心规则太多难维护，我和运营先砍掉低频例外，只做三种主要流转路径。\n\n工单从 2.8 天到 1.9 天，这个数字又被问了。只记得月均约 600 条，按什么类型拆的、有没有看中位数，我没答好。需要回看数据，不能现场补一个出来。\n\n感觉对方比较在意“你做了什么取舍”，而不是功能多不多。他说我的项目细节还可以，但是结论出来得慢。这句话是我记得的大意，不是原话。\n\n下一次：开头先讲问题和我的决定。再补一个“删掉什么”的案例。今天没有聊薪资，也没有明确下一轮。",
+      "memo": "录入的是事后回忆，提到的面试官反馈为大意。需要把“记忆中的反馈”与可核实的原话分开。",
+      "summary": {
+        "overview": "事后回忆中的主要主题是优先级和取舍。项目素材里已有明确冲突，但当场表达停留在流程描述，没有及时说出删减例外规则的决定。",
+        "strengths": [
+          "能补出研发维护成本与运营灵活性之间的具体冲突。",
+          "没有把记不清的指标拆分和反馈原话补成确定事实。"
+        ],
+        "gaps": [
+          "项目介绍结论较晚出现。",
+          "工单指标只有平均值，缺少类型拆分和分布信息。"
+        ],
+        "actions": [
+          "用“问题—我的决定—删掉的范围—结果”重写工单案例。",
+          "核对工单原始统计，查不到时在简历保留限制说明。"
+        ],
+        "uncertainties": [
+          "面试官反馈是事后回忆的大意。",
+          "未确认下一轮安排，也没有薪资信息。"
+        ]
+      },
+      "isDemo": true,
+      "summarySourceText": "刚回到家，先趁还记得写一下。这不是逐字稿。\n\n大概聊了四十分钟。开头让我讲工单项目，我说了分派和超时提醒，但一开始铺垫了太久，为什么要做这件事反而放到后面。对方一直追问：运营觉得每个都重要的时候，你凭什么排顺序。\n\n我记得自己提到先按影响团队数、问题频率和返工成本排。实际上那次还受客户续约时间影响，但面试时没说出来。不能把“用了评分表”讲得像所有决策都由分数决定。\n\n后来问了研发反对需求怎么办。我说会拉会。现在想想太空了，应该讲那个自动分派规则的真实冲突：研发担心规则太多难维护，我和运营先砍掉低频例外，只做三种主要流转路径。\n\n工单从 2.8 天到 1.9 天，这个数字又被问了。只记得月均约 600 条，按什么类型拆的、有没有看中位数，我没答好。需要回看数据，不能现场补一个出来。\n\n感觉对方比较在意“你做了什么取舍”，而不是功能多不多。他说我的项目细节还可以，但是结论出来得慢。这句话是我记得的大意，不是原话。\n\n下一次：开头先讲问题和我的决定。再补一个“删掉什么”的案例。今天没有聊薪资，也没有明确下一轮。"
+    },
+    {
+      "id": "demo-04",
+      "title": "AI 产品与职业选择",
+      "company": "场景 D（虚构）",
+      "date": "2026-12-09",
+      "stage": "负责人沟通",
+      "format": "发散碎片笔记",
+      "jd": "负责企业知识助手的需求分析、用户研究与产品设计；与算法及研发协作，建立模型评测与来源引用机制；通过数据分析验证业务价值。要求能明确区分事实、推断与不确定性，理解 AI 应用的风险和人工兜底。",
+      "text": "今天有点乱，地铁上随手记。\n\n- “到底要不要转 AI”这个问题其实一直绕着。喜欢接触用户，也喜欢把复杂流程变简单，不确定自己想不想整天追模型。\n- 对方好像提了一个月要验证方向，没记清到底是一个月做原型，还是一个月上线。先别当作承诺。\n- 我说了知识助手，讲了引用来源，后来又绕去说行业。感觉是在躲“你怎么看验收标准”。\n- 技术不够？也可能是我没把负责边界说清。不是每个 AI 产品岗都要训练模型，但我确实没独立做过评测闭环。\n- 有点累。连续几场之后看见“数据驱动”就开始心虚。至少上次没有再把百分点说错。\n- 想补 SQL，但更想先把一份评测方案写出来。都补会不会每个都没补到？\n- 团队说先落地再讨论规范，听着有速度，也怕一直救火。我要问验收是谁拍板、出错谁处理。\n- 我问成长空间，对方回答比较泛，记不清具体词。不代表完全没有成长，只能说信息不够。\n- 下次问：第一个月最希望交付什么？模型答错的时候谁做最终判断？有没有接触用户的机会？\n- 今晚先不改求职方向。明天只做一件事：把知识助手的错误分类、样本和验收流程画出来。",
+      "memo": "包含情绪、猜测、职业偏好和行动想法。需要保留不确定性，不能自动总结为“不适合 AI”或“团队不靠谱”。",
+      "summary": {
+        "overview": "这份碎片笔记同时包含职业偏好、评测准备不足、团队信息缺口和疲惫感。现有记录支持继续澄清角色与工作方式，尚不足以对 AI 方向或团队做最终判断。",
+        "strengths": [
+          "职业偏好比较具体，重视真实用户、流程改进和学习空间。",
+          "已经形成关于首月目标、验收责任和错误处理的反问。"
+        ],
+        "gaps": [
+          "面对评测标准的追问时转向泛行业讨论。",
+          "SQL 与评测学习同时展开，准备优先级不清。"
+        ],
+        "actions": [
+          "先完成一份知识助手评测方案，再安排 SQL 补强。",
+          "向团队确认首月交付、验收负责人和接触用户的机会。",
+          "把面试准备与疲惫感分开处理，暂缓据单次情绪调整方向。"
+        ],
+        "uncertainties": [
+          "“一个月验证方向”的具体含义没有记清。",
+          "对成长空间的判断来自模糊回忆，需要进一步询问。"
+        ]
+      },
+      "isDemo": true,
+      "summarySourceText": "今天有点乱，地铁上随手记。\n\n- “到底要不要转 AI”这个问题其实一直绕着。喜欢接触用户，也喜欢把复杂流程变简单，不确定自己想不想整天追模型。\n- 对方好像提了一个月要验证方向，没记清到底是一个月做原型，还是一个月上线。先别当作承诺。\n- 我说了知识助手，讲了引用来源，后来又绕去说行业。感觉是在躲“你怎么看验收标准”。\n- 技术不够？也可能是我没把负责边界说清。不是每个 AI 产品岗都要训练模型，但我确实没独立做过评测闭环。\n- 有点累。连续几场之后看见“数据驱动”就开始心虚。至少上次没有再把百分点说错。\n- 想补 SQL，但更想先把一份评测方案写出来。都补会不会每个都没补到？\n- 团队说先落地再讨论规范，听着有速度，也怕一直救火。我要问验收是谁拍板、出错谁处理。\n- 我问成长空间，对方回答比较泛，记不清具体词。不代表完全没有成长，只能说信息不够。\n- 下次问：第一个月最希望交付什么？模型答错的时候谁做最终判断？有没有接触用户的机会？\n- 今晚先不改求职方向。明天只做一件事：把知识助手的错误分类、样本和验收流程画出来。"
+    },
+    {
+      "id": "demo-05",
+      "title": "AI 应用产品",
+      "company": "场景 A（虚构）",
+      "date": "2026-12-11",
+      "stage": "方案复面",
+      "format": "转录与反思混合",
+      "jd": "负责企业知识助手的需求分析、用户研究与产品设计；与算法及研发协作，建立模型评测与来源引用机制；通过数据分析验证业务价值。要求能明确区分事实、推断与不确定性，理解 AI 应用的风险和人工兜底。",
+      "text": "[00:02:10] 面试官：上次谈到评测不完整，今天你会怎么补？\n[00:02:18] 我：我这次准备了一个评测方案草稿，先按可回答、需澄清、应该拒答和应转人工分层取样，避免只挑容易的问题。对正确性、来源支持和拒答分别给判定规则。\n[00:04:32] 面试官：这套方案已经上线了吗？\n[00:04:38] 我：没有，它是这次准备的方案。我过去只完成过 80 条双人标注，这次不能把草稿说成已验证的结果。\n[00:06:08] 面试官：你会设置多少准确率才能上线？\n[00:06:15] 我：现在不直接拍一个数字。先看错误严重性和人工兜底能力，和业务一起确定门槛，尤其把错误引用、越权和高风险错误单独处理。\n[00:08:00] 面试官：你还缺什么数据？\n[00:08:06] 我：缺少按错误类型拆分的基线、实际转人工成本，以及用户是否真的解决问题的后续反馈。需要先验证评测集是否代表真实流量。\n\n会后补记\n准备方案后明显更有底气，也能承认没上线。还是忘了讲争议样本如何裁决，以及多久做回归。\n对方说可以继续沟通，我不确定是不是指有下一轮，先等正式消息。\n想保留这次的准备方法：先找上次卡住的问题，写出方案，再找一个最容易被追问的边界，自己先答。\n下次要补两件事：标注争议处理流程、线上错误回流和回归频率。\n提醒：这份方案草稿可以放作品集，不能直接加到过去项目的已落地成果里。",
+      "memo": "与 12 月 2 日一面关联，展示准备后的变化。保留“准备方案”和“已上线成果”的边界。",
+      "summary": {
+        "overview": "相较首次面试，回答从评测概念推进到样本分层与判定标准，并主动说明方案尚未上线。需要继续补全标注分歧和线上回归环节。",
+        "strengths": [
+          "拒绝凭空给上线准确率，先讨论错误风险与业务基线。",
+          "清楚区分历史已完成的 80 条标注与新准备的方案草稿。"
+        ],
+        "gaps": [
+          "仍未说清标注分歧的处理流程。",
+          "线上错误回流、回归周期和负责人尚未明确。"
+        ],
+        "actions": [
+          "把争议样本裁决和线上回归补进方案。",
+          "将方案放入作品集的设计提案区，保留“未上线”标记。",
+          "复用“上次卡点—准备方案—主动回答边界”的准备步骤。"
+        ],
+        "uncertainties": [
+          "“继续沟通”不是确定的下一轮通知或录用结果。"
+        ]
+      },
+      "isDemo": true,
+      "summarySourceText": "[00:02:10] 面试官：上次谈到评测不完整，今天你会怎么补？\n[00:02:18] 我：我这次准备了一个评测方案草稿，先按可回答、需澄清、应该拒答和应转人工分层取样，避免只挑容易的问题。对正确性、来源支持和拒答分别给判定规则。\n[00:04:32] 面试官：这套方案已经上线了吗？\n[00:04:38] 我：没有，它是这次准备的方案。我过去只完成过 80 条双人标注，这次不能把草稿说成已验证的结果。\n[00:06:08] 面试官：你会设置多少准确率才能上线？\n[00:06:15] 我：现在不直接拍一个数字。先看错误严重性和人工兜底能力，和业务一起确定门槛，尤其把错误引用、越权和高风险错误单独处理。\n[00:08:00] 面试官：你还缺什么数据？\n[00:08:06] 我：缺少按错误类型拆分的基线、实际转人工成本，以及用户是否真的解决问题的后续反馈。需要先验证评测集是否代表真实流量。\n\n会后补记\n准备方案后明显更有底气，也能承认没上线。还是忘了讲争议样本如何裁决，以及多久做回归。\n对方说可以继续沟通，我不确定是不是指有下一轮，先等正式消息。\n想保留这次的准备方法：先找上次卡住的问题，写出方案，再找一个最容易被追问的边界，自己先答。\n下次要补两件事：标注争议处理流程、线上错误回流和回归频率。\n提醒：这份方案草稿可以放作品集，不能直接加到过去项目的已落地成果里。"
+    }
+  ],
+  "notes": [],
+  "runs": [],
+  "synced": [],
+  "drafts": {},
+  "focus": null,
+  "memories": [
+    {
+      "id": "m01",
+      "category": "经历事实",
+      "title": "知识助手试点结果",
+      "assertion": "试点 3 个团队，自助解决率从 46% 到 63%。",
+      "limits": "前后各四周；同期清理知识库，不能完全归因。",
+      "sourceId": "demo-01",
+      "evidence": "[00:03:18] 候选人：分子是用户标记已解决的会话，分母是进入知识问答的有效会话，前后各取四周。它是用户反馈指标，不等于回答的客观正确率。",
+      "jdRevision": 1,
+      "validFrom": "2026-12",
+      "confirmed": false,
+      "isDemo": true
+    },
+    {
+      "id": "m02",
+      "category": "能力证据",
+      "title": "用户研究与产品设计",
+      "assertion": "访谈 18 人，设计来源引用与转人工流程。",
+      "limits": "只负责应用设计，不包含模型训练。",
+      "sourceId": "demo-01",
+      "evidence": "[00:00:20] 候选人（陈予安）：当时客户支持人员查知识库很费时间。我访谈了 18 名客服和实施人员，整理 120 条问答，主导了回答附带来源和转人工流程的产品设计。算法同事负责检索方案，我没有做模型训练。",
+      "jdRevision": 1,
+      "validFrom": "2026-12",
+      "confirmed": false,
+      "isDemo": true
+    },
+    {
+      "id": "m03",
+      "category": "能力边界",
+      "title": "实验缺少统计检验",
+      "assertion": "420 个团队、14 天，没有预估样本量或做显著性检验。",
+      "limits": "只能报告观察值。",
+      "sourceId": "demo-02",
+      "evidence": "00:06:15 我：当时没有预先算样本量，也没有做显著性检验，只看了前后变化。我不能把这个观察直接称为验证成功。",
+      "jdRevision": 1,
+      "validFrom": "2026-12",
+      "confirmed": false,
+      "isDemo": true
+    },
+    {
+      "id": "m04",
+      "category": "经历事实",
+      "title": "增长指标统一口径",
+      "assertion": "31% 到 38%，增加 7 个百分点，相对提升约 22.6%。",
+      "limits": "不是提升 7%。",
+      "sourceId": "demo-02",
+      "evidence": "00:03:12 我：我刚才说得不准确。完成率是从 31% 到 38%，差值是 7 个百分点，相对提升大约 22.6%。",
+      "jdRevision": 1,
+      "validFrom": "2026-12",
+      "confirmed": false,
+      "isDemo": true
+    },
+    {
+      "id": "m05",
+      "category": "能力证据",
+      "title": "删减例外规则处理冲突",
+      "assertion": "与运营只保留三种主要流转路径，减少研发维护负担。",
+      "limits": "来源为事后回忆。",
+      "sourceId": "demo-03",
+      "evidence": "后来问了研发反对需求怎么办。我说会拉会。现在想想太空了，应该讲那个自动分派规则的真实冲突：研发担心规则太多难维护，我和运营先砍掉低频例外，只做三种主要流转路径。",
+      "jdRevision": 1,
+      "validFrom": "2026-12",
+      "confirmed": false,
+      "isDemo": true
+    },
+    {
+      "id": "m06",
+      "category": "职业偏好",
+      "title": "希望贴近真实用户",
+      "assertion": "喜欢接触用户与改进流程，同时关注验收责任和学习空间。",
+      "limits": "不等于不适合 AI。",
+      "sourceId": "demo-04",
+      "evidence": "- “到底要不要转 AI”这个问题其实一直绕着。喜欢接触用户，也喜欢把复杂流程变简单，不确定自己想不想整天追模型。",
+      "jdRevision": 1,
+      "validFrom": "2026-12",
+      "confirmed": false,
+      "isDemo": true
+    },
+    {
+      "id": "m07",
+      "category": "待确认信息",
+      "title": "首月目标未明确",
+      "assertion": "没有记清一个月目标是原型验证还是上线。",
+      "limits": "需进一步向团队确认。",
+      "sourceId": "demo-04",
+      "evidence": "- 对方好像提了一个月要验证方向，没记清到底是一个月做原型，还是一个月上线。先别当作承诺。",
+      "jdRevision": 1,
+      "validFrom": "2026-12",
+      "confirmed": false,
+      "isDemo": true
+    },
+    {
+      "id": "m08",
+      "category": "能力边界",
+      "title": "评测方案未上线",
+      "assertion": "完成分层采样与判定规则草稿。",
+      "limits": "不能写为过往已落地成果。",
+      "sourceId": "demo-05",
+      "evidence": "[00:04:38] 我：没有，它是这次准备的方案。我过去只完成过 80 条双人标注，这次不能把草稿说成已验证的结果。",
+      "jdRevision": 1,
+      "validFrom": "2026-12",
+      "confirmed": false,
+      "isDemo": true
+    },
+    {
+      "id": "m09",
+      "category": "待确认信息",
+      "title": "复面结果未确认",
+      "assertion": "可以继续沟通不是正式下一轮通知。",
+      "limits": "等待正式消息。",
+      "sourceId": "demo-05",
+      "evidence": "对方说可以继续沟通，我不确定是不是指有下一轮，先等正式消息。",
+      "jdRevision": 1,
+      "validFrom": "2026-12",
+      "confirmed": false,
+      "isDemo": true
+    }
+  ],
+  "methods": [
+    {
+      "id": "method-01",
+      "name": "把 AI 项目讲到可验收",
+      "goal": "针对评测追问交代样本、标准和验证边界",
+      "sourceId": "demo-05",
+      "scope": "AI 应用项目介绍",
+      "limits": "准备方案不等于已上线的成果",
+      "steps": [
+        "说明自己的职责边界",
+        "交代样本分层与评测标准",
+        "说明分歧处理和人工兜底",
+        "区分已落地工作与新提案",
+        "列出还缺少的验证"
+      ],
+      "before": "只检查来源与回答是否正确，还没有完整的抽检方案。",
+      "after": "先分层取样，再为正确性、来源支持和拒答定义规则。方案尚未上线，不能当作已验证结果。",
+      "criteria": [
+        {
+          "dimension": "问题相关性",
+          "standard": "直接回应问题，避免泛化讨论",
+          "weight": 25
+        },
+        {
+          "dimension": "个人行动",
+          "standard": "区分个人决定和团队工作",
+          "weight": 25
+        },
+        {
+          "dimension": "证据与口径",
+          "standard": "数字有来源，区分百分点与比例",
+          "weight": 25
+        },
+        {
+          "dimension": "限制与验证",
+          "standard": "说明未上线与未验证部分",
+          "weight": 25
+        }
+      ],
+      "version": 1,
+      "reuses": [],
+      "state": "本地草稿",
+      "isDemo": true
+    },
+    {
+      "id": "method-02",
+      "name": "实验数字与因果自查",
+      "goal": "避免把观察到的增长说成已证明的结论",
+      "sourceId": "demo-02",
+      "scope": "增长面试与简历指标核对",
+      "limits": "没有原始数据时不能补造显著性",
+      "steps": [
+        "列出指标分子分母与实验单位",
+        "区分百分点和相对变化",
+        "核对随机化、样本量和周期",
+        "交代污染与归因限制",
+        "只给出证据能支持的结论"
+      ],
+      "before": "完成率提升了 7%。",
+      "after": "从 31% 到 38%，增加 7 个百分点，未做显著性检验，只报告观察值。",
+      "criteria": [
+        {
+          "dimension": "问题相关性",
+          "standard": "直接回应问题，避免泛化讨论",
+          "weight": 25
+        },
+        {
+          "dimension": "个人行动",
+          "standard": "区分个人决定和团队工作",
+          "weight": 25
+        },
+        {
+          "dimension": "证据与口径",
+          "standard": "数字有来源，区分百分点与比例",
+          "weight": 25
+        },
+        {
+          "dimension": "限制与验证",
+          "standard": "说明未上线与未验证部分",
+          "weight": 25
+        }
+      ],
+      "version": 1,
+      "reuses": [],
+      "state": "本地草稿",
+      "isDemo": true
+    },
+    {
+      "id": "method-03",
+      "name": "从碎片笔记恢复准备重点",
+      "goal": "把发散记录整理为事实、缺口、感受和行动",
+      "sourceId": "demo-04",
+      "scope": "事后回忆与职业选择反思",
+      "limits": "不能把情绪变成面试官评价，不代替个人做职业选择",
+      "steps": [
+        "保留原始笔记和不确定表述",
+        "分开整理事实、推测和感受",
+        "把担心改成下一次反问",
+        "选择一到两项具体准备",
+        "完成后回看判断是否变化"
+      ],
+      "before": "技术不够？也可能是没把边界说清。有点累。",
+      "after": "先做评测方案，再确认首月交付与验收责任。暂不据单次疲惫调整方向。",
+      "criteria": [
+        {
+          "dimension": "问题相关性",
+          "standard": "直接回应问题，避免泛化讨论",
+          "weight": 25
+        },
+        {
+          "dimension": "个人行动",
+          "standard": "区分个人决定和团队工作",
+          "weight": 25
+        },
+        {
+          "dimension": "证据与口径",
+          "standard": "数字有来源，区分百分点与比例",
+          "weight": 25
+        },
+        {
+          "dimension": "限制与验证",
+          "standard": "说明未上线与未验证部分",
+          "weight": 25
+        }
+      ],
+      "version": 1,
+      "reuses": [],
+      "state": "本地草稿",
+      "isDemo": true
+    }
+  ]
+};
+const $=s=>document.querySelector(s), dlg=$('dialog'), esc=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const paths={
+home:'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',
+file:'M5 2h9l5 5v15H5z M14 2v6h5 M9 12h6 M9 16h5',
+mic:'M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0z M5 11v1a7 7 0 0 0 14 0v-1 M12 19v3 M9 22h6',
+brain:'M12 6C11 1 5 2 5 7C1 8 2 13 4 14C1 19 9 24 12 19C15 24 23 19 20 14C22 13 23 8 19 7C19 2 13 1 12 6V19 M5 7q0 3 3 3 M19 7q0 3-3 3 M8 15q4 0 4-4 M16 15q-4 0-4-4',
+switch:'M3 7h17l-4-4 M21 17H4l4 4',down:'m6 9 6 6 6-6',arrow:'M4 12h16m-6-6 6 6-6 6',next:'m9 6 6 6-6 6',
+star:'M10 4Q11 13 19 13Q11 14 10 22Q9 14 1 13Q9 12 10 4Z M19 1v7m-3.5-3.5h7',
+save:'M5 4Q5 3 6 3H18Q19 3 19 4V21L12 16L5 21Z',
+loop:'M3 11a9 9 0 0 1 16-5l2 3V3m0 6h-6 M21 13a9 9 0 0 1-16 5l-2-3v6m0-6h6',
+x:'M5 5l14 14M19 5 5 19',case:'M2 7h20v14H2z M8 7V3h8v4 M2 12q10 4 20 0 M12 12v4',
+pin:'M12 22S4 14 4 9a8 8 0 1 1 16 0Q20 14 12 22 M15 9a3 3 0 1 1-6 0 3 3 0 1 1 6 0',
+target:'M21 12a9 9 0 1 1-9-9 M17 12a5 5 0 1 1-5-5 M12 12l8-8m-3-1v4h4',plus:'M12 4v16M4 12h16'}
+const I=(k,fill=false)=>'<svg viewBox="0 0 24 24" fill="'+(fill?'currentColor':'none')+'" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+paths[k]+'"/></svg>'
+
+// Exclude the previous version's bundled examples during migration.
+const legacySamples=new Set([1184811024, 3137770546, 439965640, 806414135, 856785515, 808454276, 643988361])
+const isSeed=value=>legacySamples.has([...String(value)].reduce((n,c)=>(Math.imul(n,31)+c.codePointAt(0))>>>0,0))
+function readStored(key,fallback){try{return JSON.parse(localStorage.getItem(key)||'null')||fallback}catch{return fallback}}
+const old=readStored('pairly',{})
+const initial={
+ reviews:(old.reviews||[]).filter(r=>!isSeed(r.company)&&!isSeed(r.text)),
+ notes:(old.notes||[]).filter(n=>!isSeed(n)),
+ runs:old.runs||[],synced:(old.synced||[]).filter(n=>!isSeed(n)),drafts:{},focus:null
+}
+if(old.edit&&!isSeed(old.edit.company)&&!isSeed(old.edit.text))initial.edit=old.edit
+const demoMode=typeof forceDemo!=='undefined'||new URLSearchParams(location.search).get('demo')==='1'
+const storageKey=demoMode?(demoPacket.datasetId?'pairlyDemo-'+demoPacket.datasetId:'pairlyDemoV2'):'pairlyPersonal'
+const seed=demoMode&&typeof demoPacket!=='undefined'?JSON.parse(JSON.stringify(demoPacket)):initial
+const s=readStored(storageKey,seed)
+const serviceRoot=location.protocol==='file:'?'http://127.0.0.1:3786':(location.pathname.match(/^\/share\/[A-Za-z0-9_-]{1,128}(?=\/|$)/)?.[0]||'')
+const persist=()=>{try{localStorage.setItem(storageKey,JSON.stringify(s))}catch{tell('浏览器存储空间不足，最新内容未保存。')}}
+let page=0,online=null,tab=0,recipes=[],results=[],timer
+function tell(t){if(dlg.open){$('.notice').textContent=t;return}$('#toast').textContent=t;clearTimeout(timer);timer=setTimeout(()=>$('#toast').textContent='',3100)}
+function modal(title,html){dlg.innerHTML=`<div class="row between heading"><h2>${title}</h2><button aria-label="关闭" onclick="dlg.close()">${I('x')}</button></div>${html}<div class="notice"></div>`;if(!dlg.open)dlg.showModal();dlg.scrollTop=0}
+dlg.onclick=e=>{if(e.target===dlg&&e.offsetX<0)dlg.close()}
+function go(n){page=n;dlg.close();render();scrollTo(0,0)}
+function tabs(labels,active,action){return '<div class="tabs">'+labels.map((t,i)=>`<button class="${active===i?'on':''}" onclick="${action}=${i};render()">${t}</button>`).join('')+'</div>'}
+const previousStatus=()=>`<button class="status" onclick="check(true)"><span class="dot ${online?'live':''}"></span>CoSens ${online===null?'连接中':online?'已连接':'离线'}</button>`
+function recipeSteps(){return s.recipe.content.split(/\n+/).filter(x=>x.trim().length>4).slice(0,30)}
+function stepKey(k){return [s.recipe.name,page,s.focus,k].join('-')}
+function recipeBox(){if(!s.recipe)return ''
+s.checks??={}
+return s.recipe?`<details class="note" open><summary>复用方法 · ${esc(s.recipe.name)}</summary><p>按当前岗位核对，切换岗位可重新开始。</p><div class="steps">${recipeSteps().map((step,k)=>'<label><input type="checkbox" data-key="'+esc(stepKey(k))+'" '+(s.checks[stepKey(k)]?'checked':'')+' onchange="s.checks[this.dataset.key]=this.checked;persist()">'+esc(step)+'</label>').join('')}</div><details><summary>完整方法</summary><pre>${esc(s.recipe.content)}</pre></details><button class="link" onclick="delete s.recipe;render()">停止复用</button></details>`:''}
+async function copyDraft(){await navigator.clipboard.writeText($('#output').value);tell('已复制')}
+async function api(name,data={}){
+if(demoMode&&typeof hostedDemo==='undefined'&&['save','learn'].includes(name))throw Error('演示资料只保存在本地，请在个人空间提交真实资料。')
+if(demoMode&&typeof hostedDemo!=='undefined'&&name==='save')data={...data,note:'[虚构演示角色，非账户持有者经历] '+data.note}
+if(demoMode&&typeof hostedDemo!=='undefined'&&name==='learn')data={...data,task:'[虚构演示角色，非账户持有者经历] '+data.task}
+const r=await fetch(serviceRoot+'/api/'+name,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data),signal:AbortSignal.timeout(name==='status'?5000:60000)})
+const result=await r.json()
+if(!r.ok)throw Error(result.error)
+return result}
+async function check(show=false){
+try{online=(await api('status')).connected}catch{online=false}
+document.querySelectorAll('.status').forEach(x=>x.outerHTML=status())
+if(show)tell(online?'CoSens 连接正常':'连接失败，请检查网络或密钥')}
+async function run(btn,action){
+if(btn.disabled)return
+const old=btn.innerHTML;btn.disabled=true;btn.textContent='请求中…'
+try{await action()}catch(e){tell('请求失败 · '+e.message)}finally{btn.disabled=false;btn.innerHTML=old}}
+function removeNote(i){s.notes.splice(i,1);render()}
+function editNote(i){modal('项目经历',`<textarea id="note">${esc(s.notes[i])}</textarea><button class="primary" onclick="addNote(${i})">保存到本地</button>`)}
+function addNote(i){const n=$('#note').value.trim();if(!n)return tell('请填写经历');s.notes[i<0?s.notes.length:i]=n;dlg.close();render()}
+function sync(i){const n=s.notes[i];modal('确认云端记忆',`<p>请仅提交真实、已脱敏的经历。移出本地不会删除云端记忆。</p><div class="note">${esc(n)}</div>${s.synced.includes(n)?'已提交至 CoSens':`<button class="primary" onclick="saveCloud(this,${i})">确认写入个人记忆</button>`}`)}
+function saveCloud(btn,i){const note=s.notes[i];run(btn,async()=>{await api('save',{note,date:new Date().toISOString()});s.synced.push(note);dlg.close();render();tell('记忆已提交，索引可能需要一些时间')})}
+function recall(){modal('召回职业经历',`<p>在 CoSens 账户中检索 Pairly 相关记忆。请核实结果后再引入。</p><input id="query" value="${esc(current()?.keys[0]||'')} 相关的项目经历"><button class="primary" onclick="searchMemory(this)">检索职业记忆</button><div id="results"></div>`)}
+function searchMemory(btn){run(btn,async()=>{
+const target=$('#results'),data=await api('recall',{query:$('#query').value})
+let arr=[]
+function collect(o){if(!o||typeof o!=='object')return
+let value=o.text||o.content||o.memory||o.summary||o.data
+if(typeof value==='string'&&value.length>5)arr.push({value,id:o.uuid||o.episode_uuid||o.id||''})
+Object.values(o).forEach(collect)}
+collect(data.memories||[]);results=arr.slice(0,12)
+target.innerHTML=results.map(({value,id},i)=>`<div class="note">${esc(value)}<br><small>职业记忆 · ${esc(id||i+1)}</small><button class="link" onclick="importRecalledMemory(${i})">核对并引入</button></div>`).join('')||'<p>没有找到可引入的经历。</p>'
+})}
+let delivery
+function learn(btn){let data={...delivery,feedback:$('#criteria').value.trim()};if(!data.feedback)return tell('请填写反馈')
+run(btn,async()=>{const r=await api('learn',data),id=r.execution_id||r.id||r.execution?.id||r.execution?.execution_id
+if(!id)return modal('CoSens 返回结果','<pre>'+esc(JSON.stringify(r,null,2))+'</pre>')
+if(!s.runs.some(x=>x.id===id))s.runs.unshift({id,title:data.task,status:r.status||'已提交',sourceId:current()?.id||null})
+go(4)})}
+let questions=[]
+function answer(btn,i,k){const q=questions[k];run(btn,async()=>{await api('answer',{execution_id:s.runs[i].id,question_id:q.question_id||q.id,question_revision:q.question_revision||q.revision,answer:$('#a'+k).value});tell('已提交，请刷新进度')})}
+function listRecipes(btn){run(btn,async()=>{recipes=await api('list');modal('CoSens · 已发布方法','<input placeholder="搜索方法" oninput="filterRecipes(this.value)"><div id="recipes"></div>');filterRecipes('')})}
+function filterRecipes(q){$('#recipes').innerHTML=recipes.map((r,i)=>r.active_version_id&&r.name.toLowerCase().includes(q.toLowerCase())?`<button class="note" style="white-space:normal;text-align:left" onclick="getRecipe(this,${i})">${esc(r.name)}${I('next')}</button>`:'').join('')||'没有匹配的已发布方法'}
+let selected
+const current=()=>s.reviews.find(r=>r.id===s.focus)
+const checks=[
+ ['背景',/当时|问题|背景|发现|因为|目标|为了|需求|挑战/,'先交代要解决的具体问题。'],
+ ['个人行动',/我.{0,10}(负责|设计|提出|推动|做|选|搭建|分析|解决|调研|实现|决定|开发)|主导|独立|亲自/,'说清你本人做了哪个决定，以及选择它的原因。'],
+ ['结果',/\d+(?:\.\d+)?\s*[%％万倍天秒元]|提升|下降|降低|减少|节省|达成|交付/,'补充能核实的前后变化或用户反馈。'],
+ ['验证',/对照|样本|A\/B|验证|复盘|周期|口径|回访|基线/i,'说明如何验证结果，例如对照组、观察周期和数据口径。']
+]
+function turnsOf(text){
+ const turns=[]
+ let cur,notes=false,buffer=[]
+ function flush(){if(!buffer.length)return;turns.push({q:'笔记片段',a:buffer.join('\n'),kind:'note'});buffer=[]}
+ for(let line of text.replace(/\r/g,'').split(/\n|(?=(?:面试官|候选人|应聘者|我|回答|问题|[QA问答])\s*[：:])/i)){
+  line=line.trim()
+  if(!line){if(notes)flush();continue}
+  const clean=line.replace(/^(?:[【\[]?\d{1,2}:\d{2}(?::\d{2})?[】\]]?\s*[-—]?\s*)/,'')
+  const m=clean.match(/^(面试官|面试者|候选人|应聘者|我|回答|问题|interviewer|candidate|[QA问答])\s*(?:[（(][^）)]*[）)])?\s*\d*\s*[：:]\s*/i)
+  if(!m){
+   if(/^会后补记|^事后总结|^我的感受|^会后反思/.test(clean)){flush();notes=true;cur=null;continue}
+   if(!cur||notes){notes=true;buffer.push(clean)}else cur.a+=(cur.a?'\n':'')+clean
+   continue
+  }
+  flush();notes=false
+  const value=clean.slice(m[0].length)
+  if(/^(面试官|问题|interviewer|Q|问)$/i.test(m[1])){
+   if(cur?.reverse&&!cur.a){cur.a=value;continue}
+   cur={q:value,a:'',kind:'qa'};turns.push(cur)
+  }else if(/[？?]$/.test(value)){
+   cur={q:'候选人反问 · '+value,a:'',reverse:true,kind:'qa'};turns.push(cur)
+  }else{
+   if(!cur||cur.reverse){cur={q:'未记录对应问题',a:'',kind:'qa'};turns.push(cur)}
+   cur.a+=(cur.a?'\n':'')+value;cur.explicit=true
+  }
+ }
+ flush();return turns.filter(t=>t.q||t.a)
+}
+function summaryOf(r){
+ if(r.isDemo&&r.summary&&r.summarySourceText===r.text)return {...r.summary,authored:true}
+ const groups={strengths:[],gaps:[],actions:[],uncertainties:[],feelings:[]}
+ const parts=r.text.split(/[\n。；]/).map(x=>x.trim().replace(/^[-•]\s*/,'' )).filter(x=>x.length>7)
+ for(const part of parts){
+  if(/不确定|没记清|好像|记不清|大概|似乎|不代表|不能证明|不是原话|没有明确|未确认|还没|尚未/.test(part))groups.uncertainties.push(part)
+  if(/下次|下一次|需要|要补|补做|补写|准备补|明天|先做|先把|待核实/.test(part))groups.actions.push(part)
+  if(/累|紧张|担心|心虚|喜欢|希望|想不想|有底气|害怕/.test(part))groups.feelings.push(part)
+  if(/没答|没说清|没说出来|忘了|卡住|太空|太久|不完整|缺少|没有.+(?:检验|方案|对照|标准)|不够/.test(part))groups.gaps.push(part)
+ }
+ const own=r.turns.filter(t=>t.explicit&&!t.reverse).map(t=>t.a).filter(Boolean)
+ const topics=keywords(own.concat(r.turns.filter(t=>t.kind==='note').map(t=>t.a)).join(' ')).slice(0,4)
+ return {...groups,strengths:own.filter(x=>/我|主导|负责|设计/.test(x)).slice(0,3),
+ overview:(r.turns.some(t=>t.kind==='note')?'这份记录含有事后笔记。':'这份记录以问答为主。')+(topics.length?'主要涉及'+topics.join('、')+'。':'')+'下方提取原文片段，梳理待补问题、行动和未确认的信息。'}
+}
+function summaryPanel(r){
+ const info=summaryOf(r)
+ const headings=info.authored?[['strengths','已体现的能力'],['gaps','主要缺口'],['actions','下一步准备'],['uncertainties','暂不下结论']]:[['strengths','本人回答摘录'],['gaps','待补问题'],['actions','行动想法'],['uncertainties','未确认的信息'],['feelings','感受与偏好']]
+ return '<section class="card synthesis"><div class="row between"><h3>本次总结</h3><span class="badge">'+(info.authored?'示例整理稿':'原文提取')+'</span></div><p class="summary-lead">'+esc(info.overview)+'</p><div class="summary-grid">'+headings.filter(([key])=>info[key]?.length).map(([key,label])=>'<section><h4>'+label+'</h4><ul>'+[...new Set(info[key])].slice(0,5).map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></section>').join('')+'</div>'+(info.authored?'<small>此总结随虚构素材人工编写，便于对照体验。</small>':'<small>本地提取与归类，请结合原文核对含义。</small>')+'</section>'
+}
+function keywords(jd){
+ const words='产品设计 用户研究 模型评测 A/B测试 数据分析 数据治理 数据可视化 增长 转化率 商业化 留存 项目管理 跨团队协作 沟通 业务分析 市场调研 运营 交互设计 原型设计 设计系统 性能优化 架构设计 并发 算法 机器学习 深度学习 大模型 推荐系统 客户开发 销售 渠道 供应链 品牌 财务 审计 招聘 教学 文案 策划 需求分析 客户服务 软件测试'.split(' ')
+ return [...new Set([...words.filter(w=>hit(jd,w)),...(jd.match(/[a-zA-Z][a-zA-Z0-9+#./-]+/g)||[]).filter(w=>!['A/B','JD','and','the','of','to','in'].includes(w))])].slice(0,18)
+}
+function hit(text,k){return text.toLowerCase().replace(/\s/g,'').includes(k.toLowerCase().replace(/\s/g,''))}
+function advice(t){
+ if(!t.a)return '没有记录这题的回答。先凭记忆补写一版，再对照原题练习。'
+ if(/验证|怎么证明|归因|口径|怎么算|如何证明/.test(t.q)&&!checks[3][1].test(t.a))return '可以进一步说明验证方法。补充指标定义、对照方式和观察周期。'
+ if(/评测|评估|准确率/.test(t.q)&&!/样本|测试集|指标|标注|误差/.test(t.a))return '把评估过程讲具体。用哪些样本，谁来判定对错，哪个指标决定能否上线？'
+ if(/离职|为什么选择|为什么想|职业规划/.test(t.q))return '把个人动机和 JD 中的一项具体职责联系起来，举例说明你想继续积累什么。'
+ return checks.find(([,rx])=>!rx.test(t.a))?.[2]||'四类线索都有出现。试着压缩到 90 秒，保留关键取舍和可验证证据。'
+}
+function field(k,label,multi=false,hint=''){
+ const value=esc(s.edit[k])
+ return `<div><div class="row between"><label for="${k}">${label}</label>${multi?`<label class="link upload">导入文件<input hidden type="file" accept=".txt,.md,.docx,.pdf" onchange="importDoc(this,'${k}')"></label>`:''}</div>${multi?`<textarea id="${k}" rows="${k==='text'?8:4}" placeholder="${hint}">${value}</textarea>`:`<input id="${k}" type="${k==='date'?'date':'text'}" maxlength="80" value="${value}" placeholder="${hint}">`}</div>`
+}
+function saveEdit(el){if(el.id){s.edit[el.id]=el.value;persist()}}
+async function importDoc(el,k){
+ const f=el.files[0],box=$('#'+k)
+ if(!f)return
+ try{
+ if(f.size>6*1024*1024)throw Error('文件需小于 6 MB')
+ let str
+ if(/\.(pdf|docx)$/i.test(f.name)){
+ tell('正在提取文字…')
+ const r=await fetch(serviceRoot+'/api/extract',{method:'POST',headers:{'Content-Type':'application/octet-stream'},body:f})
+ const d=await r.json();if(!r.ok)throw Error(d.error);str=d.data
+ }else str=await f.text()
+ if(!str.trim()||str.length>60000)throw Error('请提供 1 至 60000 字的可提取文本')
+ if(!box.isConnected)return
+ if(box.value.trim()&&!confirm('替换当前栏目的文字吗？'))return
+ box.value=str;box.dispatchEvent(new Event('input',{bubbles:true}));tell('已导入，请检查文字顺序')
+ }catch(e){tell(e.message)}finally{el.value=''}
+}
+function openReview(i){s.focus=s.reviews[i].id;go(6)}
+
+function reviewQuery(){return (current().keys.find(k=>!hit(current().text,k))||current().keys[0]||current().title)+' 相关的项目经历'}
+function signals(a){return checks.map(([name,rx])=>'<span class="chip '+(rx.test(a)?'green':'')+'">'+(rx.test(a)?'✓ ':'○ ')+name+'</span>').join('')}
+function diff(t){if(!t.retry)return ''
+ const added=checks.filter(([,rx])=>rx.test(t.retry)&&!rx.test(t.a)).map(([n])=>n)
+ return '<div class="tags">'+signals(t.retry)+'</div><small>'+(added.length?'新补充的线索 · '+added.join('、'):'尚未检测到新维度')+'　'+esc(advice({q:t.q,a:t.retry}))+'</small>'}
+function retry(i,v){const t=current().turns[i];t.retry=v;persist();$('#change'+i).innerHTML=diff(t)}
+function editReview(){if(s.edit&&!confirm('用这场面试替换当前草稿？'))return;s.edit={...current()};delete s.edit.turns;go(5)}
+function updateKeys(){modal('调整岗位关键词','<p>用顿号或逗号分隔，保存后同步用于定向简历。</p><input id="keys" value="'+esc(current().keys.join('、'))+'"><button class="primary" onclick="saveKeys()">保存</button>')}
+function saveKeys(){current().keys=[...new Set($('#keys').value.split(/[、，,]/).map(x=>x.trim()).filter(Boolean))];go(6)}
+function submitRetry(btn){delivery.input=$('#context').value.trim();delivery.output=$('#improved').value.trim();if(!delivery.input||!delivery.output)return tell('请确认输入和新回答');learn(btn)}
+function deleteReview(){
+ if(!confirm('删除这场复盘及关联练习？已独立保存的经历和云端记录会保留。'))return
+ s.reviews=s.reviews.filter(r=>r.id!==s.focus)
+ if(s.edit?.id===s.focus)delete s.edit
+ for(const group of [s.drafts,s.asks,s.replies,s.answers,s.history])if(group)delete group[s.focus]
+ s.focus=null;go(0)
+}
+Object.assign(paths,{
+ wave:'M3 10v4m4-8v12m5-16v20m5-16v12m4-8v4',
+ compass:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM16.5 7.5l-3 6-6 3 3-6Z',
+ folder:'M2 7V5a2 2 0 0 1 2-2h5l3 3h8a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7Zm0 2h20',
+ pen:'M14 5l5 5M4 16 17 3a2 2 0 0 1 3 0l1 1a2 2 0 0 1 0 3L8 20l-5 1Z',
+ lock:'M5 10h14v11H5ZM8 10V7a4 4 0 0 1 8 0v3M12 14v3',
+ cloud:'M7 19a5 5 0 0 1-1-10 7 7 0 0 1 13 2 4 4 0 0 1 0 8Z'
+})
+const nav=[['wave','面试复盘'],['file','我的简历'],['compass','职业方向'],['brain','职业记忆'],['loop','方法进化']]
+function row(icon,title,detail,action,color='blue'){
+ return `<button class="listrow" onclick="${action}"><i class="${color}">${I(icon)}</i><span>${esc(title)}${detail?'<small>'+esc(detail)+'</small>':''}</span>${I('next')}</button>`
+}
+function home(){
+ const records=s.reviews.map((r,i)=>row('wave',r.title,[r.company,r.stage,r.format,r.date,r.archived?'已归档':'复盘中'].filter(Boolean).join(' · '),'openReview('+i+')')).join('')
+ return `<div class="page-heading"><div class="eyebrow">INTERVIEW JOURNAL</div><h1>面试复盘</h1><p>留住每一次对话，准备好下一次出发。</p></div>
+ <div class="workspace-grid"><section class="intake">
+ <div class="panel-heading"><h2>添加面试记录</h2><span class="badge">自动保存</span></div>
+ <label class="dropzone" ondragover="event.preventDefault();this.classList.add('drag')" ondragleave="this.classList.remove('drag')" ondrop="dropFile(event,this)">
+ <span class="upload-glyph">${I('folder')}</span><strong>点击上传，或将文件拖到这里</strong><span>PDF、Word、TXT、Markdown · 最大 6 MB</span>
+ <input id="import" type="file" hidden accept=".pdf,.docx,.txt,.md" onchange="beginFile(this)"></label>
+ <div class="or"><span></span>或直接粘贴文字<span></span></div>
+ <textarea id="quicktext" placeholder="粘贴面试转写或笔记…&#10;&#10;可用「面试官：」「我：」区分问答。" oninput="s.quicktext=this.value;persist()">${esc(s.quicktext)}</textarea>
+ <div class="intake-footer"><span>${I('lock')}原文仅保存在本机</span><button class="primary" onclick="quickReview()">继续复盘 ${I('arrow')}</button></div>
+ ${s.edit?'<button class="draft-link" onclick="go(5)">继续未完成的草稿 '+I('arrow')+'</button>':''}</section>
+ <aside class="context"><span class="mini-label">一份记录，持续积累</span><h2>把面试里的线索<br>带到下一次。</h2><div class="process">
+ <div><span>1</span><section><h3>回顾当时的回答</h3><p>结合你提供的 JD，逐题梳理。</p></section></div>
+ <div><span>2</span><section><h3>重练没讲清楚的地方</h3><p>保留原回答，看见这次的改进。</p></section></div>
+ <div><span>3</span><section><h3>留下可复用的经验</h3><p>经你确认，存入记忆或学习方法。</p></section></div></div>
+ <div class="context-foot">${I('brain')}由 CoSens 职业记忆与方法进化 支持</div></aside></div>
+ <section class="history"><div class="history-heading"><h2>面试记录</h2><small>${records?s.reviews.length+' 场':'还没有记录'}</small></div>${records?'<div class="group">'+records+'</div>':'<div class="empty-history">'+I('wave')+'<div>你的面试记录会出现在这里<small>从上方添加第一份真实记录。</small></div></div>'}</section>${patterns()}`
+}
+function quickReview(){
+ const text=$('#quicktext').value.trim()
+ if(!text)return tell('先粘贴一份面试记录，或上传文件')
+ if(s.edit&&!confirm('已有草稿，要用这份记录开始新复盘吗？'))return
+ s.edit={text};delete s.quicktext;go(5)
+}
+function dropFile(event,el){event.preventDefault();el.classList.remove('drag');if(event.dataTransfer.files[0])beginFile({files:event.dataTransfer.files})}
+function patterns(){
+ if(s.reviews.length<2)return ''
+ const issues=checks.map(([label,rx])=>[label,s.reviews.filter(r=>r.turns.some(t=>t.explicit&&!t.reverse&&t.a&&!rx.test(t.a))).length]).filter(([,n])=>n>=2)
+ if(!issues.length)return ''
+ return '<h2 class="sectionTitle">跨场回顾</h2><div class="card">'+issues.map(([label,n])=>'<p>'+n+' 场面试有回答未检测到「'+label+'」相关表述。</p>').join('')+'</div>'
+}
+function startReview(){
+ if(s.edit&&!confirm('已有草稿，确定替换吗？'))return false
+ s.edit={};go(5);$('#text').focus({preventScroll:true});return true
+}
+async function beginFile(el){
+ const f=el.files[0];if(!f)return
+ if(!startReview())return;await importDoc({files:[f]},'text')
+}
+function editor(){
+ return `<button class="link" onclick="go(0)">‹ 面试复盘</button><h1>${s.edit.id?'编辑面试':'新建面试'}</h1>
+ <div class="card" oninput="saveEdit(event.target)">
+ ${field('text','面试记录',true,'粘贴面试笔记，或用“面试官：”和“我：”分行记录问答。')}
+ ${field('jd','岗位描述 JD（选填）',true,'粘贴职责与要求，方便对照回答。')}
+ <div class="fields">${field('title','岗位或方向')}${field('date','面试日期')}${field('company','公司（选填）')}${field('stage','轮次（选填）')}</div>
+ <label for="memo">我的感受与反馈</label><textarea id="memo">${esc(s.edit.memo)}</textarea>
+ <small>本机自动保存草稿。请使用文字版文件，单个文件不超过 6 MB。</small>
+ <div class="actions"><button class="primary" onclick="finishReview()">生成复盘</button><button class="link" onclick="go(0)">稍后继续</button><button class="danger" onclick="if(confirm('丢弃本地草稿？')){delete s.edit;go(0)}">丢弃草稿</button></div></div>`
+}
+function resumeLines(){
+ return [...new Set([...(s.resume||'').split('\n'),...s.notes].map(n=>n.trim()).filter(Boolean))]
+}
+function work(){
+ const r=current(),id=r?.id||'general'
+ return `<h1>我的简历</h1><div class="card"><div class="row between"><label for="source">简历原文</label><label class="link upload">导入文件<input hidden type="file" accept=".pdf,.docx,.txt,.md" onchange="importDoc(this,'source')"></label></div>
+ <textarea id="source" rows="9" placeholder="粘贴你的简历或项目经历，每段一行。" oninput="s.resume=this.value;persist()">${esc(s.resume)}</textarea>
+ <div class="row between"><small>自动保存在本机</small><button class="link" onclick="go(2)">分析职业方向 ${I('next')}</button></div></div>
+ <div class="group">${row('brain','职业记忆',s.notes.length?'已保存 '+s.notes.length+' 条经历':'添加或召回个人经历','tab=0;go(3)','purple')}</div>
+ ${s.reviews.length?`<h2 class="sectionTitle">整理经历</h2><div class="card"><label for="focus">参考面试</label><select id="focus" onchange="s.focus=this.value;render()"><option value="">不指定面试</option>${s.reviews.map((x,i)=>`<option value="${esc(x.id)}" ${x===r?'selected':''}>${esc([x.title,x.company,x.date].filter(Boolean).join(' · '))}</option>`).join('')}</select>
+ ${r?`<div class="tags">${r.keys.map(k=>'<span class="chip">'+esc(k)+'</span>').join('')}</div><button class="link" onclick="go(6)">返回面试复盘</button>`:''}
+ <p>按关键词重排原文和已保存的经历，保留原始表述。</p>
+ <button class="outline" onclick="organize()">整理经历</button></div>`:''}
+ ${recipeBox()}${s.drafts[id]!=null?`<div class="card"><label for="output">整理稿</label><textarea rows="9" id="output" oninput="s.drafts[current()?.id||'general']=this.value;persist()">${esc(s.drafts[id])}</textarea><div class="actions"><button class="outline" onclick="copyDraft()">复制</button><button class="primary" onclick="submitResume()">用这份简历学习</button></div></div>`:''}`
+}
+function organize(){
+ const r=current(),lines=resumeLines(),id=r?.id||'general'
+ if(!lines.length)return tell('请先添加简历或经历')
+ if(s.drafts[id]&&!confirm('用重新整理的内容替换当前整理稿？'))return
+ const weight=n=>r?.keys.filter(k=>hit(n,k)).length||0
+ s.drafts[id]=lines.sort((a,b)=>weight(b)-weight(a)).join('\n');render();$('#output').focus()
+}
+function submitResume(){
+ const r=current()
+ delivery={task:'简历经历整理',input:[r?.jd,...resumeLines()].filter(Boolean).join('\n'),output:$('#output').value.trim()}
+ modal('确认学习材料',`<p>确认后提交给 CoSens 方法学习服务，可能消耗额度。请移除联系方式及其他隐私。</p>参考材料<textarea id="context">${esc(delivery.input)}</textarea>确认稿<textarea id="improved">${esc(delivery.output)}</textarea>反馈<textarea id="criteria" placeholder="哪些改动值得保留？"></textarea><button class="primary" onclick="submitRetry(this)">确认提交方法学习</button>`)
+}
+const families=[
+ ['产品管理','需求分析|产品规划|产品设计|原型设计|用户研究|产品经理|路线图|需求调研|PRD'],
+ ['数据分析','SQL|数据分析|指标体系|数据建模|数据可视化|A/B测试|统计分析|Tableau'],
+ ['用户体验设计','交互设计|可用性测试|视觉设计|设计系统|Figma|用户体验|界面设计'],
+ ['运营与增长','内容运营|社群|增长|转化率|留存|拉新|活动策划|用户运营|投放'],
+ ['软件工程','后端|前端|开发|架构设计|性能优化|并发|微服务|JavaScript|TypeScript|React|Python|Java|Vue|接口设计'],
+ ['人工智能与算法','机器学习|深度学习|大模型|模型评测|模型训练|算法|微调|向量检索|RAG|PyTorch'],
+ ['项目管理','项目管理|项目交付|进度管理|跨团队协作|资源协调|风险管理|项目排期'],
+ ['销售与客户成功','销售|客户开发|商机|续约|签约|客户成功|渠道拓展|大客户'],
+ ['人力资源','招聘|人才发展|员工关系|绩效管理|薪酬|组织发展'],
+ ['财务与审计','财务|审计|会计|预算管理|税务|成本核算'],
+ ['市场营销','品牌策划|营销|市场调研|公关|传播策略|品牌推广'],
+ ['供应链管理','采购|供应链|库存管理|仓储|物流|供应商管理']
+]
+function directions(){
+ const sources=[...(s.resume||'').split('\n').map(text=>({text,label:'简历原文'})),...s.notes.map(text=>({text,label:'职业记忆'})),...s.memories.filter(m=>m.confirmed&&['经历事实','能力证据'].includes(m.category)).map(m=>({text:m.assertion,label:'职业记忆 · '+m.title})),...s.reviews.flatMap(r=>turnsOf(r.text).filter(t=>t.a&&t.explicit&&!t.reverse).map(t=>({text:t.a,label:'面试回答 · '+r.title})))]
+ const evidence=sources.flatMap(({text,label})=>text.split(/[。！？；\n]/).map(line=>({line:line.trim(),label}))).filter(x=>x.line&&!/不懂|不熟|不擅长|不会|没[有做]|未曾|未接触|不具备|岗位要求|任职要求|求职意向|希望从事|期望岗位|不想/.test(x.line))
+ const matches=(line,k)=>/^[a-z]+$/i.test(k)?new RegExp('\\b'+k+'\\b','i').test(line):hit(line,k)
+ const groups=families.map(([name,words])=>{
+ const keys=words.split('|').filter(k=>evidence.some(x=>matches(x.line,k)))
+ const proof=evidence.filter(x=>keys.some(k=>matches(x.line,k)))
+ return {name,keys,proof}
+ }).filter(g=>g.keys.length>=2).sort((a,b)=>b.keys.length-a.keys.length)
+ return `<h1>职业方向</h1>${groups.length?`<p class="intro">按不同关键词的数量排序。展开可核对原文，关键词只能提示探索方向。</p>${groups.map(g=>`<details class="card"><summary>${esc(g.name)}<small>${esc(g.keys.join(' · '))}</small></summary>${g.proof.map(x=>`<div class="note"><small>${esc(x.label)}</small>${esc(x.line)}</div>`).join('')}</details>`).join('')}`:`<section class="welcome"><i class="purple">${I('compass')}</i><h2>${evidence.length?'还没有足够的方向线索':'先添加你的经历'}</h2><p>写下你负责过的项目、使用的技能和取得的成果。</p><button class="primary" onclick="go(1)">添加简历或经历</button></section>`}
+ <p class="foot">仅检查简历、职业记忆和标注为本人回答的原文。每个方向至少需要两个不同的关键词，不使用 JD 或面试官的问题。</p>`
+}
+function switchSpace(demo){const url=new URL(location.href);url.search=demo?'?demo=1':'';location.href=url.href}
+function initialize(){
+ s.memories??=[];s.methods??=[];s.actions??={}
+ s.reviews.forEach(r=>{r.turns=turnsOf(r.text);r.keys??=keywords(r.jd)})
+ if(demoMode){const selected=new URLSearchParams(location.search).get('review')
+ if(selected&&s.reviews[+selected-1]){s.focus=s.reviews[+selected-1].id;page=6}}
+ render();check()
+}
+queueMicrotask(initialize)
+
+
+function status(){return `<button class="status" onclick="connection()"><span class="dot ${online?'live':''}"></span>${online?'CoSens 已连接':online===null?'正在连接 CoSens':'连接 CoSens'}${I('next')}</button>`}
+async function connection(){
+ modal('云端连接与调用记录','<p>正在读取本机调用记录…</p>')
+ try{
+  const {credential,recentCalls}=await api('connection')
+  const names={memory_atom:'职业记忆接口',cloud_api_read:'读取云端资源',user_get:'读取账户',memory_write:'写入职业记忆',memory_recall:'召回职业记忆',rsi_recipe_list:'读取方法列表',rsi_recipe_get:'读取已发布方法',rsi_execution_create:'启动方法学习',rsi_execution_get:'查询学习任务',rsi_execution_clarification_answer:'提交澄清'}
+  modal('云端连接与调用记录','<dl><dt>密钥来源</dt><dd>'+esc(credential.source)+'</dd><dt>密钥指纹</dt><dd>'+esc(credential.fingerprint)+'</dd><dt>实际请求地址</dt><dd>'+esc(credential.endpoint)+'</dd></dl><p>指纹只用于核对使用的是哪一份密钥。日志不保存密钥、请求正文或返回的个人资料。</p><table><thead><tr><th>时间</th><th>真实调用</th><th>结果</th></tr></thead><tbody>'+recentCalls.slice().reverse().map(e=>'<tr><td>'+esc(new Date(e.at).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',hour12:false}))+'</td><td>'+esc(names[e.tool]||e.tool||e.method)+'</td><td>'+esc(e.ok?'成功 · '+e.httpStatus:'未成功 · '+(e.httpStatus||'网络错误'))+'</td></tr>').join('')+'</tbody></table><button class="primary" onclick="check(true)">重新验证账户连接</button>')
+ }catch(e){modal('云端连接未就绪','<p>双击项目目录中的「启动演示.cmd」开启本机服务，随后重试。</p><button class="primary" onclick="connection()">重试</button>')}
+}
+
+
+function ensureWorkspace(){
+ s.memories??=[];s.methods??=[];s.actions??={}
+ for(const [i,note] of s.notes.entries())if(!s.memories.some(m=>m.legacyIndex===i))s.memories.push({id:crypto.randomUUID(),legacyIndex:i,category:'经历事实',title:note.slice(0,30),assertion:note,evidence:note,sourceId:null,confirmed:false,limits:'待本人核实',createdAt:new Date().toISOString()})
+}
+function render(){
+ ensureWorkspace();persist()
+ document.body.dataset.page=page
+ $('header').innerHTML=`<div class="brand"><span class="brandmark">${I('wave')}</span><span>Pairly<small>个人求职工作空间</small></span></div><div class="nav-label">工作空间</div><nav>${nav.map(([icon,name],i)=>`<button class="${(page>=5?0:page)===i?'on':''}" onclick="go(${i})">${I(icon)}<span>${name}</span>${i===0&&s.reviews.length?'<b>'+s.reviews.length+'</b>':''}</button>`).join('')}</nav><div class="sidebar-bottom"><div class="local-user"><span>我</span><div>${demoMode?'演示空间':'个人空间'}<small>${demoMode?'虚构素材 · 独立保存':'资料仅保存在此设备'}</small></div></div>${status()}<a class="space-switch" href="live-results.html">查看真实云端闭环</a><button class="space-switch" onclick="switchSpace(${!demoMode})">${demoMode?'返回个人空间':'查看演示素材'}</button></div>`
+ $('main').innerHTML='<div class="topline"><span>我的工作空间 <em>/</em> '+nav[page>=5?0:page][1]+'</span><span class="local-label">'+I('lock')+' 本机保存</span></div><div class="page-content">'+(demoMode?'<div class="demo-banner"><span>演示空间 · 简历与 5 场记录均为虚构</span><button onclick="switchSpace(false)">返回个人空间</button></div>':'')+[home,work,directions,memory,rsi,editor,report][page]()+'</div>'
+}
+function formatOf(r){
+ const notes=r.turns.some(t=>t.kind==='note'),qa=r.turns.some(t=>t.kind==='qa')
+ return notes?(qa?'转录与反思混合':'事后笔记'):'标准转录'
+}
+function finishReview(){
+ const r={...s.edit}
+ if(!r.jd?.trim())return tell('请补充这场面试对应的 JD，草稿会继续保存。')
+ if(!r.text?.trim())return tell('请填写面试过程或笔记')
+ const old=s.reviews.find(x=>x.id===r.id)
+ r.title=r.title?.trim()||'未命名面试';r.stage=r.stage||''
+ r.turns=turnsOf(r.text);r.id??=crypto.randomUUID()
+ r.keys=old?.jd===r.jd?old.keys:keywords(r.jd)
+ r.jdRevision=(old?.jdRevision||1)+(old&&old.jd!==r.jd?1:0)
+ if(old&&old.jd!==r.jd)r.jdHistory=[...(old.jdHistory||[]),{revision:old.jdRevision||1,text:old.jd,changedAt:new Date().toISOString()}]
+ r.updatedAt=new Date().toISOString()
+ r.turns.forEach((t,i)=>{if(old?.turns[i]?.q===t.q)t.retry=old.turns[i].retry})
+ r.format=formatOf(r);s.reviews=[r,...s.reviews.filter(x=>x.id!==r.id)]
+ delete s.edit;s.caseView=0;openReview(0)
+}
+function editor(){
+ return `<button class="link" onclick="go(0)">‹ 面试复盘</button><h1>${s.edit.id?'编辑面试档案':'新建面试档案'}</h1><p class="intro">一场面试对应一份 JD。原文、分析与后续沉淀保存在同一档案中。</p>
+ <div class="card" oninput="saveEdit(event.target)"><h2>01 · 对应的岗位描述</h2>
+ <p>粘贴或上传本次面试使用的 JD，后续检查会以这份版本为准。</p>${field('jd','岗位 JD · 必填',true,'岗位职责、任职要求、关注的能力…')}
+ <div class="fields">${field('title','岗位或方向')}${field('company','公司或代称（选填）')}${field('date','面试日期')}${field('stage','面试轮次')}</div></div>
+ <div class="card" oninput="saveEdit(event.target)"><h2>02 · 面试记录</h2><p>可以是逐字转录，也可以是事后回忆、感受或零散笔记。</p>
+ ${field('text','原始记录 · 必填',true,'可用时间戳和说话人标记，也可直接粘贴不规则笔记。')}
+ <label for="memo">额外反馈与个人感受</label><textarea id="memo">${esc(s.edit.memo)}</textarea>
+ <div class="actions"><button class="primary" onclick="finishReview()">分析并存档</button><button class="link" onclick="go(0)">保存草稿</button><button class="danger" onclick="if(confirm('丢弃草稿？')){delete s.edit;go(0)}">丢弃</button></div></div>`
+}
+function openReview(i){s.focus=s.reviews[i].id;s.caseView=0;go(6)}
+function report(){
+ const r=current();if(!r)return '<h1>未选择面试</h1>'
+ const view=s.caseView||0
+ const tabs=['总览','JD 与原文','逐段分析','行动计划','职业记忆','方法进化']
+ return `<button class="link" onclick="go(0)">‹ 面试记录</button><div class="record-head"><div><h1>${esc(r.title)}</h1><small>${esc([r.company,r.stage,r.date].filter(Boolean).join(' · '))} · ${esc(r.format||formatOf(r))}</small></div><span class="chip">${r.archived?'已归档':'复盘中'}</span></div>
+ <div class="case-tabs">${tabs.map((t,i)=>`<button class="${view===i?'on':''}" onclick="s.caseView=${i};render()">${t}</button>`).join('')}</div>
+ ${[caseOverview,caseSources,caseAnalysis,caseActions,caseMemories,caseMethods][view](r)}
+ <div class="actions record-tools"><button class="outline" onclick="editReview()">编辑档案</button><button class="outline" onclick="current().archived=!current().archived;render()">${r.archived?'重新打开':'归档这场面试'}</button><button class="outline" onclick="exportCase()">导出档案</button><button class="danger" onclick="deleteReview()">删除本地档案</button></div>`
+}
+function caseOverview(r){
+ const summary=summaryOf(r)
+ return `<div class="record-stats"><div><small>对应 JD</small><strong>v${r.jdRevision||1}</strong><span>${r.keys.length} 项关键词</span></div><div><small>问答与笔记</small><strong>${r.turns.length} 段</strong><span>保留原始内容</span></div><div><small>职业记忆</small><strong>${s.memories.filter(m=>m.sourceId===r.id).length} 条</strong><span>可追溯证据</span></div><div><small>学习方法</small><strong>${s.methods.filter(m=>m.sourceId===r.id).length} 份</strong><span>版本与验证</span></div></div>
+ ${summaryPanel(r)}<div class="actions"><button class="primary" onclick="s.caseView=2;render()">逐段回顾</button><button class="outline" onclick="s.caseView=3;render()">整理行动计划</button></div>`
+}
+function caseSources(r){
+ return `<div class="card"><div class="row between"><h2>岗位 JD</h2><span class="chip">v${r.jdRevision||1}</span></div><pre>${esc(r.jd||'待补充')}</pre>${r.jdHistory?.length?`<details><summary>历史 JD 版本</summary>${r.jdHistory.map(v=>'<h3>v'+v.revision+'</h3><pre>'+esc(v.text)+'</pre>').join('')}</details>`:''}<div class="tags">${r.keys.map(k=>'<span class="chip">'+esc(k)+'</span>').join('')}</div><button class="link" onclick="updateKeys()">校准关键词</button></div><div class="card"><h2>原始面试记录</h2><pre class="full-source">${esc(r.text)}</pre></div>${r.memo?'<div class="card"><h2>个人反馈</h2><p>'+esc(r.memo)+'</p></div>':''}`
+}
+function caseAnalysis(r){
+ const answers=r.turns.filter(t=>!t.reverse&&t.explicit).map(t=>t.a).join(' ')
+ return `${recipeBox()}<div class="card"><h2>JD 对照</h2><p>仅检查明确标为本人回答的表述。关键词出现不代表已经证明能力。</p><div class="tags">${r.keys.map(k=>'<span class="chip '+(hit(answers,k)?'green':'')+'">'+(hit(answers,k)?'回答提到 · ':'待验证 · ')+esc(k)+'</span>').join('')||'请先校准 JD 关键词。'}</div></div>
+ ${r.turns.map((t,i)=>t.reverse?`<article class="card"><small>候选人反问</small><h3>${esc(t.q)}</h3><div class="note">${esc(t.a||'未记录对方回答')}</div></article>`:`<article class="card" id="segment-${i}"><small class="accent">${t.kind==='note'?'个人笔记':'问答'} · ${i+1}</small><h3>${esc(t.q)}</h3><div class="note">${esc(t.a||'未记录回答')}</div>${t.kind==='note'?'<p>保留感受、猜测和未确认信息，补充可核实的细节。</p>':'<div class="tags">'+signals(t.a)+'</div><p>'+esc(advice(t))+'</p>'}<label for="retry${i}">${t.kind==='note'?'补充与行动想法':'重新作答'}</label><textarea id="retry${i}" oninput="retry(${i},this.value)">${esc(t.retry)}</textarea><div id="change${i}">${t.kind==='note'?'':diff(t)}</div><div class="actions"><button class="outline" onclick="keep(${i})">提炼职业记忆</button><button class="primary" onclick="learnRetry(${i})">用于方法学习</button></div></article>`).join('')}`
+}
+function actionItems(r){
+ s.actions[r.id]??=(summaryOf(r).actions||[]).map(text=>({id:crypto.randomUUID(),text,done:false,due:''}))
+ return s.actions[r.id]
+}
+function caseActions(r){
+ return `<div class="card"><h2>下一次准备什么</h2><p>从本次总结生成，可编辑、设置日期并逐项完成。</p>${actionItems(r).map((a,i)=>`<div class="action-item"><input type="checkbox" ${a.done?'checked':''} onchange="actionItems(current())[${i}].done=this.checked;persist()"><textarea aria-label="行动内容" oninput="actionItems(current())[${i}].text=this.value;persist()">${esc(a.text)}</textarea><input type="date" aria-label="计划日期" value="${esc(a.due)}" onchange="actionItems(current())[${i}].due=this.value;persist()"></div>`).join('')||'<p>尚未添加行动项。</p>'}<button class="outline" onclick="actionItems(current()).push({id:crypto.randomUUID(),text:'',done:false,due:''});render()">添加行动</button></div>`
+}
+function exportCase(){
+ const r=current(),data={...r,analysis:summaryOf(r),actions:actionItems(r),memories:s.memories.filter(m=>m.sourceId===r.id),methods:s.methods.filter(m=>m.sourceId===r.id),executions:s.runs.filter(x=>x.sourceId===r.id)}
+ downloadFile('interview-'+r.id+'.json',JSON.stringify(data,null,2))
+}
+function downloadFile(name,data){
+ const url=URL.createObjectURL(new Blob([data],{type:'application/json;charset=utf-8'})),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)
+}
+function switchSpace(demo){const url=new URL(location.href);url.search=demo?'?demo=1':'';if(!demo&&url.pathname==='/')url.pathname='/index.html';if(!demo&&/\/demo(?:-b)?\.html$/.test(url.pathname))url.pathname=url.pathname.replace(/demo(?:-b)?\.html$/,'index.html');location.href=url.href}
+
+
+function sourceTitle(id){const r=s.reviews.find(x=>x.id===id);return r?[r.title,r.stage,r.date].filter(Boolean).join(' · '):'独立添加'}
+function sourceButton(id){return id&&s.reviews.some(r=>r.id===id)?`<button class="link" onclick="s.focus='${id}';s.caseView=1;go(6)">查看来源档案</button>`:''}
+function memoryCards(items){
+ return items.map(m=>`<article class="card memory-card"><div class="row between"><span class="chip">${esc(m.category)}</span><span class="badge">${m.syncedAt?'已同步 CoSens':m.confirmed?'已确认 · 本地':'待核实 · 本地'}</span></div><h3>${esc(m.title)}</h3><p>${esc(m.assertion)}</p><details><summary>证据与适用范围</summary><dl><dt>原文证据</dt><dd>${esc(m.evidence)}</dd><dt>来源</dt><dd>${esc(sourceTitle(m.sourceId))} · JD v${m.jdRevision||1}</dd><dt>适用范围与限制</dt><dd>${esc(m.limits||'尚未补充')}</dd><dt>有效时间</dt><dd>${esc(m.validFrom||'尚未确认')}</dd></dl></details><div class="actions">${sourceButton(m.sourceId)}<button class="link" onclick="editMemory('${m.id}')">编辑与确认</button><button class="link" onclick="syncMemory(this,'${m.id}')">同步至 CoSens</button></div></article>`).join('')||'<div class="empty-panel">没有对应的职业记忆。可以从面试证据提炼，也可以手动补充。</div>'
+}
+function memory(){
+ const filter=s.memoryCategory||'全部',items=s.memories.filter(m=>filter==='全部'||m.category===filter)
+ return `<div class="page-heading"><div class="eyebrow">COSENS · 职业记忆</div><h1>职业记忆</h1><p>把经历、偏好和能力边界留下来，每一条都有来源。</p></div>
+ ${liveEvidenceCard("memory")}<div class="toolbar"><button class="primary" onclick="editMemory()">添加记忆</button><button class="outline" onclick="recall()">召回云端记忆</button><button class="outline" onclick="downloadFile('career-memory.json',JSON.stringify(s.memories,null,2))">导出</button></div>
+ <div class="case-tabs">${['全部','经历事实','能力证据','职业偏好','能力边界','待确认信息'].map(c=>`<button class="${filter===c?'on':''}" onclick="s.memoryCategory='${c}';render()">${c}</button>`).join('')}</div>
+ <div class="memory-grid">${memoryCards(items)}</div>`
+}
+function caseMemories(r){
+ return `<p class="intro">只查看来源于这场面试的记忆。保留 JD 版本、原文和限制条件。</p><button class="primary" onclick="editMemory(null,current())">从本次面试添加</button><div class="memory-grid section-gap">${memoryCards(s.memories.filter(m=>m.sourceId===r.id))}</div>`
+}
+let memoryDraft
+function editMemory(id,r,quote){
+ memoryDraft=id?{...s.memories.find(m=>m.id===id)}:{id:crypto.randomUUID(),category:'能力证据',sourceId:r?.id||null,jdRevision:r?.jdRevision||1,evidence:quote||'',assertion:quote||'',confirmed:false}
+ const m=memoryDraft
+ modal('整理职业记忆',`<label>类型</label><select id="mcategory">${['经历事实','能力证据','职业偏好','能力边界','待确认信息'].map(c=>'<option '+(c===m.category?'selected':'')+'>'+c+'</option>').join('')}</select><label>标题</label><input id="mtitle" value="${esc(m.title)}"><label>要保留的事实或偏好</label><textarea id="massert">${esc(m.assertion)}</textarea><label>原文证据</label><textarea id="mevidence">${esc(m.evidence)}</textarea><label>来源面试</label><select id="msource"><option value="">独立添加</option>${s.reviews.map(r=>'<option value="'+r.id+'" '+(r.id===m.sourceId?'selected':'')+'>'+esc(sourceTitle(r.id))+'</option>').join('')}</select><label>适用范围、限制与不确定性</label><textarea id="mlimits">${esc(m.limits)}</textarea><label>有效时间或对应时期</label><input id="mvalid" value="${esc(m.validFrom)}"><label class="check-label"><input type="checkbox" id="mconfirmed" ${m.confirmed?'checked':''}>我已核实内容，保留上述限制</label><div class="actions"><button class="primary" onclick="saveMemoryEditor()">保存结构化记忆</button></div>`)
+}
+function saveMemoryEditor(){
+ const m={...memoryDraft,title:$('#mtitle').value.trim(),category:$('#mcategory').value,assertion:$('#massert').value.trim(),evidence:$('#mevidence').value.trim(),sourceId:$('#msource').value||null,limits:$('#mlimits').value,validFrom:$('#mvalid').value,confirmed:$('#mconfirmed').checked,updatedAt:new Date().toISOString()}
+ if(!m.title||!m.assertion||!m.evidence)return tell('请填写标题、内容和证据')
+ const r=s.reviews.find(r=>r.id===m.sourceId);m.jdRevision=r?.jdRevision||1
+ if(JSON.stringify(m)!==JSON.stringify(memoryDraft))delete m.syncedAt
+ s.memories=[m,...s.memories.filter(x=>x.id!==m.id)]
+ dlg.close();render()
+}
+function keep(i){const r=current();editMemory(null,r,r.turns[i].retry||r.turns[i].a)}
+function syncMemory(btn,id){
+ const m=s.memories.find(x=>x.id===id)
+ if(demoMode&&typeof hostedDemo==='undefined')return tell('此空间为虚构素材，保留在本地。请在个人空间同步真实经历。')
+ if(!m.confirmed)return tell('请先编辑并确认内容')
+ modal('确认同步至 CoSens',`<pre>${esc(m.assertion)}\n限制：${esc(m.limits)}\n来源：${esc(sourceTitle(m.sourceId))}</pre><button class="primary" onclick="writeStructuredMemory(this,'${id}')">确认写入</button>`)
+}
+function writeStructuredMemory(btn,id){run(btn,async()=>{
+ const m=s.memories.find(x=>x.id===id)
+ const receipt=await api('save',{note:[m.category+' · '+m.title,m.assertion,'证据：'+m.evidence,'适用限制：'+m.limits,'来源：'+sourceTitle(m.sourceId)].join('\n'),date:new Date().toISOString(),memoryId:m.id,sourceId:m.sourceId,jdRevision:m.jdRevision})
+ m.cloudReceipt=receipt;m.syncedAt=new Date().toISOString();dlg.close();render();tell('已提交 CoSens')
+})}
+function methodCards(items){
+ return items.map(m=>`<article class="card"><div class="row between"><span class="chip">v${m.version||1} · ${esc(m.state||'本地草稿')}</span><span class="badge">${m.executionId?'有云端学习记录':'尚未提交云端'}</span></div><h3>${esc(m.name)}</h3><p>${esc(m.goal)}</p><small>${m.steps.length} 个步骤 · ${m.criteria.length} 项标准 · ${m.reuses?.length||0} 次本地复用</small><div class="actions"><button class="link" onclick="viewMethod('${m.id}')">步骤、标准与证据</button>${sourceButton(m.sourceId)}</div></article>`).join('')||'<div class="empty-panel">还没有方法。先完成一次重练，再整理值得复用的步骤。</div>'
+}
+function rsi(){
+ return `<div class="page-heading"><div class="eyebrow">COSENS · 方法进化</div><h1>方法进化</h1><p>明确什么是好答案，再用证据检验方法是否值得复用。</p></div>${liveEvidenceCard("rsi")}<div class="toolbar"><button class="primary" onclick="editMethod()">整理一份方法</button><button class="outline" onclick="listRecipes(this)">读取云端已发布方法</button></div>
+ <div class="learning-flow"><span>确认成果</span><b>→</b><span>评分标准</span><b>→</b><span>方法与重做</span><b>→</b><span>验证</span><b>→</b><span>发布与复用</span></div><p class="intro">本地方法草稿与云端学习状态分别记录。发布结果以 CoSens 返回为准。</p>
+ <h2 class="sectionTitle">我的方法</h2><div class="memory-grid">${methodCards(s.methods)}</div>
+ <h2 class="sectionTitle">云端学习记录</h2><div class="group">${s.runs.map((r,i)=>row('loop',r.title,[r.status,sourceTitle(r.sourceId)].join(' · '),'track(this,'+i+')')).join('')||'<div class="empty-panel">暂无提交。确认交付物后，才会启动云端学习。</div>'}</div>`
+}
+function caseMethods(r){
+ return `<p class="intro">这场面试沉淀的方法、评分标准和学习记录。</p><button class="primary" onclick="editMethod(null,current())">从本次复盘整理方法</button><div class="memory-grid section-gap">${methodCards(s.methods.filter(m=>m.sourceId===r.id))}</div><h2 class="sectionTitle">关联学习记录</h2>${s.runs.filter(x=>x.sourceId===r.id).map(x=>'<div class="note">'+esc(x.title)+' · '+esc(x.status)+'</div>').join('')||'<p class="intro">尚未提交这场面试的成果。</p>'}`
+}
+let methodDraft
+function editMethod(id,r,turn){
+ methodDraft=id?JSON.parse(JSON.stringify(s.methods.find(m=>m.id===id))):{id:crypto.randomUUID(),sourceId:r?.id||null,name:'',goal:'',steps:[],criteria:[{dimension:'问题相关性',standard:'直接回答原问题',weight:25},{dimension:'个人行动',standard:'区分个人决定与团队工作',weight:25},{dimension:'证据与口径',standard:'数字与原始经历一致',weight:25},{dimension:'边界与反思',standard:'说明限制和未验证的结论',weight:25}],scope:'',limits:'',before:turn?.a||'',after:turn?.retry||'',version:1,reuses:[],state:'本地草稿'}
+ const m=methodDraft
+ modal('整理方法与验收标准',`<label>方法名称</label><input id="rname" value="${esc(m.name)}"><label>解决什么问题</label><textarea id="rgoal">${esc(m.goal)}</textarea><label>步骤（每行一步）</label><textarea id="rsteps">${esc(m.steps.join('\n'))}</textarea><label>适用场景</label><input id="rscope" value="${esc(m.scope)}"><label>限制与不适用情况</label><textarea id="rlimits">${esc(m.limits)}</textarea><label>来源面试</label><select id="rsource"><option value="">独立添加</option>${s.reviews.map(r=>'<option value="'+r.id+'" '+(r.id===m.sourceId?'selected':'')+'>'+esc(sourceTitle(r.id))+'</option>').join('')}</select>
+ <h3>评分标准</h3><p>填写维度、通过条件和权重，总权重为 100。</p><div id="rubrics">${m.criteria.map((c,i)=>`<div class="rubric-row"><input aria-label="评分维度" class="rdim" value="${esc(c.dimension)}"><input aria-label="通过标准" class="rstandard" value="${esc(c.standard)}"><input aria-label="权重" class="rweight" type="number" min="0" max="100" value="${c.weight}"></div>`).join('')}</div>
+ <label>原始回答或成果</label><textarea id="rbefore">${esc(m.before)}</textarea><label>确认改进后的回答或成果</label><textarea id="rafter">${esc(m.after)}</textarea><button class="primary" onclick="saveMethod()">保存本地方法草稿</button>`)
+}
+function saveMethod(){
+ const criteria=[...document.querySelectorAll('.rubric-row')].map(el=>({dimension:el.querySelector('.rdim').value.trim(),standard:el.querySelector('.rstandard').value.trim(),weight:+el.querySelector('.rweight').value}))
+ if(criteria.some(c=>!c.dimension||!c.standard||!Number.isFinite(c.weight)||c.weight<0)||criteria.reduce((n,c)=>n+c.weight,0)!==100)return tell('请完整填写评分标准，总权重需为 100')
+ const m={...methodDraft,name:$('#rname').value.trim(),goal:$('#rgoal').value.trim(),steps:$('#rsteps').value.split('\n').filter(x=>x.trim()),scope:$('#rscope').value,limits:$('#rlimits').value,before:$('#rbefore').value,after:$('#rafter').value,criteria,sourceId:$('#rsource').value||null,updatedAt:new Date().toISOString(),state:'本地草稿'}
+ if(!m.name||!m.goal||!m.steps.length)return tell('请填写名称、目标和至少一个步骤')
+ const old=s.methods.find(x=>x.id===m.id)
+ if(old){m.history=[...(old.history||[]),{version:old.version||1,steps:old.steps,criteria:old.criteria,before:old.before,after:old.after}];m.version=(old.version||1)+1;delete m.executionId}
+ s.methods=[m,...s.methods.filter(x=>x.id!==m.id)]
+ persist();viewMethod(m.id)
+}
+function viewMethod(id){
+ const m=s.methods.find(x=>x.id===id)
+ modal(esc(m.name),`<div class="tags"><span class="chip">v${m.version||1} · ${esc(m.state)}</span><span class="chip">${m.reuses?.length||0} 次本地复用</span></div><p>${esc(m.goal)}</p><h3>方法步骤</h3><ol>${m.steps.map(x=>'<li>'+esc(x)+'</li>').join('')}</ol><h3>评分标准</h3><table><thead><tr><th>维度</th><th>通过条件</th><th>权重</th></tr></thead><tbody>${m.criteria.map(c=>'<tr><td>'+esc(c.dimension)+'</td><td>'+esc(c.standard)+'</td><td>'+c.weight+'</td></tr>').join('')}</tbody></table><dl><dt>适用场景</dt><dd>${esc(m.scope)}</dd><dt>限制</dt><dd>${esc(m.limits)}</dd><dt>来源</dt><dd>${esc(sourceTitle(m.sourceId))}</dd></dl><details><summary>历史版本</summary><pre>${esc(JSON.stringify(m.history||[],null,2))}</pre></details><details><summary>原始与改进后的成果证据</summary><pre>原始\n${esc(m.before)}\n\n改进后\n${esc(m.after)}</pre></details><div class="actions"><button class="outline" onclick="editMethod('${id}')">编辑为下一版</button><button class="outline" onclick="reuseMethod('${id}')">用于下一次准备</button><button class="primary" onclick="confirmMethodLearning('${id}')">确认成果，启动方法学习</button></div>`)
+}
+function reuseMethod(id){
+ const m=s.methods.find(x=>x.id===id)
+ modal('选择复用目标',`<p>使用清单准备另一场面试。复用记录保留来源与目标档案。</p><select id="reuse">${s.reviews.map(r=>'<option value="'+r.id+'">'+esc(sourceTitle(r.id))+'</option>').join('')}</select><button class="primary" onclick="applyMethod('${id}')">应用检查清单</button>`)
+}
+function applyMethod(id){
+ const m=s.methods.find(x=>x.id===id),target=$('#reuse').value
+ if(!target)return tell('请先添加面试档案')
+ m.reuses??=[];m.reuses.push({targetId:target,at:new Date().toISOString(),version:m.version})
+ s.recipe={name:m.name,content:m.steps.join('\n')};s.focus=target;s.caseView=2;go(6)
+}
+function learnRetry(i){editMethod(null,current(),current().turns[i])}
+function confirmMethodLearning(id){
+ const m=s.methods.find(x=>x.id===id),r=s.reviews.find(x=>x.id===m.sourceId)
+ if(demoMode&&typeof hostedDemo==='undefined')return tell('演示方法是人工整理的本地草稿，未提交云端学习。')
+ if(!r?.jd)return tell('请关联包含 JD 的面试档案')
+ if(!m.after.trim())return tell('请先补充认可的改进成果')
+ modal('确认云端学习材料',`<p>向 CoSens 提交 JD、原始记录、确认成果、方法草稿和验收标准，可能消耗额度。</p><pre>${esc(JSON.stringify({jd:r.jd,original:r.text,artifact:m.after,method:m.steps,rubrics:m.criteria},null,2))}</pre><button class="primary" onclick="submitMethod(this,'${id}')">确认提交</button>`)
+}
+function submitMethod(btn,id){run(btn,async()=>{
+ const m=s.methods.find(x=>x.id===id),r=s.reviews.find(x=>x.id===m.sourceId)
+ const result=await api('learn',{task:m.goal,input:JSON.stringify({jd:r.jd,transcript:r.text,previous:m.before}),output:m.after,feedback:JSON.stringify({criteria:m.criteria,scope:m.scope,limits:m.limits}),references:[{name:'method-draft.md',content:m.steps.join('\n'),role:'reference'},{name:'review-summary.json',content:JSON.stringify(summaryOf(r)),role:'reference'}]})
+ const executionId=result.execution_id||result.id||result.execution?.id
+ if(!executionId)throw Error('云端未返回 学习任务编号')
+ m.executionId=executionId;m.state=result.status||'已提交'
+ s.runs.unshift({id:executionId,title:m.name,status:m.state,sourceId:r.id,methodId:m.id,createdAt:new Date().toISOString()})
+ dlg.close();go(4)
+})}
+function track(btn,i){run(btn,async()=>{
+ const item=s.runs[i],data=await api('track',{execution_id:item.id})
+ item.status=data.status||data.execution?.status||'状态见云端详情';item.lastResponse=data
+ const m=s.methods.find(m=>m.id===item.methodId);if(m)m.state=item.status
+ persist()
+ questions=[]
+ function collect(o){if(!o||typeof o!=='object')return;if((o.question_id||o.id)&&(o.question_revision||o.revision)&&(o.prompt||o.question||o.question_id))questions.push(o);else Object.values(o).forEach(collect)}
+ collect(data)
+ modal('云端学习 · '+esc(item.status),'<div class="note">学习任务编号 · '+esc(item.id)+'</div>'+questions.map((q,k)=>'<div class="note">'+esc(q.prompt||q.question||q.question_id)+'<input id="a'+k+'"><button class="outline" onclick="answer(this,'+i+','+k+')">提交澄清</button></div>').join('')+'<details open><summary>云端完整结果 · 状态、评分标准与验证证据</summary><pre>'+esc(JSON.stringify(data,null,2))+'</pre></details><button class="primary" onclick="track(this,'+i+')">刷新进度</button>')
+})}
+function getRecipe(btn,i){run(btn,async()=>{
+ const r=await api('recipe',{recipe_id:recipes[i].recipe_id}),v=r.selected_version
+ selected={name:r.name,content:[r.description,typeof v==='string'?v:v?.content?.instructions||v?.markdown||JSON.stringify(v?.content||v,null,2)].filter(Boolean).join('\n'),recipeId:recipes[i].recipe_id,versionId:v?.id}
+ modal(esc(r.name),'<span class="chip">CoSens 返回的已发布方法</span><pre>'+esc(selected.content)+'</pre><details><summary>版本与原始内容</summary><pre>'+esc(JSON.stringify(v,null,2))+'</pre></details><button class="primary" onclick="s.recipe=selected;dlg.close();go(1)">用于简历与面试准备</button>')
+})}
+
+
+function importRecalledMemory(i){editMemory(null,null,results[i].value);memoryDraft.cloudSourceId=results[i].id}
+
+function liveEvidenceCard(kind){
+ if(typeof demoPacket!=='undefined'&&demoMode&&demoPacket.datasetId==='scenario-b'&&typeof scenarioBRepairPacket!=='undefined'&&scenarioBRepairPacket?.passed){
+  const r=scenarioBRepairPacket
+  return '<section class="card live-evidence"><span class="chip">新测试组 B · 修复复测回执</span><h3>'+(kind==='memory'?'五条记忆写入与来源召回均通过':'修订版第五场复测通过')+'</h3><p>'+(kind==='memory'?'林知夏是虚构角色，五条记忆均按云端编号和对应原文核对。':'第四场原学习得分 1.0；第五场人工修订方法后得分 '+esc(r.score)+'，状态 passed。原七项评分标准和 0.8 门槛不变，原约 0.80 分的历史失败回执保留。')+'</p><a class="link" href="scenario-b-results.html">查看修复前后结果与回执</a></section>'
+ }
+ if(typeof demoPacket!=='undefined'&&demoMode&&demoPacket.datasetId==='scenario-b')return '<section class="card live-evidence"><span class="chip">新测试组 B · 真实 CoSens 回执</span><h3>'+(kind==='memory'?'五条记忆写入与来源召回均通过':'学习已发布，独立复用未通过')+'</h3><p>'+(kind==='memory'?'林知夏是虚构角色，五条记忆均按云端编号和对应原文核对。':'第四场学习得分 1.0；第五场同版本复用约 0.80，云端判定 failed，原因包括重复改写和额外自评分。')+'</p><a class="link" href="scenario-b-results.html">查看本组完整结果与失败回执</a></section>'
+ if(typeof liveRunPacket==='undefined'||!liveRunPacket)return ''
+ const r=liveRunPacket,t=r.compact?.test_results?.[0],u=r.compactReuse?.test_results?.[0]
+ const text=kind==='memory'?'已真实写入 '+r.memories.length+' 条职业记忆，'+r.recalls.length+' 组查询命中对应来源；'+(r.recallFeedback?.stored||0)+' 条采用反馈已提交。':'云端生成的方法已发布。学习评分 '+t?.score+'，第五场新片段复用评分 '+u?.score+'。'
+ return '<section class="card live-evidence"><span class="chip">真实 CoSens 回执 · 虚构案例实测</span><h3>'+ (kind==='memory'?'云端写入与召回已执行':'已通过验证并复用的方法')+'</h3><p>'+esc(text)+'</p><div class="actions"><a class="link" href="live-results.html">查看全部成功、失败与证据</a>'+(kind==='rsi'?'<button class="link" onclick="showLiveRecipe()">查看真实生成的方法</button>':'')+'</div></section>'
+}
+function showLiveRecipe(){
+ const r=liveRunPacket.compactMethod,v=r.selected_version
+ modal('云端实际生成 · '+esc(r.name),'<div class="chip">已发布版本 '+esc(v.id)+'</div><pre>'+esc(v.content.instructions)+'</pre><h3>云端生成的评分标准</h3><pre>'+esc(JSON.stringify(liveRunPacket.compactRubrics?.content,null,2))+'</pre>')
+}
+</script></body></html>

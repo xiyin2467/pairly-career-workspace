@@ -1,0 +1,1299 @@
+{
+  "ttlMs": 0,
+  "cacheScope": "public",
+  "tools": [
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false,
+        "readOnlyHint": false,
+        "title": "Ingest files into memory"
+      },
+      "description": "Ingest files already stored with upload_file as searchable memory documents, one per file id. This tool takes no file content: first call upload_file, send the file to the returned URL, then pass the file ids here.",
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "file_ids": {
+            "description": "Required ids of files already stored with upload_file; each becomes its own document. For a zip, call upload_file with unpack and pass the ids it returns.",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 1000,
+            "minItems": 1,
+            "title": "File Ids",
+            "type": "array"
+          },
+          "created_at": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional ISO-8601 timestamp when the content was created or last changed at its source; the receipt time when omitted. A file unpacked from an archive keeps its own modification time.",
+            "title": "Created At"
+          },
+          "thread_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional thread id for document provenance and graph-ingest continuity.",
+            "title": "Thread Id"
+          },
+          "source": {
+            "anyOf": [
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "actor": {
+                    "type": "string"
+                  },
+                  "channel": {
+                    "type": "string"
+                  },
+                  "extra": {
+                    "type": "object"
+                  },
+                  "id": {
+                    "type": "string"
+                  },
+                  "intent": {
+                    "type": "string"
+                  },
+                  "label": {
+                    "type": "string"
+                  },
+                  "origin": {
+                    "type": "string"
+                  },
+                  "trace_id": {
+                    "type": "string"
+                  },
+                  "type": {
+                    "type": "string"
+                  },
+                  "workspace_id": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional source of this content as fixed fields. label: short text for deduplication and audit, such as meeting:2025-01-15. type and id: what kind of object it came from in the source system and its identifier; id can be used later as the source_ids filter of memory_search. actor, intent, origin, trace_id: who wrote it, why, and through what. channel: the entry it came through (default conversation for writes, document for uploads; a workbench uses its business code). workspace_id: the originating workspace. extra: an object of any other source fields (meeting ids, participants, chat ids), at most 4096 bytes serialized, stored as given.",
+            "title": "Source"
+          },
+          "scope": {
+            "default": "personal",
+            "description": "Where it is published: personal (default, your own memory), company (your organization's company graph) or team:<team_id>. company and team need an explicit write grant on that graph, otherwise the call is refused with PUBLISH_TARGET_FORBIDDEN.",
+            "pattern": "^(personal|company|team:[A-Za-z0-9_.-]{1,128})$",
+            "title": "Scope",
+            "type": "string"
+          },
+          "mode": {
+            "default": "auto",
+            "description": "auto (default): the backend decides from the content. event: only the document and its title and opening are indexed. semantic: the body is searchable, no relations. graph: the body is searchable and relations are extracted.",
+            "enum": [
+              "auto",
+              "event",
+              "semantic",
+              "graph"
+            ],
+            "title": "Mode",
+            "type": "string"
+          },
+          "distill": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "const": "auto",
+                "type": "string"
+              }
+            ],
+            "default": "auto",
+            "description": "\"auto\" (default): the backend decides whether the body is first distilled into summaries, each written as memory while the original is kept. true or false to say so yourself. Not true with mode=event.",
+            "title": "Distill"
+          },
+          "summary": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional caller-provided description, applied to every file. It does not control distill.",
+            "title": "Summary"
+          },
+          "background": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional caller-provided business context for the files.",
+            "title": "Background"
+          },
+          "wait_seconds": {
+            "default": 0,
+            "description": "Seconds the upload response waits for document ingest, 0 (default) to 3600.",
+            "maximum": 3600,
+            "minimum": 0,
+            "title": "Wait Seconds",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "file_ids"
+        ],
+        "title": "DocumentUploadArgs",
+        "type": "object"
+      },
+      "name": "document_upload",
+      "title": "Ingest files into memory"
+    },
+    {
+      "annotations": {
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false,
+        "readOnlyHint": false,
+        "title": "Delete memory item"
+      },
+      "description": "Delete one memory object the user asked to be removed.",
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "uuid": {
+            "description": "Required stable id of the object to delete, as returned by memory_recall, memory_get, timeline_get, or document_upload.",
+            "minLength": 1,
+            "title": "Uuid",
+            "type": "string"
+          },
+          "target_type": {
+            "description": "Required exact type of the object this uuid names: episode, entity, edge, or document. The call is refused when the uuid is not that type.",
+            "enum": [
+              "episode",
+              "entity",
+              "edge",
+              "document"
+            ],
+            "title": "Target Type",
+            "type": "string"
+          }
+        },
+        "required": [
+          "uuid",
+          "target_type"
+        ],
+        "title": "MemoryDeleteArgs",
+        "type": "object"
+      },
+      "name": "memory_delete",
+      "title": "Delete memory item"
+    },
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Get memory item"
+      },
+      "description": "Retrieve one memory object by stable object id or document id.",
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "uuid": {
+            "description": "Required stable object id, document id, or thread id to retrieve after memory_recall, user_get, timeline_get, or another trusted source provides it; parameter name is kept as uuid for existing MCP clients.",
+            "minLength": 1,
+            "title": "Uuid",
+            "type": "string"
+          },
+          "object_type": {
+            "anyOf": [
+              {
+                "enum": [
+                  "entity",
+                  "edge",
+                  "episode",
+                  "thread",
+                  "community",
+                  "document"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional exact object type hint: entity, edge, episode, thread, community, or document.",
+            "title": "Object Type"
+          },
+          "hops": {
+            "anyOf": [
+              {
+                "maximum": 2,
+                "minimum": 0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional graph-neighborhood expansion depth from 0 to 2.",
+            "title": "Hops"
+          },
+          "limit": {
+            "anyOf": [
+              {
+                "maximum": 100,
+                "minimum": 1,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Maximum related nodes and edges returned when hops is greater than 0.",
+            "title": "Limit"
+          }
+        },
+        "required": [
+          "uuid"
+        ],
+        "title": "MemoryGetArgs",
+        "type": "object"
+      },
+      "name": "memory_get",
+      "title": "Get memory item"
+    },
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Recall memory"
+      },
+      "description": "Recall ranked memory evidence for one explicit question.",
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "query": {
+            "description": "One focused question about one retrieval target (a person, event, decision, document or project) with the concrete anchors that identify it. Keep answer instructions, comparison criteria and guessed conclusions out of the query; apply them when you write the answer. Readable scope is resolved from the authenticated gateway identity and ACL.",
+            "minLength": 1,
+            "title": "Query",
+            "type": "string"
+          },
+          "thread_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional exact thread/session id for continuity retrieval. Use only when visible context, user_get, memory_recall, or memory_write returned a concrete thread_id/session_id.",
+            "title": "Thread Id"
+          },
+          "valid_at": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional ISO-8601 timestamp for point-in-time relation eligibility, used when asking what relation was true at that time.",
+            "title": "Valid At"
+          },
+          "sort_by": {
+            "anyOf": [
+              {
+                "enum": [
+                  "latest",
+                  "earliest",
+                  "relevance"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Temporal sort policy, default latest. latest prefers evidence close to now (or to valid_at / end_time / start_time when given): older evidence ranks lower; earliest prefers the oldest evidence relative to that time; relevance applies no time preference. Pass relevance for questions about causes, history, or why, where older evidence is exactly what is asked for.",
+            "title": "Sort By"
+          },
+          "start_time": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional ISO-8601 lower bound for source/evidence created_at in a bounded retrieval window. Pass start_time/end_time only when the user stated the time range. A date you are not sure of goes neither in the query text nor in the window: the window drops memories written outside it, and dates in the query text are not read as a window.",
+            "title": "Start Time"
+          },
+          "end_time": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional ISO-8601 upper bound for source/evidence created_at in a bounded retrieval window. Pass start_time/end_time only when the user stated the time range. A date you are not sure of goes neither in the query text nor in the window: the window drops memories written outside it, and dates in the query text are not read as a window.",
+            "title": "End Time"
+          },
+          "limit": {
+            "anyOf": [
+              {
+                "minimum": 1,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Maximum search candidates before answer-focused packing; default 10, maximum 20. Use a lower value for narrow details and a higher value for broad project/history questions.",
+            "title": "Limit"
+          },
+          "detailed": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "When true, the recall token budget is 3000 instead of 1000 estimated tokens. Set detailed=true when the answer combines many memories: a list, a history, a handoff or status summary of a project, or any summary across several records. When you split such a question into parts, set it on each part's recall. It returns about three times as many memories (3000 instead of 1000 estimated tokens). Leave it off for a question that one memory answers, when a default recall already answered, or under a tight token or tool-call cap. In a memory's text, what follows `summary:` is the summary of a long episode, not its original text (a sentence before `summary:` is quoted from the episode); to read the original, call memory_get with that memory's uuid (the episode uuid).",
+            "title": "Detailed"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "title": "MemoryRecallArgs",
+        "type": "object"
+      },
+      "name": "memory_recall",
+      "title": "Recall memory"
+    },
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false,
+        "readOnlyHint": false,
+        "title": "Save memory"
+      },
+      "description": "Write caller-provided memory source content. Use upload_file and document_upload for long artifacts and files.",
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "data": {
+            "description": "Required. Raw source content to store as one memory source. Keep each write focused on one coherent event, message, note, decision, or document excerpt. Hard limit is 30000 bytes of UTF-8 (about 10,000 Chinese characters); a longer write is rejected, never split. Larger artifacts should be uploaded as a document instead. Write concise natural-language text only, preferably 1-3 sentences about one confirmed durable assertion, decision, convention, or summary. Skip temporary tasks, logs, code snippets, one-off errors, unconfirmed guesses, secrets, and raw transcripts. For durable preferences, profile details, or working-style details about the authenticated current user, use user_get first when needed and use the display name returned by user_get in the source sentence instead of generic labels such as user, the user, or 用户.",
+            "title": "Data",
+            "type": "string"
+          },
+          "created_at": {
+            "description": "Required ISO-8601 timestamp of the original source content, not the time of tool execution, with the source's real UTC offset. A value later than the time the write is received is rejected with CREATED_AT_IN_FUTURE.",
+            "format": "date-time",
+            "title": "Created At",
+            "type": "string"
+          },
+          "valid_at": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional ISO-8601 timestamp, with a UTC offset, of when what this episode describes became true. It cannot be later than created_at: such a write is rejected. Extraction reads relative dates against it; without it created_at is used.",
+            "title": "Valid At"
+          },
+          "thread_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional thread/session id for continuity linkage. One write is one episode (one coherent event or note), not one chat message: with a thread_id, writes with mode auto or graph are limited to 10 per 60 minutes and 30 per 24 hours per thread, and a write over the limit is rejected with THREAD_WRITE_RATE_LIMITED (details.retry_after_seconds says when to retry). To store many raw messages, send mode=event or mode=semantic.",
+            "title": "Thread Id"
+          },
+          "source": {
+            "anyOf": [
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "actor": {
+                    "type": "string"
+                  },
+                  "channel": {
+                    "type": "string"
+                  },
+                  "extra": {
+                    "type": "object"
+                  },
+                  "id": {
+                    "type": "string"
+                  },
+                  "intent": {
+                    "type": "string"
+                  },
+                  "label": {
+                    "type": "string"
+                  },
+                  "origin": {
+                    "type": "string"
+                  },
+                  "trace_id": {
+                    "type": "string"
+                  },
+                  "type": {
+                    "type": "string"
+                  },
+                  "workspace_id": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional source of this content as fixed fields. label: short text for deduplication and audit, such as meeting:2025-01-15. type and id: what kind of object it came from in the source system and its identifier; id can be used later as the source_ids filter of memory_search. actor, intent, origin, trace_id: who wrote it, why, and through what. channel: the entry it came through (default conversation for writes, document for uploads; a workbench uses its business code). workspace_id: the originating workspace. extra: an object of any other source fields (meeting ids, participants, chat ids), at most 4096 bytes serialized, stored as given.",
+            "title": "Source"
+          },
+          "scope": {
+            "default": "personal",
+            "description": "Where it is published: personal (default, your own memory), company (your organization's company graph) or team:<team_id>. company and team need an explicit write grant on that graph, otherwise the call is refused with PUBLISH_TARGET_FORBIDDEN.",
+            "pattern": "^(personal|company|team:[A-Za-z0-9_.-]{1,128})$",
+            "title": "Scope",
+            "type": "string"
+          },
+          "mode": {
+            "default": "auto",
+            "description": "How the write is processed. auto (default): stored and indexed at once, then the backend decides from the content between graph and semantic. graph: indexed by sentence and entities and relations are extracted. semantic: indexed by sentence, content longer than about 100 tokens gets a summary, no relations. event: only the episode is stored and indexed for recall.",
+            "enum": [
+              "auto",
+              "event",
+              "semantic",
+              "graph"
+            ],
+            "title": "Mode",
+            "type": "string"
+          },
+          "distill": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "const": "auto",
+                "type": "string"
+              }
+            ],
+            "default": false,
+            "description": "false (default): the content is stored as one memory. true: it is first distilled into summaries, each written as memory with `mode`, and the original is kept. \"auto\": the backend decides. Not true with mode=event.",
+            "title": "Distill"
+          },
+          "wait_seconds": {
+            "default": 0,
+            "description": "Seconds to wait for derived processing before returning, 0 (default) to 3600. Leave it 0 unless the next step needs the relations extracted from this write: the call returns after the episode is saved, and its sentences are indexed for recall within seconds, while extraction usually takes one to a few minutes, so a short wait normally runs out and only delays the reply. Community summaries are not rebuilt by the wait; they refresh on the daily maintenance rebuild.",
+            "maximum": 3600,
+            "minimum": 0,
+            "title": "Wait Seconds",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "data",
+          "created_at"
+        ],
+        "title": "MemoryWriteArgs",
+        "type": "object"
+      },
+      "name": "memory_write",
+      "title": "Save memory"
+    },
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false,
+        "readOnlyHint": false,
+        "title": "Report recall usefulness"
+      },
+      "description": "Report which memories of your memory_recall responses you used or judged not relevant; accepted only as a whole.",
+      "inputSchema": {
+        "$defs": {
+          "RecallFeedbackItem": {
+            "properties": {
+              "recall_id": {
+                "description": "The recall_id of the memory_recall response the memory came from.",
+                "title": "Recall Id",
+                "type": "string"
+              },
+              "uuid": {
+                "description": "The uuid of a memory in that response's memories.",
+                "title": "Uuid",
+                "type": "string"
+              },
+              "verdict": {
+                "description": "used: your answer relied on this memory. not_relevant: you read it and judged it unrelated to the question.",
+                "enum": [
+                  "used",
+                  "not_relevant"
+                ],
+                "title": "Verdict",
+                "type": "string"
+              }
+            },
+            "required": [
+              "recall_id",
+              "uuid",
+              "verdict"
+            ],
+            "title": "RecallFeedbackItem",
+            "type": "object"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "items": {
+            "description": "One item per memory you judged, across any memory_recall calls you made for this answer. Leave out memories you did not read.",
+            "items": {
+              "$ref": "#/$defs/RecallFeedbackItem"
+            },
+            "minItems": 1,
+            "title": "Items",
+            "type": "array"
+          }
+        },
+        "required": [
+          "items"
+        ],
+        "title": "recall_feedbackArguments",
+        "type": "object"
+      },
+      "name": "recall_feedback",
+      "title": "Report recall usefulness"
+    },
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true,
+        "readOnlyHint": false,
+        "title": "Add evidence to a learning run"
+      },
+      "description": "Add evidence to an execution that is still running; it is analyzed again. Not for recipe files.",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "execution_id",
+          "context",
+          "files"
+        ],
+        "properties": {
+          "execution_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Execution id.",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,199}$"
+          },
+          "context": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 50000,
+            "description": "The task context rewritten to include the new information: goal, background, requirements and constraints, acceptance criteria and what was delivered. Self-contained; include only information the task needs. Do not copy or transcribe the conversation."
+          },
+          "files": {
+            "type": "array",
+            "maxItems": 1000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "name",
+                "content",
+                "role"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 200,
+                  "description": "File name, used in evidence listings."
+                },
+                "content": {
+                  "type": "string",
+                  "description": "File content: UTF-8 text, or base64 when encoding is base64."
+                },
+                "encoding": {
+                  "type": "string",
+                  "enum": [
+                    "utf-8",
+                    "base64"
+                  ],
+                  "description": "Default utf-8."
+                },
+                "role": {
+                  "type": "string",
+                  "enum": [
+                    "input",
+                    "artifact",
+                    "reference",
+                    "feedback",
+                    "recipe"
+                  ],
+                  "description": "input: current task input, used for learning and for replaying the task. artifact: the confirmed deliverable. reference: shared material. feedback: the user's requirements or corrections. recipe: an existing Recipe to revise (only on create, at most one)."
+                },
+                "recipe_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "With role recipe: add the new version to this Recipe."
+                }
+              }
+            },
+            "description": "New evidence files; pass [] when there are none."
+          }
+        }
+      },
+      "name": "rsi_execution_append_evidence",
+      "title": "Add evidence to a learning run"
+    },
+    {
+      "annotations": {
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false,
+        "readOnlyHint": false,
+        "title": "Cancel learning run"
+      },
+      "description": "Cancel a queued or running execution.",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "execution_id"
+        ],
+        "properties": {
+          "execution_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Execution id.",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,199}$"
+          }
+        }
+      },
+      "name": "rsi_execution_cancel",
+      "title": "Cancel learning run"
+    },
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true,
+        "readOnlyHint": false,
+        "title": "Answer a clarification question"
+      },
+      "description": "Answer one clarification question from rsi_execution_get. After the last answer the result may name a continuation_execution_id to follow instead.",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "execution_id",
+          "question_id",
+          "question_revision",
+          "answer"
+        ],
+        "properties": {
+          "execution_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Execution id.",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,199}$"
+          },
+          "question_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Question id."
+          },
+          "question_revision": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "The question's revision."
+          },
+          "answer": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            ],
+            "description": "Selected option ids, or free text."
+          }
+        }
+      },
+      "name": "rsi_execution_clarification_answer",
+      "title": "Answer a clarification question"
+    },
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": true,
+        "readOnlyHint": false,
+        "title": "Learn a Recipe from a delivery"
+      },
+      "description": "After the user confirmed a delivery, submit its evidence so CoSens learns a reusable Recipe in the background: extracts the user's feedback, writes Rubrics and a Recipe, replays the task with it, scores the result and publishes a passing version. Returns the queued execution with its recipe_id; poll rsi_execution_get for progress, questions and the test result. Requests are limited to 10 MiB.",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "context",
+          "files",
+          "idempotency_key"
+        ],
+        "properties": {
+          "context": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 50000,
+            "description": "The context of the task this delivery answered, written by you from what is already known: the goal, background, requirements and constraints, acceptance criteria and what was delivered. Self-contained: someone who has only this text must understand the task. Include only information the task needs. Do not copy or transcribe the conversation."
+          },
+          "files": {
+            "type": "array",
+            "maxItems": 1000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "name",
+                "content",
+                "role"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 200,
+                  "description": "File name, used in evidence listings."
+                },
+                "content": {
+                  "type": "string",
+                  "description": "File content: UTF-8 text, or base64 when encoding is base64."
+                },
+                "encoding": {
+                  "type": "string",
+                  "enum": [
+                    "utf-8",
+                    "base64"
+                  ],
+                  "description": "Default utf-8."
+                },
+                "role": {
+                  "type": "string",
+                  "enum": [
+                    "input",
+                    "artifact",
+                    "reference",
+                    "feedback",
+                    "recipe"
+                  ],
+                  "description": "input: current task input, used for learning and for replaying the task. artifact: the confirmed deliverable. reference: shared material. feedback: the user's requirements or corrections. recipe: an existing Recipe to revise (only on create, at most one)."
+                },
+                "recipe_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "With role recipe: add the new version to this Recipe."
+                }
+              }
+            },
+            "description": "Evidence files with roles; pass [] when there are none."
+          },
+          "idempotency_key": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 256,
+            "description": "Stable key for this confirmed delivery; retry with the same key, context and files to get the same execution."
+          }
+        }
+      },
+      "name": "rsi_execution_create",
+      "title": "Learn a Recipe from a delivery"
+    },
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Get learning run"
+      },
+      "description": "Read an execution: status, stage, progress_percent, clarification questions, test results, result and error.",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "execution_id"
+        ],
+        "properties": {
+          "execution_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Execution id.",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,199}$"
+          }
+        }
+      },
+      "name": "rsi_execution_get",
+      "title": "Get learning run"
+    },
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "List learning runs"
+      },
+      "description": "List unarchived executions, or with execution_ids the given ones (archived included), oldest first.",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "execution_ids": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Comma-separated execution ids."
+          }
+        }
+      },
+      "name": "rsi_execution_list",
+      "title": "List learning runs"
+    },
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false,
+        "readOnlyHint": false,
+        "title": "Create Recipe"
+      },
+      "description": "Upload a Recipe the user wrote, in the Skill Markdown format: YAML frontmatter between --- lines with nonempty name and description, then the instructions. Creates a new Recipe, publishes it as its first version and returns {recipe_id, recipe_version_id}; read it with rsi_recipe_get. The Recipe file is limited to 8 MiB.",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "markdown"
+        ],
+        "properties": {
+          "markdown": {
+            "type": "string",
+            "minLength": 1,
+            "description": "The whole Recipe file: frontmatter and instructions."
+          }
+        }
+      },
+      "name": "rsi_recipe_create",
+      "title": "Create Recipe"
+    },
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Get Recipe"
+      },
+      "description": "Read a Recipe and one version (active by default) with its instructions.",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "recipe_id"
+        ],
+        "properties": {
+          "recipe_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Recipe id.",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,199}$"
+          },
+          "version": {
+            "type": "string",
+            "minLength": 1,
+            "description": "active (default), latest, or a version id."
+          }
+        }
+      },
+      "name": "rsi_recipe_get",
+      "title": "Get Recipe"
+    },
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "List Recipes"
+      },
+      "description": "List the user's Recipes and first-time learnings with recipe_id, status and active_version_id; use it to choose a Recipe at the start of a task.",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "recipe_ids": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Comma-separated Recipe ids."
+          }
+        }
+      },
+      "name": "rsi_recipe_list",
+      "title": "List Recipes"
+    },
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true,
+        "readOnlyHint": false,
+        "title": "Test Recipe version"
+      },
+      "description": "Test a given Recipe version against an active execution's task with a given Rubrics version.",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "execution_id",
+          "recipe_id",
+          "version_id",
+          "rubrics_version_id"
+        ],
+        "properties": {
+          "execution_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Execution id.",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,199}$"
+          },
+          "recipe_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Recipe id.",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,199}$"
+          },
+          "version_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Recipe version id.",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,199}$"
+          },
+          "rubrics_version_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Rubrics version id.",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,199}$"
+          }
+        }
+      },
+      "name": "rsi_recipe_test",
+      "title": "Test Recipe version"
+    },
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Get Rubrics"
+      },
+      "description": "Read the Rubrics that a specific Recipe version was evaluated against, including its criteria.",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "recipe_id",
+          "recipe_version_id"
+        ],
+        "properties": {
+          "recipe_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Recipe id.",
+            "pattern": "^[A-Za-z0-9_-]{1,64}$"
+          },
+          "recipe_version_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Exact Recipe version id, such as active_version_id from rsi_recipe_list.",
+            "pattern": "^[A-Za-z0-9_-]{1,64}$"
+          }
+        }
+      },
+      "name": "rsi_rubrics_get",
+      "title": "Get Rubrics"
+    },
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Get thread timeline"
+      },
+      "description": "Retrieve one exact thread summary and its time-ordered episode timeline.",
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "thread_id": {
+            "description": "Required exact thread/session id returned by recall, bootstrap context, memory_write, or visible context. For fuzzy project or decision recall, use memory_recall.",
+            "minLength": 1,
+            "title": "Thread Id",
+            "type": "string"
+          },
+          "start_time": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional ISO-8601 lower bound for thread episode created_at.",
+            "title": "Start Time"
+          },
+          "end_time": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional ISO-8601 upper bound for thread episode created_at.",
+            "title": "End Time"
+          },
+          "limit": {
+            "anyOf": [
+              {
+                "minimum": 1,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Maximum thread episodes to return; default 20, maximum 100.",
+            "title": "Limit"
+          },
+          "order": {
+            "anyOf": [
+              {
+                "enum": [
+                  "asc",
+                  "desc"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Thread episode order: asc or desc.",
+            "title": "Order"
+          },
+          "include_summary": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Include thread summary when true; default true.",
+            "title": "Include Summary"
+          },
+          "include_episodes": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Include thread episodes when true; default true.",
+            "title": "Include Episodes"
+          }
+        },
+        "required": [
+          "thread_id"
+        ],
+        "title": "TimelineGetArgs",
+        "type": "object"
+      },
+      "name": "timeline_get",
+      "title": "Get thread timeline"
+    },
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false,
+        "readOnlyHint": false,
+        "title": "Upload a file"
+      },
+      "description": "First step of a document upload: get a one-time upload link of the file service, send the file there, then pass the file id to document_upload. It returns an upload_url that expires after 900 seconds and takes at most 100 MiB: send the raw bytes with the returned curl command, without any other credentials; the file path in that command is built from the filename, so first replace it with the exact path of your local file; the response of that PUT holds the file id. With unpack the file must be a zip and the response lists one file id per unpacked file and the skipped entries. Never put file bytes or base64 in a tool argument. The upload_url is a credential: do not repeat or store it.",
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "filename": {
+            "description": "Required filename of the file to upload, without a directory or control characters.",
+            "minLength": 1,
+            "maxLength": 255,
+            "pattern": "^[^\u0000-\u001f]+$",
+            "title": "Filename",
+            "type": "string"
+          },
+          "mime_type": {
+            "anyOf": [
+              {
+                "maxLength": 255,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional MIME type of the file.",
+            "title": "Mime Type"
+          },
+          "unpack": {
+            "default": false,
+            "description": "True to unpack a zip into one stored file per entry; the zip itself is not stored.",
+            "title": "Unpack",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "filename"
+        ],
+        "title": "UploadFileArgs",
+        "type": "object"
+      },
+      "name": "upload_file",
+      "title": "Upload a file"
+    },
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Get my profile memory"
+      },
+      "description": "Read current-user profile memory for session bootstrap and user-profile answers.",
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "query": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional focused current-user profile query, such as preferences, hobbies, owned items, working style, or durable personal details. When omitted, the server returns the bounded session bootstrap: consolidated durable profile, the user's recent 14-day focus items, and long-running commitments, precomputed from the authenticated current user's memory.",
+            "title": "Query"
+          },
+          "include_private": {
+            "default": false,
+            "description": "Include the user's personal life (interests and hobbies, family, personal devices, other non-work matters). Default false: the bootstrap leaves out its private section and a query leaves out personal-life memories. Set true when the question is about them.",
+            "title": "Include Private",
+            "type": "boolean"
+          }
+        },
+        "title": "UserGetArgs",
+        "type": "object"
+      },
+      "name": "user_get",
+      "title": "Get my profile memory"
+    }
+  ]
+}

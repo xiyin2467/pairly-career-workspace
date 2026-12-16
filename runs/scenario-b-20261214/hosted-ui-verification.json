@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "at": "2026-12-14T07:55:21.208Z",
+  "noAccessCode": true,
+  "scope": "Public root entry without access code or cookies; origin validation, five new records/tabs, marked synthetic writes, learning submission, isolated datasets, desktop/mobile. CoSens upstream mocked for UI QA.",
+  "upstreamCalls": [
+    "user_get",
+    "memory_write",
+    "rsi_execution_create",
+    "user_get",
+    "user_get",
+    "user_get"
+  ]
+}

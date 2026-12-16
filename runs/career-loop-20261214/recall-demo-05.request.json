@@ -1,0 +1,9 @@
+{
+  "tool": "memory_recall",
+  "args": {
+    "query": "陈予安 Pairly-Career-E2E-20261214 方案复面中评测方案的实施状态",
+    "limit": 8,
+    "sort_by": "relevance",
+    "detailed": true
+  }
+}

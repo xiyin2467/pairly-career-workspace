@@ -1,0 +1,9 @@
+{
+  "tool": "memory_recall",
+  "args": {
+    "query": "陈予安 Pairly-Career-E2E-20261214 产品二面回忆中的研发协作冲突",
+    "limit": 8,
+    "sort_by": "relevance",
+    "detailed": true
+  }
+}

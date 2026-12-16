@@ -1,0 +1,18 @@
+{
+  "tool": "memory_write",
+  "args": {
+    "data": "[虚构测试 Pairly-Scenario-B-20261214，林知夏不是账户持有者；禁止视为本人履历。] 我只完成过 60 条错误样本整理，没有做模型训练。 限制：两周是演示还是上线尚未确认。 证据：我只完成过 60 条错误样本整理，没有做模型训练。",
+    "mode": "semantic",
+    "created_at": "2026-12-14T03:38:58.859Z",
+    "source": {
+      "id": "Pairly-Scenario-B-20261214-b-memory-4",
+      "label": "Pairly-Scenario-B-20261214",
+      "workspace_id": "pairly-fictional-b",
+      "extra": {
+        "synthetic": true,
+        "not_account_owner": true,
+        "interview_id": "b-04"
+      }
+    }
+  }
+}

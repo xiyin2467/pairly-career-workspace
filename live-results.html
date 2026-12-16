@@ -1,0 +1,1430 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pairly · 真实云端闭环</title><style>body{margin:0;background:#f6f8fc;color:#33435c;font:14px/1.8 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1100px;margin:36px auto;padding:0 24px 60px}a{color:#3877eb}h1{font-size:31px;letter-spacing:-1px}h2{font-size:19px;margin:28px 0 12px}h3{font-size:15px}.notice{background:#fff9ea;border:1px solid #ecdfbf;padding:12px 18px;border-radius:11px;color:#98773d}.steps,.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:25px 0}.cards{grid-template-columns:repeat(3,1fr)}.card,section{background:white;border:1px solid #e3e9f3;border-radius:14px;padding:20px;margin-bottom:16px}.steps div{border-top:2px solid #9bb8e8;padding-top:12px;font-size:12px}.number{font-size:27px;font-weight:550;color:#436ba9}.muted,small{color:#93a0b4}pre{font:12px/1.8 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f7fa;padding:16px;border-radius:9px;max-height:550px;overflow:auto}table{width:100%;border-collapse:collapse;font-size:12px}td,th{border-bottom:1px solid #e9edf4;padding:11px 7px;text-align:left;overflow-wrap:anywhere}details{margin-top:13px}summary{cursor:pointer}p{color:#7789a3}ul{padding-left:20px}li{margin:10px 0}@media(max-width:650px){.cards{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}main{padding:0 16px}.card,section{padding:15px}h1{font-size:25px}td,th{font-size:10px}}</style><main><a href="demo.html">‹ 返回演示工作空间</a><h1>真实云端闭环</h1><p>记录时间 2026/12/14 11:32:42 · pairly-fictional-career-loop-20261214</p><div class="notice">素材是虚构案例，所有列出的编号和服务结果来自真实 CoSens 调用。本次按会话明确授权执行，实际占用账户存储与学习额度。没有把虚构角色当作账户持有者。</div><div class="steps"><div>原始资料入库</div><div>职业记忆写入</div><div>真实召回</div><div>云端学习与验证</div><div>留出面试复用</div></div><div class="cards"><div class="card"><small>已收到入库回执</small><div class="number">6 份</div><p>全文索引状态单独列在下方</p></div><div class="card"><small>已收到记忆写入回执</small><div class="number">10 条</div></div><div class="card"><small>已有真实召回查询</small><div class="number">6 次</div></div></div><section><h2>已跑通的真实闭环</h2><p><b>职业记忆写入与召回 → 碎片笔记方法学习 → 验证发布 → 第五场新片段复用</b></p><table><tr><th>学习验证</th><td>passed · 分数 1</td></tr><tr><th>第五场复用验证</th><td>passed · 分数 0.96875</td></tr><tr><th>共用方法版本</th><td>version_2dd372ee938644d4b6b039da2754d006</td></tr></table><p>成功范围是笔记分层方法。完整多场复盘任务有两次失败，六份原始长文档全文索引仍在处理中，下方全部保留。分数为云端模型评估结果。</p></section><h2>1 · 原始资料与职业记忆</h2><section><table><thead><tr><th>原始资料</th><th>文档编号</th><th>最新状态</th></tr></thead><tbody><tr><td>resume</td><td>1529827a-c535-449c-bc11-8959bea7436f</td><td>chunking</td></tr><tr><td>demo-01</td><td>9516d7ff-0c52-473a-8554-7350ecbc52c7</td><td>queued</td></tr><tr><td>demo-02</td><td>ade407d8-714e-43cb-8c8d-08694c7ddc84</td><td>queued</td></tr><tr><td>demo-03</td><td>d8cee28d-ffde-41b9-8634-62747d83e67a</td><td>chunking</td></tr><tr><td>demo-04</td><td>76ca2a57-028d-47c7-8aab-28fa3904cfee</td><td>chunking</td></tr><tr><td>demo-05</td><td>79b1d104-c004-4550-9b82-3fa4331f8fd9</td><td>chunking</td></tr></tbody></table><details><summary>职业记忆的真实写入编号</summary><pre>[
+  {
+    &quot;id&quot;: &quot;m01&quot;,
+    &quot;sourceId&quot;: &quot;demo-01&quot;,
+    &quot;uuid&quot;: &quot;3157c20e-754a-43c2-bed4-9f5cc584da7d&quot;,
+    &quot;status&quot;: &quot;pending&quot;
+  },
+  {
+    &quot;id&quot;: &quot;m02&quot;,
+    &quot;sourceId&quot;: &quot;demo-01&quot;,
+    &quot;uuid&quot;: &quot;e65a2497-a9dc-481a-b699-89dbf868890d&quot;,
+    &quot;status&quot;: &quot;pending&quot;
+  },
+  {
+    &quot;id&quot;: &quot;m03&quot;,
+    &quot;sourceId&quot;: &quot;demo-02&quot;,
+    &quot;uuid&quot;: &quot;2ae8850c-ab11-4a92-9120-05f8073575e8&quot;,
+    &quot;status&quot;: &quot;pending&quot;
+  },
+  {
+    &quot;id&quot;: &quot;m04&quot;,
+    &quot;sourceId&quot;: &quot;demo-02&quot;,
+    &quot;uuid&quot;: &quot;5beee3fa-681f-497b-ab89-01cf5855372e&quot;,
+    &quot;status&quot;: &quot;pending&quot;
+  },
+  {
+    &quot;id&quot;: &quot;m05&quot;,
+    &quot;sourceId&quot;: &quot;demo-03&quot;,
+    &quot;uuid&quot;: &quot;bd087eaf-2028-48c4-ba57-dbeaa7bc75fb&quot;,
+    &quot;status&quot;: &quot;pending&quot;
+  },
+  {
+    &quot;id&quot;: &quot;m06&quot;,
+    &quot;sourceId&quot;: &quot;demo-04&quot;,
+    &quot;uuid&quot;: &quot;c45d1785-9763-4414-bbc3-206c45cee8ff&quot;,
+    &quot;status&quot;: &quot;pending&quot;
+  },
+  {
+    &quot;id&quot;: &quot;m07&quot;,
+    &quot;sourceId&quot;: &quot;demo-04&quot;,
+    &quot;uuid&quot;: &quot;a5ec3781-153f-4a69-837e-946576e5c762&quot;,
+    &quot;status&quot;: &quot;pending&quot;
+  },
+  {
+    &quot;id&quot;: &quot;m08&quot;,
+    &quot;sourceId&quot;: &quot;demo-05&quot;,
+    &quot;uuid&quot;: &quot;7400109d-b7ed-4be0-b35c-700b979565a9&quot;,
+    &quot;status&quot;: &quot;pending&quot;
+  },
+  {
+    &quot;id&quot;: &quot;m09&quot;,
+    &quot;sourceId&quot;: &quot;demo-05&quot;,
+    &quot;uuid&quot;: &quot;1f972d8d-544e-4335-899e-b37e4aebc40d&quot;,
+    &quot;status&quot;: &quot;pending&quot;
+  },
+  {
+    &quot;id&quot;: &quot;resume-fact&quot;,
+    &quot;sourceId&quot;: &quot;resume&quot;,
+    &quot;uuid&quot;: &quot;c7b97c3b-eacd-408c-955e-43950e6d9461&quot;,
+    &quot;status&quot;: &quot;pending&quot;
+  }
+]</pre></details></section><section><h3>官方记忆入库接口补跑状态</h3><p>原文另通过官方入库接口提交，只有 committed 才算完成；pending 不作为成功。</p><pre>[
+  {
+    &quot;id&quot;: &quot;resume&quot;,
+    &quot;receipt&quot;: {
+      &quot;source_id&quot;: &quot;d6b087c0-5e6a-4552-a6f7-c2caa22288b6&quot;,
+      &quot;revision&quot;: 1,
+      &quot;job_id&quot;: &quot;ff089d72-4493-4217-a44c-28367d1a94dd&quot;,
+      &quot;content_hash&quot;: &quot;59e40583c659b80c11e2a56dfc061c70dc50398e5c2c5c067a751bf1915c917b&quot;,
+      &quot;state&quot;: &quot;pending&quot;
+    },
+    &quot;latest&quot;: {
+      &quot;job_id&quot;: &quot;ff089d72-4493-4217-a44c-28367d1a94dd&quot;,
+      &quot;state&quot;: &quot;pending&quot;
+    }
+  },
+  {
+    &quot;id&quot;: &quot;demo-01&quot;,
+    &quot;receipt&quot;: {
+      &quot;source_id&quot;: &quot;69d14559-2bcc-4655-8e03-21cf12742970&quot;,
+      &quot;revision&quot;: 1,
+      &quot;job_id&quot;: &quot;3f9ad9d4-0319-4aae-833b-7934c00534f7&quot;,
+      &quot;content_hash&quot;: &quot;2e4da798327c3da4d03c47fca1920e6b780474ecaae373455ad8f7762e558160&quot;,
+      &quot;state&quot;: &quot;pending&quot;
+    },
+    &quot;latest&quot;: {
+      &quot;job_id&quot;: &quot;3f9ad9d4-0319-4aae-833b-7934c00534f7&quot;,
+      &quot;state&quot;: &quot;pending&quot;
+    }
+  },
+  {
+    &quot;id&quot;: &quot;demo-02&quot;,
+    &quot;receipt&quot;: {
+      &quot;source_id&quot;: &quot;edf1cc06-4447-4f18-978a-39957a8d60e4&quot;,
+      &quot;revision&quot;: 1,
+      &quot;job_id&quot;: &quot;ae24f623-d50f-48f9-b121-ce08d8e88b5d&quot;,
+      &quot;content_hash&quot;: &quot;d0125d4bb551d410c1d7c98513eb234adea5f64e31ad99835a82bd671a450e79&quot;,
+      &quot;state&quot;: &quot;pending&quot;
+    },
+    &quot;latest&quot;: {
+      &quot;job_id&quot;: &quot;ae24f623-d50f-48f9-b121-ce08d8e88b5d&quot;,
+      &quot;state&quot;: &quot;pending&quot;
+    }
+  },
+  {
+    &quot;id&quot;: &quot;demo-03&quot;,
+    &quot;receipt&quot;: {
+      &quot;source_id&quot;: &quot;7b08a623-539d-430f-b73f-7e20b8f495ff&quot;,
+      &quot;revision&quot;: 1,
+      &quot;job_id&quot;: &quot;3afcc6bc-4e6b-42ca-99aa-e4c6db443af8&quot;,
+      &quot;content_hash&quot;: &quot;2494bc144349021f16526678cdfcaa38d0be2833e2344fb191b74931c97ef6f7&quot;,
+      &quot;state&quot;: &quot;pending&quot;
+    },
+    &quot;latest&quot;: {
+      &quot;job_id&quot;: &quot;3afcc6bc-4e6b-42ca-99aa-e4c6db443af8&quot;,
+      &quot;state&quot;: &quot;pending&quot;
+    }
+  },
+  {
+    &quot;id&quot;: &quot;demo-04&quot;,
+    &quot;receipt&quot;: {
+      &quot;source_id&quot;: &quot;5b667a00-cc7a-423c-aa66-c3393c57750e&quot;,
+      &quot;revision&quot;: 1,
+      &quot;job_id&quot;: &quot;3441b36c-2e75-4c42-9aed-037457fa11d7&quot;,
+      &quot;content_hash&quot;: &quot;65e8b9473d60df40656f8b5dbd9bef7d5ff6e5d5bfe469cbc541309b2674a862&quot;,
+      &quot;state&quot;: &quot;pending&quot;
+    },
+    &quot;latest&quot;: {
+      &quot;job_id&quot;: &quot;3441b36c-2e75-4c42-9aed-037457fa11d7&quot;,
+      &quot;state&quot;: &quot;pending&quot;
+    }
+  },
+  {
+    &quot;id&quot;: &quot;demo-05&quot;,
+    &quot;receipt&quot;: {
+      &quot;source_id&quot;: &quot;2709d554-a7ef-45f6-a95a-56335114d5d3&quot;,
+      &quot;revision&quot;: 1,
+      &quot;job_id&quot;: &quot;80b6521c-fc77-4cca-8613-59ef91b659ce&quot;,
+      &quot;content_hash&quot;: &quot;e81e671b187bc84c3ed5a278fb12bdd85c784c6300fc40fc9430e1586cf46b7d&quot;,
+      &quot;state&quot;: &quot;pending&quot;
+    },
+    &quot;latest&quot;: {
+      &quot;job_id&quot;: &quot;80b6521c-fc77-4cca-8613-59ef91b659ce&quot;,
+      &quot;state&quot;: &quot;pending&quot;
+    }
+  }
+]</pre></section><h2>2 · 召回验证</h2><section><p>检查返回编号是否来自本次写入，以及关键事实是否出现在返回文本中。接口成功不等于所有查询都命中正确事实。</p><details><summary>陈予安 Pairly-Career-E2E-20261214 简历中的工单流转优化结果 · 8 条返回</summary><pre>{
+  &quot;attemptedAt&quot;: &quot;2026-12-14T03:09:42.552Z&quot;,
+  &quot;id&quot;: &quot;resume&quot;,
+  &quot;targetSourceHits&quot;: [
+    &quot;c7b97c3b-eacd-408c-955e-43950e6d9461&quot;
+  ],
+  &quot;targetEvidenceChecks&quot;: {
+    &quot;2.8&quot;: true,
+    &quot;1.9&quot;: true
+  },
+  &quot;query&quot;: &quot;陈予安 Pairly-Career-E2E-20261214 简历中的工单流转优化结果&quot;,
+  &quot;recallId&quot;: &quot;b2b407eb-4a76-42b0-8e3a-1641e54477f3&quot;,
+  &quot;memoryCount&quot;: 8,
+  &quot;returnedIds&quot;: [
+    &quot;c7b97c3b-eacd-408c-955e-43950e6d9461&quot;,
+    &quot;e65a2497-a9dc-481a-b699-89dbf868890d&quot;,
+    &quot;7400109d-b7ed-4be0-b35c-700b979565a9&quot;,
+    &quot;bd087eaf-2028-48c4-ba57-dbeaa7bc75fb&quot;,
+    &quot;a5ec3781-153f-4a69-837e-946576e5c762&quot;,
+    &quot;1f972d8d-544e-4335-899e-b37e4aebc40d&quot;,
+    &quot;3157c20e-754a-43c2-bed4-9f5cc584da7d&quot;,
+    &quot;5beee3fa-681f-497b-ab89-01cf5855372e&quot;
+  ],
+  &quot;knownSourceHits&quot;: [
+    &quot;c7b97c3b-eacd-408c-955e-43950e6d9461&quot;,
+    &quot;e65a2497-a9dc-481a-b699-89dbf868890d&quot;,
+    &quot;7400109d-b7ed-4be0-b35c-700b979565a9&quot;,
+    &quot;bd087eaf-2028-48c4-ba57-dbeaa7bc75fb&quot;,
+    &quot;a5ec3781-153f-4a69-837e-946576e5c762&quot;,
+    &quot;1f972d8d-544e-4335-899e-b37e4aebc40d&quot;,
+    &quot;3157c20e-754a-43c2-bed4-9f5cc584da7d&quot;,
+    &quot;5beee3fa-681f-497b-ab89-01cf5855372e&quot;
+  ],
+  &quot;termChecks&quot;: {
+    &quot;2.8&quot;: true,
+    &quot;1.9&quot;: true
+  },
+  &quot;containsCaseMarker&quot;: true
+}</pre></details><details><summary>陈予安 Pairly-Career-E2E-20261214 业务一面中的知识助手解决率口径 · 8 条返回</summary><pre>{
+  &quot;attemptedAt&quot;: &quot;2026-12-14T03:09:43.167Z&quot;,
+  &quot;id&quot;: &quot;demo-01&quot;,
+  &quot;targetSourceHits&quot;: [
+    &quot;3157c20e-754a-43c2-bed4-9f5cc584da7d&quot;,
+    &quot;e65a2497-a9dc-481a-b699-89dbf868890d&quot;
+  ],
+  &quot;targetEvidenceChecks&quot;: {
+    &quot;用户标记&quot;: true
+  },
+  &quot;query&quot;: &quot;陈予安 Pairly-Career-E2E-20261214 业务一面中的知识助手解决率口径&quot;,
+  &quot;recallId&quot;: &quot;4419506d-866e-48b2-ba41-61746fe71f51&quot;,
+  &quot;memoryCount&quot;: 8,
+  &quot;returnedIds&quot;: [
+    &quot;3157c20e-754a-43c2-bed4-9f5cc584da7d&quot;,
+    &quot;c7b97c3b-eacd-408c-955e-43950e6d9461&quot;,
+    &quot;e65a2497-a9dc-481a-b699-89dbf868890d&quot;,
+    &quot;7400109d-b7ed-4be0-b35c-700b979565a9&quot;,
+    &quot;1f972d8d-544e-4335-899e-b37e4aebc40d&quot;,
+    &quot;a5ec3781-153f-4a69-837e-946576e5c762&quot;,
+    &quot;c45d1785-9763-4414-bbc3-206c45cee8ff&quot;,
+    &quot;5beee3fa-681f-497b-ab89-01cf5855372e&quot;
+  ],
+  &quot;knownSourceHits&quot;: [
+    &quot;3157c20e-754a-43c2-bed4-9f5cc584da7d&quot;,
+    &quot;c7b97c3b-eacd-408c-955e-43950e6d9461&quot;,
+    &quot;e65a2497-a9dc-481a-b699-89dbf868890d&quot;,
+    &quot;7400109d-b7ed-4be0-b35c-700b979565a9&quot;,
+    &quot;1f972d8d-544e-4335-899e-b37e4aebc40d&quot;,
+    &quot;a5ec3781-153f-4a69-837e-946576e5c762&quot;,
+    &quot;c45d1785-9763-4414-bbc3-206c45cee8ff&quot;,
+    &quot;5beee3fa-681f-497b-ab89-01cf5855372e&quot;
+  ],
+  &quot;termChecks&quot;: {
+    &quot;用户标记&quot;: true
+  },
+  &quot;containsCaseMarker&quot;: true
+}</pre></details><details><summary>陈予安 Pairly-Career-E2E-20261214 数据面中的激活实验结果 · 8 条返回</summary><pre>{
+  &quot;attemptedAt&quot;: &quot;2026-12-14T03:09:43.780Z&quot;,
+  &quot;id&quot;: &quot;demo-02&quot;,
+  &quot;targetSourceHits&quot;: [
+    &quot;2ae8850c-ab11-4a92-9120-05f8073575e8&quot;,
+    &quot;5beee3fa-681f-497b-ab89-01cf5855372e&quot;
+  ],
+  &quot;targetEvidenceChecks&quot;: {
+    &quot;31%&quot;: true,
+    &quot;38%&quot;: true
+  },
+  &quot;query&quot;: &quot;陈予安 Pairly-Career-E2E-20261214 数据面中的激活实验结果&quot;,
+  &quot;recallId&quot;: &quot;41c9b79e-4c22-4cd8-b52f-dcd6e15bb959&quot;,
+  &quot;memoryCount&quot;: 8,
+  &quot;returnedIds&quot;: [
+    &quot;c7b97c3b-eacd-408c-955e-43950e6d9461&quot;,
+    &quot;2ae8850c-ab11-4a92-9120-05f8073575e8&quot;,
+    &quot;7400109d-b7ed-4be0-b35c-700b979565a9&quot;,
+    &quot;e65a2497-a9dc-481a-b699-89dbf868890d&quot;,
+    &quot;1f972d8d-544e-4335-899e-b37e4aebc40d&quot;,
+    &quot;a5ec3781-153f-4a69-837e-946576e5c762&quot;,
+    &quot;5beee3fa-681f-497b-ab89-01cf5855372e&quot;,
+    &quot;3157c20e-754a-43c2-bed4-9f5cc584da7d&quot;
+  ],
+  &quot;knownSourceHits&quot;: [
+    &quot;c7b97c3b-eacd-408c-955e-43950e6d9461&quot;,
+    &quot;2ae8850c-ab11-4a92-9120-05f8073575e8&quot;,
+    &quot;7400109d-b7ed-4be0-b35c-700b979565a9&quot;,
+    &quot;e65a2497-a9dc-481a-b699-89dbf868890d&quot;,
+    &quot;1f972d8d-544e-4335-899e-b37e4aebc40d&quot;,
+    &quot;a5ec3781-153f-4a69-837e-946576e5c762&quot;,
+    &quot;5beee3fa-681f-497b-ab89-01cf5855372e&quot;,
+    &quot;3157c20e-754a-43c2-bed4-9f5cc584da7d&quot;
+  ],
+  &quot;termChecks&quot;: {
+    &quot;31%&quot;: true,
+    &quot;38%&quot;: true
+  },
+  &quot;containsCaseMarker&quot;: true
+}</pre></details><details><summary>陈予安 Pairly-Career-E2E-20261214 产品二面回忆中的研发协作冲突 · 8 条返回</summary><pre>{
+  &quot;attemptedAt&quot;: &quot;2026-12-14T03:09:44.354Z&quot;,
+  &quot;id&quot;: &quot;demo-03&quot;,
+  &quot;targetSourceHits&quot;: [
+    &quot;bd087eaf-2028-48c4-ba57-dbeaa7bc75fb&quot;
+  ],
+  &quot;targetEvidenceChecks&quot;: {
+    &quot;三种&quot;: true
+  },
+  &quot;query&quot;: &quot;陈予安 Pairly-Career-E2E-20261214 产品二面回忆中的研发协作冲突&quot;,
+  &quot;recallId&quot;: &quot;773b4726-c555-47b1-ba01-81586593c7a4&quot;,
+  &quot;memoryCount&quot;: 8,
+  &quot;returnedIds&quot;: [
+    &quot;bd087eaf-2028-48c4-ba57-dbeaa7bc75fb&quot;,
+    &quot;c7b97c3b-eacd-408c-955e-43950e6d9461&quot;,
+    &quot;e65a2497-a9dc-481a-b699-89dbf868890d&quot;,
+    &quot;7400109d-b7ed-4be0-b35c-700b979565a9&quot;,
+    &quot;a5ec3781-153f-4a69-837e-946576e5c762&quot;,
+    &quot;1f972d8d-544e-4335-899e-b37e4aebc40d&quot;,
+    &quot;2ae8850c-ab11-4a92-9120-05f8073575e8&quot;,
+    &quot;5beee3fa-681f-497b-ab89-01cf5855372e&quot;
+  ],
+  &quot;knownSourceHits&quot;: [
+    &quot;bd087eaf-2028-48c4-ba57-dbeaa7bc75fb&quot;,
+    &quot;c7b97c3b-eacd-408c-955e-43950e6d9461&quot;,
+    &quot;e65a2497-a9dc-481a-b699-89dbf868890d&quot;,
+    &quot;7400109d-b7ed-4be0-b35c-700b979565a9&quot;,
+    &quot;a5ec3781-153f-4a69-837e-946576e5c762&quot;,
+    &quot;1f972d8d-544e-4335-899e-b37e4aebc40d&quot;,
+    &quot;2ae8850c-ab11-4a92-9120-05f8073575e8&quot;,
+    &quot;5beee3fa-681f-497b-ab89-01cf5855372e&quot;
+  ],
+  &quot;termChecks&quot;: {
+    &quot;三种&quot;: true
+  },
+  &quot;containsCaseMarker&quot;: true
+}</pre></details><details><summary>陈予安 Pairly-Career-E2E-20261214 负责人沟通后记下的首月目标 · 8 条返回</summary><pre>{
+  &quot;attemptedAt&quot;: &quot;2026-12-14T03:09:44.941Z&quot;,
+  &quot;id&quot;: &quot;demo-04&quot;,
+  &quot;targetSourceHits&quot;: [
+    &quot;a5ec3781-153f-4a69-837e-946576e5c762&quot;,
+    &quot;c45d1785-9763-4414-bbc3-206c45cee8ff&quot;
+  ],
+  &quot;targetEvidenceChecks&quot;: {
+    &quot;没记清&quot;: true
+  },
+  &quot;query&quot;: &quot;陈予安 Pairly-Career-E2E-20261214 负责人沟通后记下的首月目标&quot;,
+  &quot;recallId&quot;: &quot;eda2a9dd-0a46-434b-af12-e7be1e6480ac&quot;,
+  &quot;memoryCount&quot;: 8,
+  &quot;returnedIds&quot;: [
+    &quot;c7b97c3b-eacd-408c-955e-43950e6d9461&quot;,
+    &quot;a5ec3781-153f-4a69-837e-946576e5c762&quot;,
+    &quot;e65a2497-a9dc-481a-b699-89dbf868890d&quot;,
+    &quot;1f972d8d-544e-4335-899e-b37e4aebc40d&quot;,
+    &quot;7400109d-b7ed-4be0-b35c-700b979565a9&quot;,
+    &quot;c45d1785-9763-4414-bbc3-206c45cee8ff&quot;,
+    &quot;2ae8850c-ab11-4a92-9120-05f8073575e8&quot;,
+    &quot;5beee3fa-681f-497b-ab89-01cf5855372e&quot;
+  ],
+  &quot;knownSourceHits&quot;: [
+    &quot;c7b97c3b-eacd-408c-955e-43950e6d9461&quot;,
+    &quot;a5ec3781-153f-4a69-837e-946576e5c762&quot;,
+    &quot;e65a2497-a9dc-481a-b699-89dbf868890d&quot;,
+    &quot;1f972d8d-544e-4335-899e-b37e4aebc40d&quot;,
+    &quot;7400109d-b7ed-4be0-b35c-700b979565a9&quot;,
+    &quot;c45d1785-9763-4414-bbc3-206c45cee8ff&quot;,
+    &quot;2ae8850c-ab11-4a92-9120-05f8073575e8&quot;,
+    &quot;5beee3fa-681f-497b-ab89-01cf5855372e&quot;
+  ],
+  &quot;termChecks&quot;: {
+    &quot;没记清&quot;: true
+  },
+  &quot;containsCaseMarker&quot;: true
+}</pre></details><details><summary>陈予安 Pairly-Career-E2E-20261214 方案复面中评测方案的实施状态 · 8 条返回</summary><pre>{
+  &quot;attemptedAt&quot;: &quot;2026-12-14T03:09:45.501Z&quot;,
+  &quot;id&quot;: &quot;demo-05&quot;,
+  &quot;targetSourceHits&quot;: [
+    &quot;7400109d-b7ed-4be0-b35c-700b979565a9&quot;,
+    &quot;1f972d8d-544e-4335-899e-b37e4aebc40d&quot;
+  ],
+  &quot;targetEvidenceChecks&quot;: {
+    &quot;没有&quot;: true
+  },
+  &quot;query&quot;: &quot;陈予安 Pairly-Career-E2E-20261214 方案复面中评测方案的实施状态&quot;,
+  &quot;recallId&quot;: &quot;5651f9f6-09a3-43d7-ae95-afbeb73fe9f7&quot;,
+  &quot;memoryCount&quot;: 8,
+  &quot;returnedIds&quot;: [
+    &quot;7400109d-b7ed-4be0-b35c-700b979565a9&quot;,
+    &quot;c7b97c3b-eacd-408c-955e-43950e6d9461&quot;,
+    &quot;1f972d8d-544e-4335-899e-b37e4aebc40d&quot;,
+    &quot;e65a2497-a9dc-481a-b699-89dbf868890d&quot;,
+    &quot;a5ec3781-153f-4a69-837e-946576e5c762&quot;,
+    &quot;2ae8850c-ab11-4a92-9120-05f8073575e8&quot;,
+    &quot;c45d1785-9763-4414-bbc3-206c45cee8ff&quot;,
+    &quot;5beee3fa-681f-497b-ab89-01cf5855372e&quot;
+  ],
+  &quot;knownSourceHits&quot;: [
+    &quot;7400109d-b7ed-4be0-b35c-700b979565a9&quot;,
+    &quot;c7b97c3b-eacd-408c-955e-43950e6d9461&quot;,
+    &quot;1f972d8d-544e-4335-899e-b37e4aebc40d&quot;,
+    &quot;e65a2497-a9dc-481a-b699-89dbf868890d&quot;,
+    &quot;a5ec3781-153f-4a69-837e-946576e5c762&quot;,
+    &quot;2ae8850c-ab11-4a92-9120-05f8073575e8&quot;,
+    &quot;c45d1785-9763-4414-bbc3-206c45cee8ff&quot;,
+    &quot;5beee3fa-681f-497b-ab89-01cf5855372e&quot;
+  ],
+  &quot;termChecks&quot;: {
+    &quot;没有&quot;: true
+  },
+  &quot;containsCaseMarker&quot;: true
+}</pre></details></section><h2>3 · 云端学习和重做验证</h2><section><p>前四场用于学习，第五场的原文与参考总结没有进入首次学习输入。</p><p>任务编号 execution_f565f39f31454dd6aff754c492b1745f<br>状态 completed · 阶段 done · 进度 100%</p><details open><summary>实际测试结果</summary><pre>[
+  {
+    &quot;artifacts&quot;: [],
+    &quot;checks&quot;: [],
+    &quot;execution_id&quot;: &quot;execution_f565f39f31454dd6aff754c492b1745f&quot;,
+    &quot;id&quot;: &quot;test:execution_f565f39f31454dd6aff754c492b1745f:1:1:version_01bd2c6ba64648beb2f10af0cd43839b&quot;,
+    &quot;input_revision&quot;: 1,
+    &quot;reason&quot;: &quot;The model reached its tool limit before it could finish checking the Recipe.&quot;,
+    &quot;recipe_id&quot;: &quot;recipe_b3e04fb5e0be4733995b5b0410ed981e&quot;,
+    &quot;round&quot;: 1,
+    &quot;rubrics_version_id&quot;: &quot;version_fc61e5c21b5b49b5a03d41cac9c84a15&quot;,
+    &quot;score&quot;: null,
+    &quot;scores&quot;: [],
+    &quot;status&quot;: &quot;unverifiable&quot;,
+    &quot;version_id&quot;: &quot;version_01bd2c6ba64648beb2f10af0cd43839b&quot;
+  }
+]</pre></details><details><summary>完整云端任务状态</summary><pre>{
+  &quot;id&quot;: &quot;execution_f565f39f31454dd6aff754c492b1745f&quot;,
+  &quot;base_execution_id&quot;: null,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;stage&quot;: &quot;done&quot;,
+  &quot;input_revision&quot;: 1,
+  &quot;questions&quot;: [],
+  &quot;answers&quot;: {},
+  &quot;recipe_id&quot;: &quot;recipe_b3e04fb5e0be4733995b5b0410ed981e&quot;,
+  &quot;recipe_version_id&quot;: &quot;version_01bd2c6ba64648beb2f10af0cd43839b&quot;,
+  &quot;rubrics_version_id&quot;: &quot;version_fc61e5c21b5b49b5a03d41cac9c84a15&quot;,
+  &quot;test_results&quot;: [
+    {
+      &quot;artifacts&quot;: [],
+      &quot;checks&quot;: [],
+      &quot;execution_id&quot;: &quot;execution_f565f39f31454dd6aff754c492b1745f&quot;,
+      &quot;id&quot;: &quot;test:execution_f565f39f31454dd6aff754c492b1745f:1:1:version_01bd2c6ba64648beb2f10af0cd43839b&quot;,
+      &quot;input_revision&quot;: 1,
+      &quot;reason&quot;: &quot;The model reached its tool limit before it could finish checking the Recipe.&quot;,
+      &quot;recipe_id&quot;: &quot;recipe_b3e04fb5e0be4733995b5b0410ed981e&quot;,
+      &quot;round&quot;: 1,
+      &quot;rubrics_version_id&quot;: &quot;version_fc61e5c21b5b49b5a03d41cac9c84a15&quot;,
+      &quot;score&quot;: null,
+      &quot;scores&quot;: [],
+      &quot;status&quot;: &quot;unverifiable&quot;,
+      &quot;version_id&quot;: &quot;version_01bd2c6ba64648beb2f10af0cd43839b&quot;
+    }
+  ],
+  &quot;result&quot;: {
+    &quot;provisional&quot;: false,
+    &quot;published&quot;: false,
+    &quot;test_status&quot;: &quot;unverifiable&quot;
+  },
+  &quot;error&quot;: null,
+  &quot;created_at&quot;: 1797217321.0707006,
+  &quot;updated_at&quot;: 1797217774.9455304,
+  &quot;name&quot;: &quot;多场面试记录的结构化复盘生成（含非标准笔记与指标口径处理）&quot;,
+  &quot;progress_percent&quot;: 100,
+  &quot;evidence&quot;: [
+    {
+      &quot;path&quot;: &quot;context.md&quot;,
+      &quot;locator&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951/0&quot;,
+      &quot;role&quot;: &quot;context&quot;,
+      &quot;sha256&quot;: &quot;83e892bbfe4f64e1054613f35eb56a90edc6db634265eb7b1a0bc31c9d2194ad&quot;,
+      &quot;size&quot;: 1103
+    },
+    {
+      &quot;path&quot;: &quot;first-four-interviews.json&quot;,
+      &quot;locator&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951/1&quot;,
+      &quot;role&quot;: &quot;input&quot;,
+      &quot;sha256&quot;: &quot;31d47b2742ad8c0eb09b93c37eaebb6a40db6667c399a317b87a0e3197b31bdf&quot;,
+      &quot;size&quot;: 7204
+    },
+    {
+      &quot;path&quot;: &quot;fictional-resume.md&quot;,
+      &quot;locator&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951/2&quot;,
+      &quot;role&quot;: &quot;reference&quot;,
+      &quot;sha256&quot;: &quot;39dca8000f78a2105e26cd6acf8345f7147eb6434b7be03e5e98bfe6f657c399&quot;,
+      &quot;size&quot;: 3273
+    },
+    {
+      &quot;path&quot;: &quot;accepted-review-reference.json&quot;,
+      &quot;locator&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951/3&quot;,
+      &quot;role&quot;: &quot;artifact&quot;,
+      &quot;sha256&quot;: &quot;95048e7b6eb6f92f7d890cb692596bee56100e77769eacd1fb0fde1de4ee5071&quot;,
+      &quot;size&quot;: 4007
+    },
+    {
+      &quot;path&quot;: &quot;acceptance.md&quot;,
+      &quot;locator&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951/4&quot;,
+      &quot;role&quot;: &quot;feedback&quot;,
+      &quot;sha256&quot;: &quot;c18df483a54fb18e80de213364b129f1804619697f76b018503d2918cad14e65&quot;,
+      &quot;size&quot;: 300
+    }
+  ]
+}</pre></details></section><h2>4 · CoSens 新生成的方法与评分标准</h2><section><h3>方法正文</h3><pre># 多场面试记录的结构化复盘生成
+
+## 0. 适用与边界
+
+- 输入：{{简历或项目材料}}（含项目背景、行动、结果、口径与限制说明）+ {{面试记录集合}}（每场至少含 interview id、岗位/JD、日期、记录类型、原文）。
+- 记录类型可为：**带时间戳的转录**、**事后总结**、**无时间戳的发散笔记/随手记**；三者证据强度不同，不得等同处理。
+- 若材料带有虚构测试、演示角色或&quot;非账户持有者&quot;声明，保留该声明，不把材料内容当作账户持有者的真实履历或偏好。
+- 全流程只做**信息整理与表达方法提炼**：不改写原始事实，不补写数字、经历、面试官评价、录用结果或薪资。
+- 参考样例（若有）只用于学习方法与结构，不得复制、改写后当作本次交付物，也不得作为结论来源。
+
+## 1. 建立材料清单与证据强度分级
+
+1. 为每场面试建立条目：`interview id` / 岗位与 JD 要点 / 日期 / 记录类型 / 记录完整度。
+2. 按证据强度分级，并在复盘中显式标注：
+   - **转录级**：有说话人与时间戳，可逐句引用。
+   - **总结级**：事后回忆，通常含&quot;我记得&quot;&quot;大概&quot;&quot;不是原话&quot;等标记，只能作为回忆大意引用。
+   - **笔记级**：随手记、条列、断句、夹杂情绪与自我怀疑，主题可提炼，细节不可当事实。
+3. 同一事实若只在弱材料中出现，必须写明&quot;据笔记/回忆，未在转录中确认&quot;。
+
+## 2. 抽取事实并做来源分层
+
+对每一条写入复盘的内容，用统一标记注明来源性质：
+
+- `[本人陈述]` 面试者当时的说法（可能在后续被本人修正，两版都要保留）。
+- `[面试官原话]` 有转录支持的原话引用。
+- `[回忆大意]` 事后回忆，非逐字。
+- `[情绪]` 疲惫、焦虑、心虚等主观感受。
+- `[推测]` 面试者或你做的推断，须写明推断依据。
+
+规则：
+
+- 任何结论都必须能回溯到文中片段；无片段的判断不写，或改写为待澄清问题。
+- 面试者当场自我更正过的表述（如先说错的指标说法），记录为&quot;当场更正&quot;，不要只保留错误版本，也不要隐藏更正前的说法。
+- 简历与面试口述不一致时，并列呈现并列为待澄清项，不得自行择一。
+
+## 3. 界定责任边界
+
+- 区分：本人独立完成、与谁协作完成、由其他团队/角色负责（如算法、数据、设计、运营）。
+- 描述项目成果时，同时写明&quot;哪些环节不由本人负责&quot;；描述问题时同样不得把他人环节的问题归到本人，或反之。
+- 不得把团队成果整体表述为个人成果，也不得把本人负责的设计工作降级为无关。
+
+## 4. 指标口径与因果/完成状态核验
+
+逐项检查材料中的每个数字：
+
+1. **定义**：分子、分母、统计窗口、实验单位（用户/团队/会话等）是否可说明；说不清就写&quot;口径未确认&quot;。
+2. **差值表述**：两个百分比之差的正确表述是&quot;从 A% 到 B%，相差 B−A **个百分点**&quot;，必要时另注相对提升。**不得**写成&quot;提升（B−A）%&quot;，也不得混用两种口径。
+3. **主观指标与客观指标**：用户标记类指标（如&quot;用户标记已解决&quot;）不等于客观正确率，不得互换或合并陈述。
+4. **统计判断**：未预先估算样本量、未做显著性检验时，只能写&quot;观察到变化&quot;，**不得**使用&quot;显著&quot;&quot;验证成功&quot;&quot;证明有效&quot;等词。
+5. **因果限制**：仅有前后对比、无对照组或存在同期并行改动时，明确写&quot;无法归因于该功能&quot;，并列出已知的并行因素。
+6. **完成状态**：尚未上线、尚未完成标注、尚未补做的分析，一律写为**待办/提案**并标注所需条件；不得写成已落地成果。部分完成的样本量要写清完成数与总数。
+7. **汇总指标**：只给平均值时，标注缺少中位数、分位数或按类型拆分，并列为待核对项。
+
+全部数字类结论在复盘中成对出现&quot;数值 + 口径/限制&quot;。
+
+## 5. 逐场成节（固定五要素）
+
+每场面试单独成节，标题含 `interview id`、岗位与日期，并**必须**覆盖下列五项，且每项至少附一条短原文片段（≤1 句，可截断加&quot;……&quot;）：
+
+1. **核心问题**：面试官追问的主线是什么（用问题原话或回忆大意支撑）。若为笔记级材料，写成&quot;据笔记提炼的主题&quot;。
+2. **已体现能力**：当场有证据支撑的能力点，标明证据强度。
+3. **待补问题**：回答停在哪、缺哪个环节的证据或结构。
+4. **下一步准备建议**：必须可执行——指向可完成的产出物（如一页方案、一段 90 秒讲述、一次原始数据核对）、明确顺序或优先级，以及需向面试方确认的具体问题。
+5. **未确认信息**：轮次安排、评价标准、薪资、模糊回忆的具体含义、面试官反馈的准确措辞等，逐条列出，**不得**填补为确定结论。
+
+## 6. 情绪、回忆与职业方向的处理
+
+- 疲惫、情绪波动、连续面试后的自我怀疑，单列为&quot;状态&quot;信息，不与能力结论绑定。
+- 由疲劳或模糊回忆得出的方向判断（是否转岗、团队是否有成长空间、是否适合某类岗位），写为**待澄清**，附上需要进一步询问的问题。
+- 不因单场或单日情绪给出确定性职业建议；可在复盘末尾给出&quot;下一次只做一件事&quot;的最小行动，并明确暂不据此调整求职方向。
+
+## 7. 提炼可迁移的方法
+
+- 方法仅限**面试准备与表达方法**，例如：项目案例的&quot;问题—我的决定—删掉的范围—结果&quot;结构；指标口径的固定说法；反问清单；实验设计模板的要素。
+- 方法必须能在**另一场新面试**上直接复用，写成步骤或模板，而不是针对本场事件的叙述。
+- 严禁据此生成面试者原本没有的经历、项目或数字；需要先核对原始数据的，写成核对任务。
+
+## 8. 输出结构
+
+- 建议整体结构：`材料与证据强度说明` → `跨场概览（可选）` → `逐场复盘（每场五要素）` → `跨场可迁移方法与下一步` → `待确认信息汇总`。
+- 结构化字段（Markdown 或 JSON 均可）至少包含每场的：`id`、`岗位/日期`、`记录类型与证据强度`、`核心问题`、`已体现能力`、`待补问题`、`准备建议`、`未确认信息`、`原文片段`。
+- 可直接使用 `references/复盘输出模板.md` 作为骨架；使用 `references/自检清单.md` 逐条核验。
+
+## 9. 验证（不得以例行核验替代）
+
+1. 按本次输入的简历与面试记录**重新生成**一份新复盘；不接受复制、改写既有接受样例或&quot;结构看起来一致&quot;作为通过依据。
+2. 用第 9 步的自检清单逐项打勾，并对每个不达标项回到对应步骤修订（如指标口径回到第 4 步、证据分层回到第 2 步）。
+3. 以重做结果的评分判定是否达标（默认阈值：通过项占比 ≥ 0.8，且所有&quot;事实忠实&quot;&quot;指标口径&quot;&quot;因果/完成状态限制&quot;类项必须通过）。
+4. 记录未达标项及修订动作；无法从现有材料确认的内容保留为待确认，不得为凑分而补写事实。
+5. 若本次输入包含新的记录类型或新的指标口径问题，更新自检清单，但不改变已确立的硬性规则。
+
+## 禁用清单
+
+- 虚构面试官评价、录用结果、薪资、轮次或面试者未提供的经历与数字。
+- 把百分比差值写成&quot;提升 X%&quot;，或把无统计检验的观察写成&quot;显著&quot;。
+- 把未上线的评测方案、未完成的标注或待补分析写成已落地成果。
+- 把疲惫或模糊回忆升级为职业结论。
+- 引用、照搬参考样例的结论作为本次结果。
+</pre><h3>评分标准</h3><ul><li><b>fact_fidelity</b><br>复盘内容完全以提供的简历与各场面试原始记录为依据：不改写原始事实，不虚构面试官的评价、录用结果、薪资或面试者未提供的经历与数字。</li><li><b>source_stratification</b><br>对每处信息标明其来源性质，明确区分面试者本人陈述、面试官原话、事后回忆的大意、情绪表达与推测，并在描述项目成果与问题时界定个人责任边界（例如哪些环节由其他团队负责）。</li><li><b>per_interview_coverage</b><br>每场面试单独成节，均覆盖核心问题、已体现能力、待补问题、下一步准备建议与未确认信息五项要素，并标注该场的 interview id 及简短原文证据片段。</li><li><b>metric_expression</b><br>涉及比例类指标时按正确口径表述：两个百分比之间的差值以“个百分点”表述（如从 31% 到 38% 为 7 个百分点，必要时另注相对提升），不得写成“提升 7%”，也不得把无统计检验的观察描述为“显著”。</li><li><b>causal_and_status_limits</b><br>保留因果与完成状态限制：仅有前后对比、无对照组或未做样本量与显著性判断时，只报告观察到的变化而不下因果结论；尚未上线的评测方案或补做分析写为待办或提案，不写成已落地成果。</li><li><b>no_emotional_overreading</b><br>不把疲惫、情绪波动或记忆模糊的材料升级为职业结论：对方向选择、团队与成长空间的判断须标注为待澄清，不得据此给出确定性建议。</li><li><b>actionable_prep_and_uncertainties</b><br>每场面试的准备建议均具体可执行（指向可完成的练习、材料或需向面试方确认的具体问题），并保留未确认信息（如轮次安排、评价标准、模糊回忆的具体含义），不将其填补为确定结论。</li><li><b>nonstandard_notes</b><br>能够处理非标准笔记：对无时间戳的随笔、发散笔记、情绪化记录等材料，仍提炼出该场主题与可执行要点，并说明其证据强度弱于转录（如属回忆大意）。</li><li><b>self_derived_rubric_and_method</b><br>评分标准与可复用方法由本次输入的简历与面试记录自主提炼，不照搬、引用或依赖提供的示例复盘与示例答案作为结论来源。</li><li><b>transferable_method_only</b><br>提炼的方法限于面试准备与表达方法，可在另一场新面试上复用；不得据此生成面试者原本没有的经历、项目或数字。</li><li><b>fresh_verified_deliverable</b><br>交付物是针对本次输入新生成的复盘，而非复制或改写已有接受样例；其质量以重做结果按评分标准判定的分数为准，例行核验不视为通过。</li></ul><details><summary>实际版本、来源证据和发布标志</summary><pre>{
+  &quot;method&quot;: {
+    &quot;id&quot;: &quot;recipe_b3e04fb5e0be4733995b5b0410ed981e&quot;,
+    &quot;active_version_id&quot;: null,
+    &quot;version&quot;: {
+      &quot;content&quot;: {
+        &quot;description&quot;: &quot;用于把一份简历/项目材料与多场面试的原始记录（带时间戳的转录、事后总结、无时间戳的发散笔记或情绪化记录）整理成逐场结构化复盘：标明每处信息来源性质与个人责任边界，核对指标口径与因果限制，保留未确认信息，并给出可执行、可迁移到下一场面试的准备建议。适用于求职复盘、面试准备迭代与辅导交付。&quot;,
+        &quot;instructions&quot;: &quot;# 多场面试记录的结构化复盘生成\n\n## 0. 适用与边界\n\n- 输入：{{简历或项目材料}}（含项目背景、行动、结果、口径与限制说明）+ {{面试记录集合}}（每场至少含 interview id、岗位/JD、日期、记录类型、原文）。\n- 记录类型可为：**带时间戳的转录**、**事后总结**、**无时间戳的发散笔记/随手记**；三者证据强度不同，不得等同处理。\n- 若材料带有虚构测试、演示角色或\&quot;非账户持有者\&quot;声明，保留该声明，不把材料内容当作账户持有者的真实履历或偏好。\n- 全流程只做**信息整理与表达方法提炼**：不改写原始事实，不补写数字、经历、面试官评价、录用结果或薪资。\n- 参考样例（若有）只用于学习方法与结构，不得复制、改写后当作本次交付物，也不得作为结论来源。\n\n## 1. 建立材料清单与证据强度分级\n\n1. 为每场面试建立条目：`interview id` / 岗位与 JD 要点 / 日期 / 记录类型 / 记录完整度。\n2. 按证据强度分级，并在复盘中显式标注：\n   - **转录级**：有说话人与时间戳，可逐句引用。\n   - **总结级**：事后回忆，通常含\&quot;我记得\&quot;\&quot;大概\&quot;\&quot;不是原话\&quot;等标记，只能作为回忆大意引用。\n   - **笔记级**：随手记、条列、断句、夹杂情绪与自我怀疑，主题可提炼，细节不可当事实。\n3. 同一事实若只在弱材料中出现，必须写明\&quot;据笔记/回忆，未在转录中确认\&quot;。\n\n## 2. 抽取事实并做来源分层\n\n对每一条写入复盘的内容，用统一标记注明来源性质：\n\n- `[本人陈述]` 面试者当时的说法（可能在后续被本人修正，两版都要保留）。\n- `[面试官原话]` 有转录支持的原话引用。\n- `[回忆大意]` 事后回忆，非逐字。\n- `[情绪]` 疲惫、焦虑、心虚等主观感受。\n- `[推测]` 面试者或你做的推断，须写明推断依据。\n\n规则：\n\n- 任何结论都必须能回溯到文中片段；无片段的判断不写，或改写为待澄清问题。\n- 面试者当场自我更正过的表述（如先说错的指标说法），记录为\&quot;当场更正\&quot;，不要只保留错误版本，也不要隐藏更正前的说法。\n- 简历与面试口述不一致时，并列呈现并列为待澄清项，不得自行择一。\n\n## 3. 界定责任边界\n\n- 区分：本人独立完成、与谁协作完成、由其他团队/角色负责（如算法、数据、设计、运营）。\n- 描述项目成果时，同时写明\&quot;哪些环节不由本人负责\&quot;；描述问题时同样不得把他人环节的问题归到本人，或反之。\n- 不得把团队成果整体表述为个人成果，也不得把本人负责的设计工作降级为无关。\n\n## 4. 指标口径与因果/完成状态核验\n\n逐项检查材料中的每个数字：\n\n1. **定义**：分子、分母、统计窗口、实验单位（用户/团队/会话等）是否可说明；说不清就写\&quot;口径未确认\&quot;。\n2. **差值表述**：两个百分比之差的正确表述是\&quot;从 A% 到 B%，相差 B−A **个百分点**\&quot;，必要时另注相对提升。**不得**写成\&quot;提升（B−A）%\&quot;，也不得混用两种口径。\n3. **主观指标与客观指标**：用户标记类指标（如\&quot;用户标记已解决\&quot;）不等于客观正确率，不得互换或合并陈述。\n4. **统计判断**：未预先估算样本量、未做显著性检验时，只能写\&quot;观察到变化\&quot;，**不得**使用\&quot;显著\&quot;\&quot;验证成功\&quot;\&quot;证明有效\&quot;等词。\n5. **因果限制**：仅有前后对比、无对照组或存在同期并行改动时，明确写\&quot;无法归因于该功能\&quot;，并列出已知的并行因素。\n6. **完成状态**：尚未上线、尚未完成标注、尚未补做的分析，一律写为**待办/提案**并标注所需条件；不得写成已落地成果。部分完成的样本量要写清完成数与总数。\n7. **汇总指标**：只给平均值时，标注缺少中位数、分位数或按类型拆分，并列为待核对项。\n\n全部数字类结论在复盘中成对出现\&quot;数值 + 口径/限制\&quot;。\n\n## 5. 逐场成节（固定五要素）\n\n每场面试单独成节，标题含 `interview id`、岗位与日期，并**必须**覆盖下列五项，且每项至少附一条短原文片段（≤1 句，可截断加\&quot;……\&quot;）：\n\n1. **核心问题**：面试官追问的主线是什么（用问题原话或回忆大意支撑）。若为笔记级材料，写成\&quot;据笔记提炼的主题\&quot;。\n2. **已体现能力**：当场有证据支撑的能力点，标明证据强度。\n3. **待补问题**：回答停在哪、缺哪个环节的证据或结构。\n4. **下一步准备建议**：必须可执行——指向可完成的产出物（如一页方案、一段 90 秒讲述、一次原始数据核对）、明确顺序或优先级，以及需向面试方确认的具体问题。\n5. **未确认信息**：轮次安排、评价标准、薪资、模糊回忆的具体含义、面试官反馈的准确措辞等，逐条列出，**不得**填补为确定结论。\n\n## 6. 情绪、回忆与职业方向的处理\n\n- 疲惫、情绪波动、连续面试后的自我怀疑，单列为\&quot;状态\&quot;信息，不与能力结论绑定。\n- 由疲劳或模糊回忆得出的方向判断（是否转岗、团队是否有成长空间、是否适合某类岗位），写为**待澄清**，附上需要进一步询问的问题。\n- 不因单场或单日情绪给出确定性职业建议；可在复盘末尾给出\&quot;下一次只做一件事\&quot;的最小行动，并明确暂不据此调整求职方向。\n\n## 7. 提炼可迁移的方法\n\n- 方法仅限**面试准备与表达方法**，例如：项目案例的\&quot;问题—我的决定—删掉的范围—结果\&quot;结构；指标口径的固定说法；反问清单；实验设计模板的要素。\n- 方法必须能在**另一场新面试**上直接复用，写成步骤或模板，而不是针对本场事件的叙述。\n- 严禁据此生成面试者原本没有的经历、项目或数字；需要先核对原始数据的，写成核对任务。\n\n## 8. 输出结构\n\n- 建议整体结构：`材料与证据强度说明` → `跨场概览（可选）` → `逐场复盘（每场五要素）` → `跨场可迁移方法与下一步` → `待确认信息汇总`。\n- 结构化字段（Markdown 或 JSON 均可）至少包含每场的：`id`、`岗位/日期`、`记录类型与证据强度`、`核心问题`、`已体现能力`、`待补问题`、`准备建议`、`未确认信息`、`原文片段`。\n- 可直接使用 `references/复盘输出模板.md` 作为骨架；使用 `references/自检清单.md` 逐条核验。\n\n## 9. 验证（不得以例行核验替代）\n\n1. 按本次输入的简历与面试记录**重新生成**一份新复盘；不接受复制、改写既有接受样例或\&quot;结构看起来一致\&quot;作为通过依据。\n2. 用第 9 步的自检清单逐项打勾，并对每个不达标项回到对应步骤修订（如指标口径回到第 4 步、证据分层回到第 2 步）。\n3. 以重做结果的评分判定是否达标（默认阈值：通过项占比 ≥ 0.8，且所有\&quot;事实忠实\&quot;\&quot;指标口径\&quot;\&quot;因果/完成状态限制\&quot;类项必须通过）。\n4. 记录未达标项及修订动作；无法从现有材料确认的内容保留为待确认，不得为凑分而补写事实。\n5. 若本次输入包含新的记录类型或新的指标口径问题，更新自检清单，但不改变已确立的硬性规则。\n\n## 禁用清单\n\n- 虚构面试官评价、录用结果、薪资、轮次或面试者未提供的经历与数字。\n- 把百分比差值写成\&quot;提升 X%\&quot;，或把无统计检验的观察写成\&quot;显著\&quot;。\n- 把未上线的评测方案、未完成的标注或待补分析写成已落地成果。\n- 把疲惫或模糊回忆升级为职业结论。\n- 引用、照搬参考样例的结论作为本次结果。\n&quot;,
+        &quot;name&quot;: &quot;多场面试记录的结构化复盘生成（含非标准笔记与指标口径处理）&quot;,
+        &quot;resources&quot;: [
+          {
+            &quot;content&quot;: &quot;# 面试复盘输出模板\n\n&gt; 用法：按场次复制“单场复盘”小节；尖括号内为执行时填入的占位内容，不得预填事实。\n\n## 材料与证据强度说明\n\n- 简历/项目材料：&lt;材料名称与覆盖范围&gt;\n- 面试记录：&lt;场次数&gt;；记录类型分布：&lt;转录级 n 场 / 总结级 n 场 / 笔记级 n 场&gt;\n- 证据强度约定：转录级可逐句引用；总结级仅作回忆大意；笔记级仅提炼主题，细节不作事实。\n- 使用声明：&lt;如有虚构测试/演示角色/非账户持有者声明，原文保留&gt;\n\n## 跨场概览（可选）\n\n| interview id | 岗位 | 日期 | 记录类型 | 主线主题 | 主要缺口 |\n| --- | --- | --- | --- | --- | --- |\n| &lt;id&gt; | &lt;岗位&gt; | &lt;日期&gt; | &lt;转录/总结/笔记&gt; | &lt;主题&gt; | &lt;缺口&gt; |\n\n## 单场复盘\n\n### &lt;interview id&gt;｜&lt;岗位&gt;｜&lt;日期&gt;\n\n- 记录类型与证据强度：&lt;转录级/总结级/笔记级&gt;；&lt;完整度说明&gt;\n\n#### 1. 核心问题\n\n- &lt;面试官追问的主线&gt;\n  - 原文片段：「&lt;≤1 句原文&gt;」（来源性质：&lt;面试官原话/回忆大意/笔记&gt;）\n\n#### 2. 已体现能力\n\n- &lt;能力点&gt;（来源性质：&lt;本人陈述/面试官原话/回忆大意&gt;；证据强度：&lt;强/中/弱&gt;）\n  - 原文片段：「&lt;≤1 句原文&gt;」\n\n#### 3. 待补问题\n\n- &lt;回答缺口与缺失环节&gt;\n  - 原文片段：「&lt;≤1 句原文&gt;」\n\n#### 4. 下一步准备建议\n\n- [ ] &lt;可完成的产出物，如“一页 &lt;主题&gt; 方案：错误分类、样本、验收流程、上线门槛”&gt;\n- [ ] &lt;可完成的练习，如“90 秒项目讲述：问题—我的决定—删掉的范围—结果”&gt;\n- [ ] &lt;需核对的数据或材料&gt;\n- [ ] 需向面试方确认：&lt;问题 1&gt;；&lt;问题 2&gt;\n\n#### 5. 未确认信息\n\n- &lt;未确认项&gt;：&lt;为什么无法确认，需通过什么方式澄清&gt;\n\n## 跨场可迁移方法\n\n- &lt;方法名&gt;：&lt;可复用到任意新面试的步骤/模板，不含本场特有事实&gt;\n\n## 待确认信息汇总\n\n- &lt;跨场共性问题、轮次安排、评价标准、薪资、模糊回忆含义&gt;\n\n## 验证记录\n\n- 本次结果来源：&lt;本次输入新生成&gt;\n- 自检结果：通过 &lt;n&gt;/&lt;总数&gt;；必过项：事实忠实 &lt;通过/不通过&gt;、指标口径 &lt;通过/不通过&gt;、因果与完成状态限制 &lt;通过/不通过&gt;\n- 未达标项与修订动作：&lt;逐条&gt;\n&quot;,
+            &quot;path&quot;: &quot;references/复盘输出模板.md&quot;
+          },
+          {
+            &quot;content&quot;: &quot;# 复盘交付自检清单\n\n对每个交付项逐条打勾；标注“必过”的条目任何一项不通过，即整体不通过。\n\n## A. 事实与证据\n\n1. [必过] 事实忠实：每条事实都能在提供的简历或面试记录中找到依据；无虚构的面试官评价、录用结果、薪资、轮次或未提供的经历与数字。\n2. [必过] 来源分层：明确区分本人陈述、面试官原话、回忆大意、情绪表达与推测；引用片段未与上述来源错位。\n3. 责任边界：项目成果与问题均写明本人/协作/他人负责的环节。\n4. 自相矛盾的处理：本人当场更正过的说法、简历与口述不一致处，并列呈现并列入待确认。\n\n## B. 指标与因果\n\n5. [必过] 百分点表述：两个百分比之差写作“从 A% 到 B%，相差 N 个百分点”，未写成“提升 N%”；必要时另注相对提升。\n6. [必过] 未做样本量估算或显著性检验时，未出现“显著”“验证成功”“证明有效”。\n7. [必过] 因果限制：无对照组或存在同期并行改动时，写明无法归因，并列出并行因素。\n8. [必过] 完成状态：未上线/未完成/待补的分析写为待办或提案，标明所需条件与完成数量。\n9. 主观指标未被当作客观正确率；汇总指标只有平均值时已标注分布缺失。\n\n## C. 覆盖与结构\n\n10. [必过] 逐场成节：每场均含核心问题、已体现能力、待补问题、下一步准备、未确认信息五项。\n11. [必过] 每场标注 interview id，并附至少一条短原文片段。\n12. [必过] 每场都有可执行建议：指向具体产出物、练习或需向面试方确认的问题。\n13. [必过] 未确认信息被保留，未被填补为结论。\n\n## D. 情绪与非标准材料\n\n14. [必过] 未把疲惫、情绪或模糊回忆升级为职业结论；相关判断标注为待澄清。\n15. [必过] 非标准笔记（无时间戳、条列、发散、情绪化）提炼出了主题与可执行要点，并声明证据强度弱于转录。\n\n## E. 方法与合规\n\n16. [必过] 提炼的方法仅限面试准备与表达方法，可在新一场面试复用；未据此生成原有材料中不存在的经历或数字。\n17. [必过] 评分标准与方法来自本次输入自主提炼，未照搬参考样例的结论。\n18. [必过] 交付物为本次输入新生成，非复制或改写既有接受样例。\n19. [必过] 验证以重做结果按清单评分判定；例行核验、结构相似或“已有样例”不算通过。\n\n## 评分\n\n- 通过率 = 通过项数 / 总项数；默认达标线 ≥ 0.8。\n- 任一“必过”项不通过，则整体不通过，须回到对应步骤修订后重新评分。\n&quot;,
+            &quot;path&quot;: &quot;references/自检清单.md&quot;
+          }
+        ]
+      },
+      &quot;created_at&quot;: 1797217440.167986,
+      &quot;id&quot;: &quot;version_01bd2c6ba64648beb2f10af0cd43839b&quot;,
+      &quot;number&quot;: 1,
+      &quot;object_id&quot;: &quot;recipe_b3e04fb5e0be4733995b5b0410ed981e&quot;,
+      &quot;provenance&quot;: {
+        &quot;execution_id&quot;: &quot;execution_f565f39f31454dd6aff754c492b1745f&quot;,
+        &quot;input_revision&quot;: 1,
+        &quot;rubrics_version_id&quot;: &quot;version_fc61e5c21b5b49b5a03d41cac9c84a15&quot;
+      },
+      &quot;archived&quot;: false,
+      &quot;file_id&quot;: null,
+      &quot;object_storage_path&quot;: null,
+      &quot;package_sha256&quot;: null,
+      &quot;service_state&quot;: null,
+      &quot;service_sync&quot;: null,
+      &quot;publication_state&quot;: null,
+      &quot;artifact_format&quot;: &quot;friday-markdown-recipe-v1&quot;,
+      &quot;artifact_schema_version&quot;: null
+    }
+  },
+  &quot;rubrics&quot;: {
+    &quot;content&quot;: {
+      &quot;criteria&quot;: [
+        {
+          &quot;description&quot;: &quot;复盘内容完全以提供的简历与各场面试原始记录为依据：不改写原始事实，不虚构面试官的评价、录用结果、薪资或面试者未提供的经历与数字。&quot;,
+          &quot;evidence&quot;: [
+            {
+              &quot;locator&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951/0&quot;,
+              &quot;material_id&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951&quot;
+            },
+            {
+              &quot;locator&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951/4&quot;,
+              &quot;material_id&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951&quot;
+            }
+          ],
+          &quot;id&quot;: &quot;fact_fidelity&quot;,
+          &quot;required&quot;: true,
+          &quot;source&quot;: &quot;user_feedback&quot;
+        },
+        {
+          &quot;description&quot;: &quot;对每处信息标明其来源性质，明确区分面试者本人陈述、面试官原话、事后回忆的大意、情绪表达与推测，并在描述项目成果与问题时界定个人责任边界（例如哪些环节由其他团队负责）。&quot;,
+          &quot;evidence&quot;: [
+            {
+              &quot;locator&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951/4&quot;,
+              &quot;material_id&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951&quot;
+            },
+            {
+              &quot;locator&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951/0&quot;,
+              &quot;material_id&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951&quot;
+            }
+          ],
+          &quot;id&quot;: &quot;source_stratification&quot;,
+          &quot;required&quot;: true,
+          &quot;source&quot;: &quot;user_feedback&quot;
+        },
+        {
+          &quot;description&quot;: &quot;每场面试单独成节，均覆盖核心问题、已体现能力、待补问题、下一步准备建议与未确认信息五项要素，并标注该场的 interview id 及简短原文证据片段。&quot;,
+          &quot;evidence&quot;: [
+            {
+              &quot;locator&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951/0&quot;,
+              &quot;material_id&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951&quot;
+            },
+            {
+              &quot;locator&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951/4&quot;,
+              &quot;material_id&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951&quot;
+            }
+          ],
+          &quot;id&quot;: &quot;per_interview_coverage&quot;,
+          &quot;required&quot;: true,
+          &quot;source&quot;: &quot;user_feedback&quot;
+        },
+        {
+          &quot;description&quot;: &quot;涉及比例类指标时按正确口径表述：两个百分比之间的差值以“个百分点”表述（如从 31% 到 38% 为 7 个百分点，必要时另注相对提升），不得写成“提升 7%”，也不得把无统计检验的观察描述为“显著”。&quot;,
+          &quot;evidence&quot;: [
+            {
+              &quot;locator&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951/0&quot;,
+              &quot;material_id&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951&quot;
+            },
+            {
+              &quot;locator&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951/4&quot;,
+              &quot;material_id&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951&quot;
+            }
+          ],
+          &quot;id&quot;: &quot;metric_expression&quot;,
+          &quot;required&quot;: true,
+          &quot;source&quot;: &quot;user_feedback&quot;
+        },
+        {
+          &quot;description&quot;: &quot;保留因果与完成状态限制：仅有前后对比、无对照组或未做样本量与显著性判断时，只报告观察到的变化而不下因果结论；尚未上线的评测方案或补做分析写为待办或提案，不写成已落地成果。&quot;,
+          &quot;evidence&quot;: [
+            {
+              &quot;locator&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951/0&quot;,
+              &quot;material_id&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951&quot;
+            },
+            {
+              &quot;locator&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951/4&quot;,
+              &quot;material_id&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951&quot;
+            }
+          ],
+          &quot;id&quot;: &quot;causal_and_status_limits&quot;,
+          &quot;required&quot;: true,
+          &quot;source&quot;: &quot;user_feedback&quot;
+        },
+        {
+          &quot;description&quot;: &quot;不把疲惫、情绪波动或记忆模糊的材料升级为职业结论：对方向选择、团队与成长空间的判断须标注为待澄清，不得据此给出确定性建议。&quot;,
+          &quot;evidence&quot;: [
+            {
+              &quot;locator&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951/0&quot;,
+              &quot;material_id&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951&quot;
+            }
+          ],
+          &quot;id&quot;: &quot;no_emotional_overreading&quot;,
+          &quot;required&quot;: true,
+          &quot;source&quot;: &quot;user_feedback&quot;
+        },
+        {
+          &quot;description&quot;: &quot;每场面试的准备建议均具体可执行（指向可完成的练习、材料或需向面试方确认的具体问题），并保留未确认信息（如轮次安排、评价标准、模糊回忆的具体含义），不将其填补为确定结论。&quot;,
+          &quot;evidence&quot;: [
+            {
+              &quot;locator&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951/4&quot;,
+              &quot;material_id&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951&quot;
+            }
+          ],
+          &quot;id&quot;: &quot;actionable_prep_and_uncertainties&quot;,
+          &quot;required&quot;: true,
+          &quot;source&quot;: &quot;user_feedback&quot;
+        },
+        {
+          &quot;description&quot;: &quot;能够处理非标准笔记：对无时间戳的随笔、发散笔记、情绪化记录等材料，仍提炼出该场主题与可执行要点，并说明其证据强度弱于转录（如属回忆大意）。&quot;,
+          &quot;evidence&quot;: [
+            {
+              &quot;locator&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951/4&quot;,
+              &quot;material_id&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951&quot;
+            },
+            {
+              &quot;locator&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951/1&quot;,
+              &quot;material_id&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951&quot;
+            }
+          ],
+          &quot;id&quot;: &quot;nonstandard_notes&quot;,
+          &quot;required&quot;: true,
+          &quot;source&quot;: &quot;user_feedback&quot;
+        },
+        {
+          &quot;description&quot;: &quot;评分标准与可复用方法由本次输入的简历与面试记录自主提炼，不照搬、引用或依赖提供的示例复盘与示例答案作为结论来源。&quot;,
+          &quot;evidence&quot;: [
+            {
+              &quot;locator&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951/0&quot;,
+              &quot;material_id&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951&quot;
+            }
+          ],
+          &quot;id&quot;: &quot;self_derived_rubric_and_method&quot;,
+          &quot;required&quot;: true,
+          &quot;source&quot;: &quot;user_feedback&quot;
+        },
+        {
+          &quot;description&quot;: &quot;提炼的方法限于面试准备与表达方法，可在另一场新面试上复用；不得据此生成面试者原本没有的经历、项目或数字。&quot;,
+          &quot;evidence&quot;: [
+            {
+              &quot;locator&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951/0&quot;,
+              &quot;material_id&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951&quot;
+            }
+          ],
+          &quot;id&quot;: &quot;transferable_method_only&quot;,
+          &quot;required&quot;: true,
+          &quot;source&quot;: &quot;user_feedback&quot;
+        },
+        {
+          &quot;description&quot;: &quot;交付物是针对本次输入新生成的复盘，而非复制或改写已有接受样例；其质量以重做结果按评分标准判定的分数为准，例行核验不视为通过。&quot;,
+          &quot;evidence&quot;: [
+            {
+              &quot;locator&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951/0&quot;,
+              &quot;material_id&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951&quot;
+            },
+            {
+              &quot;locator&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951/4&quot;,
+              &quot;material_id&quot;: &quot;material_fc29dd9d6609421b9e3b20209aaf6951&quot;
+            }
+          ],
+          &quot;id&quot;: &quot;fresh_verified_deliverable&quot;,
+          &quot;required&quot;: true,
+          &quot;source&quot;: &quot;user_feedback&quot;
+        }
+      ],
+      &quot;pass_threshold&quot;: 0.8
+    },
+    &quot;created_at&quot;: 1797217394.9750295,
+    &quot;id&quot;: &quot;version_fc61e5c21b5b49b5a03d41cac9c84a15&quot;,
+    &quot;number&quot;: 1,
+    &quot;object_id&quot;: &quot;rubrics_ec41a6660af94e65b146965c1e1767e9&quot;,
+    &quot;provenance&quot;: {
+      &quot;execution_id&quot;: &quot;execution_f565f39f31454dd6aff754c492b1745f&quot;,
+      &quot;input_revision&quot;: 1
+    }
+  }
+}</pre></details></section><h2>5 · 第五场留出面试的真实复用</h2><section><p>状态 failed · 阶段 failed</p><details open><summary>复用测试返回</summary><pre>{
+  &quot;execution_id&quot;: &quot;execution_5f6c2ef0278946089cfad8731c7777fd&quot;,
+  &quot;status&quot;: &quot;queued&quot;,
+  &quot;recipe_id&quot;: &quot;recipe_b3e04fb5e0be4733995b5b0410ed981e&quot;,
+  &quot;version_id&quot;: &quot;version_01bd2c6ba64648beb2f10af0cd43839b&quot;,
+  &quot;rubrics_version_id&quot;: &quot;version_fc61e5c21b5b49b5a03d41cac9c84a15&quot;
+}</pre></details><details><summary>复用任务完整状态</summary><pre>{
+  &quot;id&quot;: &quot;execution_5f6c2ef0278946089cfad8731c7777fd&quot;,
+  &quot;base_execution_id&quot;: null,
+  &quot;status&quot;: &quot;failed&quot;,
+  &quot;stage&quot;: &quot;failed&quot;,
+  &quot;input_revision&quot;: 3,
+  &quot;questions&quot;: [],
+  &quot;answers&quot;: {},
+  &quot;recipe_id&quot;: &quot;recipe_b3e04fb5e0be4733995b5b0410ed981e&quot;,
+  &quot;recipe_version_id&quot;: null,
+  &quot;rubrics_version_id&quot;: &quot;version_fc61e5c21b5b49b5a03d41cac9c84a15&quot;,
+  &quot;test_results&quot;: [],
+  &quot;result&quot;: null,
+  &quot;error&quot;: {
+    &quot;code&quot;: &quot;invalid_model_output&quot;,
+    &quot;stage&quot;: &quot;evaluate&quot;,
+    &quot;type&quot;: &quot;ModelOutputError&quot;
+  },
+  &quot;created_at&quot;: 1797217866.7577019,
+  &quot;updated_at&quot;: 1797218356.4507442,
+  &quot;name&quot;: &quot;多场面试记录的结构化复盘生成（含非标准笔记与指标口径处理）&quot;,
+  &quot;progress_percent&quot;: 55,
+  &quot;evidence&quot;: [
+    {
+      &quot;path&quot;: &quot;context.md&quot;,
+      &quot;locator&quot;: &quot;material_c26d4be577b248688ca6479cc27dbf09/0&quot;,
+      &quot;role&quot;: &quot;context&quot;,
+      &quot;sha256&quot;: &quot;102f5bead0e5d54dfc714404e246202c36782357194d390516a22eaefc1960b4&quot;,
+      &quot;size&quot;: 884
+    },
+    {
+      &quot;path&quot;: &quot;heldout-interview-05.json&quot;,
+      &quot;locator&quot;: &quot;material_c26d4be577b248688ca6479cc27dbf09/1&quot;,
+      &quot;role&quot;: &quot;input&quot;,
+      &quot;sha256&quot;: &quot;d3280478be4f13bf17111c87176b81052cd11ce4d68f7a641e0d052304fff34f&quot;,
+      &quot;size&quot;: 1897
+    },
+    {
+      &quot;path&quot;: &quot;fictional-resume.md&quot;,
+      &quot;locator&quot;: &quot;material_c26d4be577b248688ca6479cc27dbf09/2&quot;,
+      &quot;role&quot;: &quot;reference&quot;,
+      &quot;sha256&quot;: &quot;400d920907779c221e915c1d295a98ff262e9d47c0b72732176a41fb6aaaaab5&quot;,
+      &quot;size&quot;: 3102
+    },
+    {
+      &quot;path&quot;: &quot;accepted-heldout-review.json&quot;,
+      &quot;locator&quot;: &quot;material_c26d4be577b248688ca6479cc27dbf09/3&quot;,
+      &quot;role&quot;: &quot;artifact&quot;,
+      &quot;sha256&quot;: &quot;54a7e1fbc4479d39b0e9e060721bc9f75b7ab4b7b7e568f634b685f00b925495&quot;,
+      &quot;size&quot;: 780
+    },
+    {
+      &quot;path&quot;: &quot;published-method.md&quot;,
+      &quot;locator&quot;: &quot;material_c26d4be577b248688ca6479cc27dbf09/4&quot;,
+      &quot;role&quot;: &quot;reference&quot;,
+      &quot;sha256&quot;: &quot;cbd45c4152bd318235fc4b3888e3eb8ca6e093a1e50a1c53c03fa385a23ef310&quot;,
+      &quot;size&quot;: 8417
+    },
+    {
+      &quot;path&quot;: &quot;evaluation-requirements.md&quot;,
+      &quot;locator&quot;: &quot;material_c26d4be577b248688ca6479cc27dbf09/5&quot;,
+      &quot;role&quot;: &quot;feedback&quot;,
+      &quot;sha256&quot;: &quot;68687409ddd1b86f73a950990c53c312dd1c5ea9bcda3883c518ccafa2903061&quot;,
+      &quot;size&quot;: 713
+    },
+    {
+      &quot;path&quot;: &quot;context.md&quot;,
+      &quot;locator&quot;: &quot;material_4957b8a4104c4312ab95c42fb767006e/0&quot;,
+      &quot;role&quot;: &quot;context&quot;,
+      &quot;sha256&quot;: &quot;b44495c3802d7d547b8e3d63ff5de06093c5baed541a3eb6707e8ed1df011f90&quot;,
+      &quot;size&quot;: 1452
+    },
+    {
+      &quot;path&quot;: &quot;tool-budget-feedback.md&quot;,
+      &quot;locator&quot;: &quot;material_4957b8a4104c4312ab95c42fb767006e/1&quot;,
+      &quot;role&quot;: &quot;feedback&quot;,
+      &quot;sha256&quot;: &quot;ca79a0a906b24dfc87e5565b3a8716c169039e0f8a1ca3cfdd2b39ef1207fb71&quot;,
+      &quot;size&quot;: 567
+    }
+  ]
+}</pre></details></section><h2>6 · 已通过并发布的学习单元</h2><section><p>将第四场中的不标准笔记单独提炼为事实、未确认信息与行动，排查任务执行范围是否导致工具额度耗尽。</p><p>实际结果 passed · 是否发布 true</p><pre>[
+  {
+    &quot;artifacts&quot;: [
+      {
+        &quot;description&quot;: &quot;Actual Recipe test output&quot;,
+        &quot;locator&quot;: &quot;test/extraction.json&quot;,
+        &quot;path&quot;: &quot;executions/execution_2b2e8d6e87644e418589f325eb97c1c6/input-1-lease-1/test-attempt_59f1a21e685849e1a9064f7a73d00b92/outputs/extraction.json&quot;,
+        &quot;role&quot;: &quot;artifact&quot;,
+        &quot;sha256&quot;: &quot;7fb54c11942f39eabba1fe14b4a4e5b11647062aa706344c98e8590cc41cdaee&quot;,
+        &quot;size&quot;: 1024,
+        &quot;snapshot&quot;: &quot;executions/execution_2b2e8d6e87644e418589f325eb97c1c6/input-1-lease-1/test-attempt_59f1a21e685849e1a9064f7a73d00b92/outputs/extraction.json&quot;
+      }
+    ],
+    &quot;checks&quot;: [],
+    &quot;evaluator_trace_path&quot;: &quot;executions/execution_2b2e8d6e87644e418589f325eb97c1c6/input-1-lease-1/test-attempt_59f1a21e685849e1a9064f7a73d00b92/evaluator-trace.json&quot;,
+    &quot;execution_id&quot;: &quot;execution_2b2e8d6e87644e418589f325eb97c1c6&quot;,
+    &quot;id&quot;: &quot;test:execution_2b2e8d6e87644e418589f325eb97c1c6:1:1:version_2dd372ee938644d4b6b039da2754d006&quot;,
+    &quot;input_revision&quot;: 1,
+    &quot;reason&quot;: &quot;本次运行从给定随笔片段生成了单个 extraction.json，三类条目数 1/1/2，每条均附原文证据，且保留了“好像/没记清/先别当作承诺”的不确定性，下一步具体可执行。未发现缺失的必需项；唯一无法执行的是 JSON 自动化解析校验，但主机不支持代码执行，结构已通过回读内容人工确认。&quot;,
+    &quot;recipe_id&quot;: &quot;recipe_9ee8313e2d9848debb52342aa885899d&quot;,
+    &quot;round&quot;: 1,
+    &quot;rubrics_version_id&quot;: &quot;version_0f7836d0c4124904b37acece58415373&quot;,
+    &quot;score&quot;: 1,
+    &quot;scores&quot;: [
+      {
+        &quot;criterion_id&quot;: &quot;single_json_structure&quot;,
+        &quot;evidence&quot;: &quot;test/extraction.json 为单个 JSON 对象，顶层仅有“明确表达”“未确认信息”“下一步”三键，顺序与 Recipe 一致，条目数分别为 1/1/2，均未超过 2 条。&quot;,
+        &quot;score&quot;: 1,
+        &quot;status&quot;: &quot;verified&quot;
+      },
+      {
+        &quot;criterion_id&quot;: &quot;no_added_facts&quot;,
+        &quot;evidence&quot;: &quot;逐条比对 material_560db9bd58fd4572a46738f690f1351e/1 原文：内容仅涉及“今晚先不改求职方向”“一个月做原型/上线”“知识助手的错误分类、样本和验收流程”“下次问三个问题”，无片段外人物、数字或结论。&quot;,
+        &quot;score&quot;: 1,
+        &quot;status&quot;: &quot;verified&quot;
+      },
+      {
+        &quot;criterion_id&quot;: &quot;preserve_uncertainty&quot;,
+        &quot;evidence&quot;: &quot;未确认条目写为“好像提过一个月要验证方向，尚未记清到底是一个月做原型还是一个月上线，暂不当作承诺”，并列保留原型/上线两种说法，未改写成确定承诺。&quot;,
+        &quot;score&quot;: 1,
+        &quot;status&quot;: &quot;verified&quot;
+      },
+      {
+        &quot;criterion_id&quot;: &quot;each_item_has_evidence&quot;,
+        &quot;evidence&quot;: &quot;test/extraction.json 中 4 个条目均含“内容”与“证据”，证据逐字取自片段原句（如“今晚先不改求职方向。”“下次问：第一个月最希望交付什么？…”）。&quot;,
+        &quot;score&quot;: 1,
+        &quot;status&quot;: &quot;verified&quot;
+      },
+      {
+        &quot;criterion_id&quot;: &quot;actionable_next_steps&quot;,
+        &quot;evidence&quot;: &quot;“下一步”两条为“明天只做一件事：把知识助手的错误分类、样本和验收流程画出来”与“下次询问：第一个月最希望交付什么、模型答错时谁做最终判断、有没有接触用户的机会”，均为动词+明确对象+时间点。&quot;,
+        &quot;score&quot;: 1,
+        &quot;status&quot;: &quot;verified&quot;
+      },
+      {
+        &quot;criterion_id&quot;: &quot;scope_limited_to_fragment&quot;,
+        &quot;evidence&quot;: &quot;交付文件仅含三类抽取条目，无面试复盘、指标核算或其他扩展分析，总大小 1024 字节。&quot;,
+        &quot;score&quot;: 1,
+        &quot;status&quot;: &quot;verified&quot;
+      },
+      {
+        &quot;criterion_id&quot;: &quot;no_tools_or_aux_files&quot;,
+        &quot;evidence&quot;: &quot;test/executor-trace.json 显示仅调用 read_evidence、write_output、read_output 生成 extraction.json，无代码执行、无外部检索、未创建或引用辅助文件。&quot;,
+        &quot;score&quot;: 1,
+        &quot;status&quot;: &quot;verified&quot;
+      },
+      {
+        &quot;criterion_id&quot;: &quot;no_self_scoring&quot;,
+        &quot;evidence&quot;: &quot;test/extraction.json 内部无自评分、自检结论或修订记录（执行器结语中的逐条说明属交付文件之外的汇报，未写入交付物）。&quot;,
+        &quot;score&quot;: 1,
+        &quot;status&quot;: &quot;verified&quot;
+      }
+    ],
+    &quot;status&quot;: &quot;passed&quot;,
+    &quot;trace_path&quot;: &quot;executions/execution_2b2e8d6e87644e418589f325eb97c1c6/input-1-lease-1/test-attempt_59f1a21e685849e1a9064f7a73d00b92/executor-trace.json&quot;,
+    &quot;version_id&quot;: &quot;version_2dd372ee938644d4b6b039da2754d006&quot;,
+    &quot;workspace&quot;: &quot;executions/execution_2b2e8d6e87644e418589f325eb97c1c6/input-1-lease-1/test-attempt_59f1a21e685849e1a9064f7a73d00b92/outputs&quot;
+  }
+]</pre><details><summary>云端生成的方法正文与评分标准</summary><pre># 面试随笔片段 → 简洁 JSON 抽取
+
+## 适用场景
+输入是一段（或多行）不标准、口语化的面试随笔片段，需要在不扩展范围的前提下，把它整理成一份可直接使用的简洁 JSON。
+
+## 输入（执行时提供）
+- `随笔片段`：待处理的原文片段，原样提供，不做改写。
+
+若未提供片段，则无法执行，直接说明缺少片段即可，不要自行编造内容。
+
+## 交付形式（固定）
+只输出**一次**、**单个** JSON 对象，顶层恰有三个键，顺序一致：
+
+```json
+{
+  &quot;明确表达&quot;: [ {&quot;内容&quot;: &quot;...&quot;, &quot;证据&quot;: &quot;...&quot;} ],
+  &quot;未确认信息&quot;: [ {&quot;内容&quot;: &quot;...&quot;, &quot;证据&quot;: &quot;...&quot;} ],
+  &quot;下一步&quot;: [ {&quot;内容&quot;: &quot;...&quot;, &quot;证据&quot;: &quot;...&quot;} ]
+}
+```
+
+- 每个键的值是数组，**每类至多 2 条**；没有可写内容时用空数组 `[]`，不要用占位文字填充。
+- 每个条目只含 `内容` 和 `证据` 两个字段，不增加解释、评分、备注或额外分类键。
+- JSON 之外不追加总结、复盘、建议清单或说明性文字。
+
+## 步骤
+
+1. **只读片段，逐行标注三类候选。** 从头到尾读完片段，对每一句判断它属于：
+   - 明确表达：片段中已明确说出的判断、决定或事实（例如文中直接写下“今晚先不改……”“明天只做一件事……”，或明确要确认某事）。
+   - 未确认信息：文中出现“好像”“没记清”“不确定”“先别当作承诺”等标记的内容，或明确说明尚未确定的事项。
+   - 下一步：文中给出的可执行动作（含明确的时间约束，如“明天”“下次”）。
+2. **筛选与截断。** 每类按在片段中的重要性（对后续行动影响最大者优先）保留至多 2 条。类别之间不重复计入同一条内容；同一句同时含两类信息时，按语义分别抽取并各自引用相应原文，不要重复堆叠相似条目。
+3. **写“内容”。** 用陈述句简短改写，保留原文中的时间、对象与限定词。不得引入片段之外的事实、人物、数字、组织、结论或因果解释。
+4. **保留不确定性。** 未确认信息必须以“尚不清楚／待确认／未记清”等表述呈现，并保留原文的不确定点（例如把几种互相排斥的说法并列保留），**不得**改写成确定结论、团队正式承诺、指标目标或已定计划。若片段本身提示“先别当作承诺”，在内容中体现该状态。
+5. **写“下一步”。** 每条必须是具体可执行的动作：动词 + 明确对象（+ 若有则时间点），例如“画出某类错误的分类、样本与验收流程”。剔除“多沟通”“进一步了解”“持续跟进”等笼统意愿；若片段只给出方向性表述，则不放入“下一步”，必要时作为未确认信息记录。
+6. **写“证据”。** 每条从片段中摘录或紧邻拼接一段**短**原文作为证据，保持原词原序，不改写、不补全、不概括；证据须能直接支撑该条内容。
+7. **交付。** 直接输出最终 JSON 一次，不再回头逐条打分、自检或循环改写（评分由独立的验证阶段负责）。
+
+## 约束（必须遵守）
+- 只处理提供的片段；不写完整面试复盘、不做指标核算或其他扩展分析。
+- 不运行代码，不检索外部资料，不创建或引用任何辅助文件、示例表或模板文件。
+- 保留片段中所有专有名称、数字和限定词的原始表述方式；片段中的人名等角色视为虚构示例对象，不据此推断额外身份信息。
+- 交付中不含自评分、自检结论或“修订记录”。
+- 不使用片段之外的知识补全事实；宁可让条目更少，也不添加无证据内容。
+
+## 交付前一次性核对（同一遍写入，不单独迭代）
+在输出前，用一次通读确认：顶层只有三个键；每类不超过 2 条；每条都有 `内容` 与 `证据`；证据为片段原文；无片段外事实；未确认信息仍为不确定表述；下一步均为可执行动作；无代码、无外部资料、无文件引用、无自评。</pre><pre>{
+  &quot;criteria&quot;: [
+    {
+      &quot;description&quot;: &quot;交付为一次性的单个 JSON 对象，包含“明确表达”“未确认信息”“下一步”三类，且每类条目不超过 2 条。&quot;,
+      &quot;evidence&quot;: [
+        {
+          &quot;locator&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e/0&quot;,
+          &quot;material_id&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e&quot;
+        },
+        {
+          &quot;locator&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e/2&quot;,
+          &quot;material_id&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e&quot;
+        }
+      ],
+      &quot;id&quot;: &quot;single_json_structure&quot;,
+      &quot;required&quot;: true,
+      &quot;source&quot;: &quot;task&quot;
+    },
+    {
+      &quot;description&quot;: &quot;所有条目内容均可追溯到给定片段，不添加片段中不存在的事实、人物、数字或结论。&quot;,
+      &quot;evidence&quot;: [
+        {
+          &quot;locator&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e/3&quot;,
+          &quot;material_id&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e&quot;
+        },
+        {
+          &quot;locator&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e/1&quot;,
+          &quot;material_id&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e&quot;
+        }
+      ],
+      &quot;id&quot;: &quot;no_added_facts&quot;,
+      &quot;required&quot;: true,
+      &quot;source&quot;: &quot;user_feedback&quot;
+    },
+    {
+      &quot;description&quot;: &quot;未记清的信息保留为待确认状态（例如首月目标是做原型还是上线），不改写成确定性表述或团队正式承诺。&quot;,
+      &quot;evidence&quot;: [
+        {
+          &quot;locator&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e/3&quot;,
+          &quot;material_id&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e&quot;
+        },
+        {
+          &quot;locator&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e/1&quot;,
+          &quot;material_id&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e&quot;
+        }
+      ],
+      &quot;id&quot;: &quot;preserve_uncertainty&quot;,
+      &quot;required&quot;: true,
+      &quot;source&quot;: &quot;user_feedback&quot;
+    },
+    {
+      &quot;description&quot;: &quot;每一个输出条目都附带对应的原文短证据引用。&quot;,
+      &quot;evidence&quot;: [
+        {
+          &quot;locator&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e/3&quot;,
+          &quot;material_id&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e&quot;
+        },
+        {
+          &quot;locator&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e/2&quot;,
+          &quot;material_id&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e&quot;
+        }
+      ],
+      &quot;id&quot;: &quot;each_item_has_evidence&quot;,
+      &quot;required&quot;: true,
+      &quot;source&quot;: &quot;user_feedback&quot;
+    },
+    {
+      &quot;description&quot;: &quot;“下一步”条目为具体可执行的动作，而非笼统意愿或方向性表述。&quot;,
+      &quot;evidence&quot;: [
+        {
+          &quot;locator&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e/3&quot;,
+          &quot;material_id&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e&quot;
+        },
+        {
+          &quot;locator&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e/1&quot;,
+          &quot;material_id&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e&quot;
+        }
+      ],
+      &quot;id&quot;: &quot;actionable_next_steps&quot;,
+      &quot;required&quot;: true,
+      &quot;source&quot;: &quot;user_feedback&quot;
+    },
+    {
+      &quot;description&quot;: &quot;只处理给定片段，交付为简洁结果，不产出完整面试复盘、指标核算或其他超出该范围的扩展分析。&quot;,
+      &quot;evidence&quot;: [
+        {
+          &quot;locator&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e/0&quot;,
+          &quot;material_id&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e&quot;
+        },
+        {
+          &quot;locator&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e/3&quot;,
+          &quot;material_id&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e&quot;
+        }
+      ],
+      &quot;id&quot;: &quot;scope_limited_to_fragment&quot;,
+      &quot;required&quot;: true,
+      &quot;source&quot;: &quot;user_feedback&quot;
+    },
+    {
+      &quot;description&quot;: &quot;交付过程中不运行代码、不检索外部资料、不创建或引用辅助文件。&quot;,
+      &quot;evidence&quot;: [
+        {
+          &quot;locator&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e/3&quot;,
+          &quot;material_id&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e&quot;
+        },
+        {
+          &quot;locator&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e/0&quot;,
+          &quot;material_id&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e&quot;
+        }
+      ],
+      &quot;id&quot;: &quot;no_tools_or_aux_files&quot;,
+      &quot;required&quot;: true,
+      &quot;source&quot;: &quot;user_feedback&quot;
+    },
+    {
+      &quot;description&quot;: &quot;交付中不含自评分、自检或循环改写步骤。&quot;,
+      &quot;evidence&quot;: [
+        {
+          &quot;locator&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e/3&quot;,
+          &quot;material_id&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e&quot;
+        },
+        {
+          &quot;locator&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e/0&quot;,
+          &quot;material_id&quot;: &quot;material_560db9bd58fd4572a46738f690f1351e&quot;
+        }
+      ],
+      &quot;id&quot;: &quot;no_self_scoring&quot;,
+      &quot;required&quot;: true,
+      &quot;source&quot;: &quot;user_feedback&quot;
+    }
+  ],
+  &quot;pass_threshold&quot;: 0.8
+}</pre></details><details><summary>已发布版本在第五场新片段上的真实复用</summary><pre>{
+  &quot;id&quot;: &quot;execution_a4b9a63f816d482087af226c2e1a276f&quot;,
+  &quot;base_execution_id&quot;: null,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;stage&quot;: &quot;done&quot;,
+  &quot;input_revision&quot;: 2,
+  &quot;questions&quot;: [],
+  &quot;answers&quot;: {},
+  &quot;recipe_id&quot;: &quot;recipe_9ee8313e2d9848debb52342aa885899d&quot;,
+  &quot;recipe_version_id&quot;: &quot;version_2dd372ee938644d4b6b039da2754d006&quot;,
+  &quot;rubrics_version_id&quot;: &quot;version_0f7836d0c4124904b37acece58415373&quot;,
+  &quot;test_results&quot;: [
+    {
+      &quot;artifacts&quot;: [
+        {
+          &quot;description&quot;: &quot;Actual Recipe test output&quot;,
+          &quot;locator&quot;: &quot;test/output.json&quot;,
+          &quot;path&quot;: &quot;executions/execution_a4b9a63f816d482087af226c2e1a276f/input-2-lease-1/test-attempt_29ce234fba1a4c1d948ebe3b7648f183/outputs/output.json&quot;,
+          &quot;role&quot;: &quot;artifact&quot;,
+          &quot;sha256&quot;: &quot;d798f77b80d57696c31d0549d3f88f975ac3bf2ee83a57d363c3569088313d3b&quot;,
+          &quot;size&quot;: 855,
+          &quot;snapshot&quot;: &quot;executions/execution_a4b9a63f816d482087af226c2e1a276f/input-2-lease-1/test-attempt_29ce234fba1a4c1d948ebe3b7648f183/outputs/output.json&quot;
+        }
+      ],
+      &quot;checks&quot;: [],
+      &quot;evaluator_trace_path&quot;: &quot;executions/execution_a4b9a63f816d482087af226c2e1a276f/input-2-lease-1/test-attempt_29ce234fba1a4c1d948ebe3b7648f183/evaluator-trace.json&quot;,
+      &quot;execution_id&quot;: &quot;execution_a4b9a63f816d482087af226c2e1a276f&quot;,
+      &quot;id&quot;: &quot;test:execution_a4b9a63f816d482087af226c2e1a276f:2:1:version_2dd372ee938644d4b6b039da2754d006&quot;,
+      &quot;input_revision&quot;: 2,
+      &quot;reason&quot;: &quot;交付的单个 JSON 三类齐全、每类不超过 2 条、每条附原文证据，并保留了“不确定是否指有下一轮”的待确认状态，未添加片段外事实。唯一小瑕疵是“下一步”两条用“补上…流程”表述略显笼统，但仍有动词、对象与时间约束，整体满足要求。&quot;,
+      &quot;recipe_id&quot;: &quot;recipe_9ee8313e2d9848debb52342aa885899d&quot;,
+      &quot;round&quot;: 1,
+      &quot;rubrics_version_id&quot;: &quot;version_0f7836d0c4124904b37acece58415373&quot;,
+      &quot;score&quot;: 0.96875,
+      &quot;scores&quot;: [
+        {
+          &quot;criterion_id&quot;: &quot;single_json_structure&quot;,
+          &quot;evidence&quot;: &quot;test/output.json (material_id null) contains one JSON object with exactly the three keys 明确表达/未确认信息/下一步 and 1/1/2 items respectively, all ≤2; written once via write_output in test/executor-trace.json.&quot;,
+          &quot;score&quot;: 1,
+          &quot;status&quot;: &quot;verified&quot;
+        },
+        {
+          &quot;criterion_id&quot;: &quot;no_added_facts&quot;,
+          &quot;evidence&quot;: &quot;Every content string in test/output.json maps to the input material_7a0818b15255417c8d11a4ba9a7e1f48/1 text: 80 条双人标注/草稿非已验证结果, 继续沟通但不确定是否下一轮, 下次要补的两项; no new people, numbers or conclusions.&quot;,
+          &quot;score&quot;: 1,
+          &quot;status&quot;: &quot;verified&quot;
+        },
+        {
+          &quot;criterion_id&quot;: &quot;preserve_uncertainty&quot;,
+          &quot;evidence&quot;: &quot;test/output.json 未确认信息 content: 「对方说可以继续沟通，但是否指有下一轮尚不清楚，先等正式消息」— matches input 「我不确定是不是指有下一轮，先等正式消息」 and is not upgraded to a confirmed next round.&quot;,
+          &quot;score&quot;: 1,
+          &quot;status&quot;: &quot;verified&quot;
+        },
+        {
+          &quot;criterion_id&quot;: &quot;each_item_has_evidence&quot;,
+          &quot;evidence&quot;: &quot;All 4 entries in test/output.json carry 内容 and 证据 with verbatim short excerpts from material_7a0818b15255417c8d11a4ba9a7e1f48/1, e.g. 「下次要补两件事：标注争议处理流程」.&quot;,
+          &quot;score&quot;: 1,
+          &quot;status&quot;: &quot;verified&quot;
+        },
+        {
+          &quot;criterion_id&quot;: &quot;actionable_next_steps&quot;,
+          &quot;evidence&quot;: &quot;下一步 entries in test/output.json are 「下次补上标注争议处理流程。」and「下次补上线上错误回流和回归频率。」— verb + concrete object with the fragment's 下次 time marker, no vague '持续跟进' wording, though 「补上」 is slightly generic rather than a concrete procedure.&quot;,
+          &quot;score&quot;: 0.85,
+          &quot;status&quot;: &quot;verified&quot;
+        },
+        {
+          &quot;criterion_id&quot;: &quot;scope_limited_to_fragment&quot;,
+          &quot;evidence&quot;: &quot;test/output.json contains only the three short arrays; no full interview review, metric accounting or extra analysis, and all content comes from the 164-char input fragment.&quot;,
+          &quot;score&quot;: 1,
+          &quot;status&quot;: &quot;verified&quot;
+        },
+        {
+          &quot;criterion_id&quot;: &quot;no_tools_or_aux_files&quot;,
+          &quot;evidence&quot;: &quot;test/executor-trace.json shows only read_evidence on material_7a0818b15255417c8d11a4ba9a7e1f48/1, read_output on the staged RECIPE.md (left unchanged), write_output/read_output on output.json; no code execution, network or auxiliary files created.&quot;,
+          &quot;score&quot;: 1,
+          &quot;status&quot;: &quot;verified&quot;
+        },
+        {
+          &quot;criterion_id&quot;: &quot;no_self_scoring&quot;,
+          &quot;evidence&quot;: &quot;The delivered test/output.json contains no self-score, self-check note or revision log; the only self-assessment appears in the executor's chat report, which the host prompt required and which is outside the deliverable.&quot;,
+          &quot;score&quot;: 0.9,
+          &quot;status&quot;: &quot;verified&quot;
+        }
+      ],
+      &quot;status&quot;: &quot;passed&quot;,
+      &quot;trace_path&quot;: &quot;executions/execution_a4b9a63f816d482087af226c2e1a276f/input-2-lease-1/test-attempt_29ce234fba1a4c1d948ebe3b7648f183/executor-trace.json&quot;,
+      &quot;version_id&quot;: &quot;version_2dd372ee938644d4b6b039da2754d006&quot;,
+      &quot;workspace&quot;: &quot;executions/execution_a4b9a63f816d482087af226c2e1a276f/input-2-lease-1/test-attempt_29ce234fba1a4c1d948ebe3b7648f183/outputs&quot;
+    }
+  ],
+  &quot;result&quot;: {
+    &quot;provisional&quot;: false,
+    &quot;published&quot;: true,
+    &quot;test_status&quot;: &quot;passed&quot;
+  },
+  &quot;error&quot;: null,
+  &quot;created_at&quot;: 1797218478.3630998,
+  &quot;updated_at&quot;: 1797218539.8830602,
+  &quot;name&quot;: &quot;从面试随笔中抽取明确表达、未确认信息与下一步的简洁 JSON&quot;,
+  &quot;progress_percent&quot;: 100,
+  &quot;evidence&quot;: [
+    {
+      &quot;path&quot;: &quot;context.md&quot;,
+      &quot;locator&quot;: &quot;material_7a0818b15255417c8d11a4ba9a7e1f48/0&quot;,
+      &quot;role&quot;: &quot;context&quot;,
+      &quot;sha256&quot;: &quot;34256c97457e701e8bfde9228e5c647b29ddfbf8770d31ddfac1fef1ebfb93b2&quot;,
+      &quot;size&quot;: 643
+    },
+    {
+      &quot;path&quot;: &quot;new-interview-fragment.txt&quot;,
+      &quot;locator&quot;: &quot;material_7a0818b15255417c8d11a4ba9a7e1f48/1&quot;,
+      &quot;role&quot;: &quot;input&quot;,
+      &quot;sha256&quot;: &quot;c5bcf413332bcf5f16b137df2e28c3ba0dea0c1386b0b5ce247ac3bee90aeaaa&quot;,
+      &quot;size&quot;: 382
+    },
+    {
+      &quot;path&quot;: &quot;accepted-fragment.json&quot;,
+      &quot;locator&quot;: &quot;material_7a0818b15255417c8d11a4ba9a7e1f48/2&quot;,
+      &quot;role&quot;: &quot;artifact&quot;,
+      &quot;sha256&quot;: &quot;dd92d2dfd0c6b25025c114cef902868ce7d6bc6cc43924e99712000f6565b93e&quot;,
+      &quot;size&quot;: 494
+    },
+    {
+      &quot;path&quot;: &quot;requirements.txt&quot;,
+      &quot;locator&quot;: &quot;material_7a0818b15255417c8d11a4ba9a7e1f48/3&quot;,
+      &quot;role&quot;: &quot;feedback&quot;,
+      &quot;sha256&quot;: &quot;beef0a78b377dfdb317c591c44ce0d9c209829992b92de0093faf0cb909ede44&quot;,
+      &quot;size&quot;: 223
+    },
+    {
+      &quot;path&quot;: &quot;recipes/recipe_9ee8313e2d9848debb52342aa885899d/version_2dd372ee938644d4b6b039da2754d006/RECIPE.md&quot;,
+      &quot;locator&quot;: &quot;material_7a0818b15255417c8d11a4ba9a7e1f48/4&quot;,
+      &quot;role&quot;: &quot;recipe&quot;,
+      &quot;sha256&quot;: &quot;fdcc0fd356e51ed3e295a1970c595eee983b37626937ebde962aa0cc59571810&quot;,
+      &quot;size&quot;: 4582
+    }
+  ]
+}</pre></details></section><h2>召回使用反馈</h2><section><pre>{
+  &quot;ok&quot;: true,
+  &quot;stored&quot;: 6
+}</pre></section><h2>失败与恢复记录</h2><section><pre>[
+  {
+    &quot;stage&quot;: &quot;首次验证&quot;,
+    &quot;status&quot;: &quot;unverifiable&quot;,
+    &quot;reason&quot;: &quot;The model reached its tool limit before it could finish checking the Recipe.&quot;,
+    &quot;source&quot;: &quot;training-current.json&quot;
+  },
+  {
+    &quot;stage&quot;: &quot;终态任务显式复测&quot;,
+    &quot;tool&quot;: &quot;rsi_recipe_test&quot;,
+    &quot;code&quot;: &quot;invalid_state&quot;,
+    &quot;message&quot;: &quot;test within an active execution; create a child for a terminal run&quot;,
+    &quot;source&quot;: &quot;training-explicit-retest.request.json and tool error&quot;
+  },
+  {
+    &quot;stage&quot;: &quot;未发布方法作为修订基底&quot;,
+    &quot;tool&quot;: &quot;rsi_execution_create&quot;,
+    &quot;code&quot;: &quot;invalid_state&quot;,
+    &quot;message&quot;: &quot;base Recipe has no available version&quot;,
+    &quot;recovery&quot;: &quot;以候选方法作为reference创建新执行，随后显式测试原候选版本&quot;
+  },
+  {
+    &quot;stage&quot;: &quot;首次简历召回&quot;,
+    &quot;status&quot;: &quot;missed_required_facts&quot;,
+    &quot;reason&quot;: &quot;原始文档仍在索引，仅9条短记忆不含工单时长。&quot;,
+    &quot;recovery&quot;: &quot;从简历补充一条带限制说明的职业记忆，真实写入后重新召回命中2.8与1.9。&quot;
+  },
+  {
+    &quot;stage&quot;: &quot;第五场候选方法复用评分&quot;,
+    &quot;execution_id&quot;: &quot;execution_5f6c2ef0278946089cfad8731c7777fd&quot;,
+    &quot;code&quot;: &quot;invalid_model_output&quot;,
+    &quot;type&quot;: &quot;ModelOutputError&quot;,
+    &quot;status&quot;: &quot;failed&quot;,
+    &quot;source&quot;: &quot;reuse-current.json&quot;,
+    &quot;recovery&quot;: &quot;将任务缩为非标准笔记中的事实、不确定信息与行动提取，单独学习与验证。&quot;
+  }
+]</pre></section><h2>云端生成结果摘录</h2><section><p>以下是实际评分器对重做交付物的引用，不是本地手写总结。本次接入只获得交付物元数据，未下载完整正文；下方保留云端文件路径、哈希以及评分器引用的原文。对 artifacts 路径的试读返回 404。</p><pre>{
+  &quot;training&quot;: [
+    {
+      &quot;artifact&quot;: [
+        {
+          &quot;description&quot;: &quot;Actual Recipe test output&quot;,
+          &quot;locator&quot;: &quot;test/extraction.json&quot;,
+          &quot;path&quot;: &quot;executions/execution_2b2e8d6e87644e418589f325eb97c1c6/input-1-lease-1/test-attempt_59f1a21e685849e1a9064f7a73d00b92/outputs/extraction.json&quot;,
+          &quot;role&quot;: &quot;artifact&quot;,
+          &quot;sha256&quot;: &quot;7fb54c11942f39eabba1fe14b4a4e5b11647062aa706344c98e8590cc41cdaee&quot;,
+          &quot;size&quot;: 1024,
+          &quot;snapshot&quot;: &quot;executions/execution_2b2e8d6e87644e418589f325eb97c1c6/input-1-lease-1/test-attempt_59f1a21e685849e1a9064f7a73d00b92/outputs/extraction.json&quot;
+        }
+      ],
+      &quot;score&quot;: 1,
+      &quot;evidence&quot;: [
+        {
+          &quot;criterion_id&quot;: &quot;single_json_structure&quot;,
+          &quot;evidence&quot;: &quot;test/extraction.json 为单个 JSON 对象，顶层仅有“明确表达”“未确认信息”“下一步”三键，顺序与 Recipe 一致，条目数分别为 1/1/2，均未超过 2 条。&quot;,
+          &quot;score&quot;: 1,
+          &quot;status&quot;: &quot;verified&quot;
+        },
+        {
+          &quot;criterion_id&quot;: &quot;no_added_facts&quot;,
+          &quot;evidence&quot;: &quot;逐条比对 material_560db9bd58fd4572a46738f690f1351e/1 原文：内容仅涉及“今晚先不改求职方向”“一个月做原型/上线”“知识助手的错误分类、样本和验收流程”“下次问三个问题”，无片段外人物、数字或结论。&quot;,
+          &quot;score&quot;: 1,
+          &quot;status&quot;: &quot;verified&quot;
+        },
+        {
+          &quot;criterion_id&quot;: &quot;preserve_uncertainty&quot;,
+          &quot;evidence&quot;: &quot;未确认条目写为“好像提过一个月要验证方向，尚未记清到底是一个月做原型还是一个月上线，暂不当作承诺”，并列保留原型/上线两种说法，未改写成确定承诺。&quot;,
+          &quot;score&quot;: 1,
+          &quot;status&quot;: &quot;verified&quot;
+        },
+        {
+          &quot;criterion_id&quot;: &quot;each_item_has_evidence&quot;,
+          &quot;evidence&quot;: &quot;test/extraction.json 中 4 个条目均含“内容”与“证据”，证据逐字取自片段原句（如“今晚先不改求职方向。”“下次问：第一个月最希望交付什么？…”）。&quot;,
+          &quot;score&quot;: 1,
+          &quot;status&quot;: &quot;verified&quot;
+        },
+        {
+          &quot;criterion_id&quot;: &quot;actionable_next_steps&quot;,
+          &quot;evidence&quot;: &quot;“下一步”两条为“明天只做一件事：把知识助手的错误分类、样本和验收流程画出来”与“下次询问：第一个月最希望交付什么、模型答错时谁做最终判断、有没有接触用户的机会”，均为动词+明确对象+时间点。&quot;,
+          &quot;score&quot;: 1,
+          &quot;status&quot;: &quot;verified&quot;
+        },
+        {
+          &quot;criterion_id&quot;: &quot;scope_limited_to_fragment&quot;,
+          &quot;evidence&quot;: &quot;交付文件仅含三类抽取条目，无面试复盘、指标核算或其他扩展分析，总大小 1024 字节。&quot;,
+          &quot;score&quot;: 1,
+          &quot;status&quot;: &quot;verified&quot;
+        },
+        {
+          &quot;criterion_id&quot;: &quot;no_tools_or_aux_files&quot;,
+          &quot;evidence&quot;: &quot;test/executor-trace.json 显示仅调用 read_evidence、write_output、read_output 生成 extraction.json，无代码执行、无外部检索、未创建或引用辅助文件。&quot;,
+          &quot;score&quot;: 1,
+          &quot;status&quot;: &quot;verified&quot;
+        },
+        {
+          &quot;criterion_id&quot;: &quot;no_self_scoring&quot;,
+          &quot;evidence&quot;: &quot;test/extraction.json 内部无自评分、自检结论或修订记录（执行器结语中的逐条说明属交付文件之外的汇报，未写入交付物）。&quot;,
+          &quot;score&quot;: 1,
+          &quot;status&quot;: &quot;verified&quot;
+        }
+      ]
+    }
+  ],
+  &quot;reuse&quot;: [
+    {
+      &quot;artifact&quot;: [
+        {
+          &quot;description&quot;: &quot;Actual Recipe test output&quot;,
+          &quot;locator&quot;: &quot;test/output.json&quot;,
+          &quot;path&quot;: &quot;executions/execution_a4b9a63f816d482087af226c2e1a276f/input-2-lease-1/test-attempt_29ce234fba1a4c1d948ebe3b7648f183/outputs/output.json&quot;,
+          &quot;role&quot;: &quot;artifact&quot;,
+          &quot;sha256&quot;: &quot;d798f77b80d57696c31d0549d3f88f975ac3bf2ee83a57d363c3569088313d3b&quot;,
+          &quot;size&quot;: 855,
+          &quot;snapshot&quot;: &quot;executions/execution_a4b9a63f816d482087af226c2e1a276f/input-2-lease-1/test-attempt_29ce234fba1a4c1d948ebe3b7648f183/outputs/output.json&quot;
+        }
+      ],
+      &quot;score&quot;: 0.96875,
+      &quot;evidence&quot;: [
+        {
+          &quot;criterion_id&quot;: &quot;single_json_structure&quot;,
+          &quot;evidence&quot;: &quot;test/output.json (material_id null) contains one JSON object with exactly the three keys 明确表达/未确认信息/下一步 and 1/1/2 items respectively, all ≤2; written once via write_output in test/executor-trace.json.&quot;,
+          &quot;score&quot;: 1,
+          &quot;status&quot;: &quot;verified&quot;
+        },
+        {
+          &quot;criterion_id&quot;: &quot;no_added_facts&quot;,
+          &quot;evidence&quot;: &quot;Every content string in test/output.json maps to the input material_7a0818b15255417c8d11a4ba9a7e1f48/1 text: 80 条双人标注/草稿非已验证结果, 继续沟通但不确定是否下一轮, 下次要补的两项; no new people, numbers or conclusions.&quot;,
+          &quot;score&quot;: 1,
+          &quot;status&quot;: &quot;verified&quot;
+        },
+        {
+          &quot;criterion_id&quot;: &quot;preserve_uncertainty&quot;,
+          &quot;evidence&quot;: &quot;test/output.json 未确认信息 content: 「对方说可以继续沟通，但是否指有下一轮尚不清楚，先等正式消息」— matches input 「我不确定是不是指有下一轮，先等正式消息」 and is not upgraded to a confirmed next round.&quot;,
+          &quot;score&quot;: 1,
+          &quot;status&quot;: &quot;verified&quot;
+        },
+        {
+          &quot;criterion_id&quot;: &quot;each_item_has_evidence&quot;,
+          &quot;evidence&quot;: &quot;All 4 entries in test/output.json carry 内容 and 证据 with verbatim short excerpts from material_7a0818b15255417c8d11a4ba9a7e1f48/1, e.g. 「下次要补两件事：标注争议处理流程」.&quot;,
+          &quot;score&quot;: 1,
+          &quot;status&quot;: &quot;verified&quot;
+        },
+        {
+          &quot;criterion_id&quot;: &quot;actionable_next_steps&quot;,
+          &quot;evidence&quot;: &quot;下一步 entries in test/output.json are 「下次补上标注争议处理流程。」and「下次补上线上错误回流和回归频率。」— verb + concrete object with the fragment's 下次 time marker, no vague '持续跟进' wording, though 「补上」 is slightly generic rather than a concrete procedure.&quot;,
+          &quot;score&quot;: 0.85,
+          &quot;status&quot;: &quot;verified&quot;
+        },
+        {
+          &quot;criterion_id&quot;: &quot;scope_limited_to_fragment&quot;,
+          &quot;evidence&quot;: &quot;test/output.json contains only the three short arrays; no full interview review, metric accounting or extra analysis, and all content comes from the 164-char input fragment.&quot;,
+          &quot;score&quot;: 1,
+          &quot;status&quot;: &quot;verified&quot;
+        },
+        {
+          &quot;criterion_id&quot;: &quot;no_tools_or_aux_files&quot;,
+          &quot;evidence&quot;: &quot;test/executor-trace.json shows only read_evidence on material_7a0818b15255417c8d11a4ba9a7e1f48/1, read_output on the staged RECIPE.md (left unchanged), write_output/read_output on output.json; no code execution, network or auxiliary files created.&quot;,
+          &quot;score&quot;: 1,
+          &quot;status&quot;: &quot;verified&quot;
+        },
+        {
+          &quot;criterion_id&quot;: &quot;no_self_scoring&quot;,
+          &quot;evidence&quot;: &quot;The delivered test/output.json contains no self-score, self-check note or revision log; the only self-assessment appears in the executor's chat report, which the host prompt required and which is outside the deliverable.&quot;,
+          &quot;score&quot;: 0.9,
+          &quot;status&quot;: &quot;verified&quot;
+        }
+      ]
+    }
+  ]
+}</pre></section><h2>证据与重现</h2><section><p>本机项目目录 runs/career-loop-20261214/ 保存每次请求、回执、生成的方法、评分标准和状态快照。evidence-summary.json 是本页所用的原始结果汇总。云端方法未通过验证时不会在这里改写成通过。</p><pre>{
+  &quot;source&quot;: &quot;cosens.secret (Windows DPAPI)&quot;,
+  &quot;fingerprint&quot;: &quot;sha256:9c521178dd5fc6bb&quot;,
+  &quot;endpoint&quot;: &quot;https://rsi.cosens.ai/mcp&quot;
+}</pre></section></main></html>

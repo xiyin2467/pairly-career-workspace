@@ -1,0 +1,9 @@
+{
+  "tool": "memory_recall",
+  "args": {
+    "query": "[虚构测试 Pairly-Scenario-B-20261214，林知夏不是账户持有者；禁止视为本人履历。] 留存按企业统计，不按登录用户。",
+    "limit": 10,
+    "detailed": true,
+    "sort_by": "relevance"
+  }
+}

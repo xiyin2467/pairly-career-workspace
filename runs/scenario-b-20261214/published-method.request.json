@@ -1,0 +1,7 @@
+{
+  "tool": "rsi_recipe_get",
+  "args": {
+    "recipe_id": "recipe_e1056917f2164b8aa69472ec6586de30",
+    "version": "active"
+  }
+}

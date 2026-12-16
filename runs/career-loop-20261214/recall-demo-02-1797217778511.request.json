@@ -1,0 +1,9 @@
+{
+  "tool": "memory_recall",
+  "args": {
+    "query": "陈予安 Pairly-Career-E2E-20261214 数据面中的激活实验结果",
+    "limit": 8,
+    "sort_by": "relevance",
+    "detailed": true
+  }
+}

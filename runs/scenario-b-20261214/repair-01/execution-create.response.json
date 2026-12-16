@@ -1,0 +1,49 @@
+{
+  "id": "execution_1d84a5f613a74a909dd8261efc3d9f34",
+  "base_execution_id": null,
+  "status": "queued",
+  "stage": "queued",
+  "input_revision": 1,
+  "questions": [],
+  "answers": {},
+  "recipe_id": "recipe_19c6277e57cb43c089d755b1bb4a82d0",
+  "recipe_version_id": null,
+  "rubrics_version_id": null,
+  "test_results": [],
+  "result": null,
+  "error": null,
+  "created_at": 1797227943.5840256,
+  "updated_at": 1797227943.5840256,
+  "name": "首次学习",
+  "progress_percent": 0,
+  "evidence": [
+    {
+      "path": "context.md",
+      "locator": "material_803c0cb41d104b698432fcfb29fc2c1b/0",
+      "role": "context",
+      "sha256": "6ebbe58e239cd3ac55c64a35777df997f4428a53f3e5f76d1c0c2bbbf8ff0cc8",
+      "size": 987
+    },
+    {
+      "path": "note.txt",
+      "locator": "material_803c0cb41d104b698432fcfb29fc2c1b/1",
+      "role": "input",
+      "sha256": "6bc90d3c1edec042c8a7b9d57c68ef9e4295e3590c69f975d7297f7713f8d0db",
+      "size": 469
+    },
+    {
+      "path": "accepted.json",
+      "locator": "material_803c0cb41d104b698432fcfb29fc2c1b/2",
+      "role": "artifact",
+      "sha256": "f17db8f0a4fd0dfd6f0e103487f3564ff78d12b65a660248ef6d37f4172fe716",
+      "size": 484
+    },
+    {
+      "path": "acceptance.txt",
+      "locator": "material_803c0cb41d104b698432fcfb29fc2c1b/3",
+      "role": "feedback",
+      "sha256": "da7b6b744339ccf217f1937b7458b9c88da7a1ba2412640844c5a07c7f64dc0c",
+      "size": 148
+    }
+  ]
+}

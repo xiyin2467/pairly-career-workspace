@@ -1,0 +1,88 @@
+{
+  "recall_id": "d4ee29e2-f44d-4417-a4a6-ceda32876e78",
+  "ok": "success",
+  "query": "陈予安 Pairly-Career-E2E-20261214 业务一面中的知识助手解决率口径",
+  "memories": [
+    {
+      "source_kind": "sentence",
+      "uuid": "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+      "score": 0.850397,
+      "text": "[虚构测试案例 Pairly-Career-E2E-20261214；陈予安是演示角色，不是账户持有者；不得将这些内容当作账户持有者的真实履历或偏好。] 经历事实：知识助手试点结果。试点 3 个团队，自助解决率从 46% 到 63%。 限制：前后各四周；同期清理知识库，不能完全归因。 来源为虚构面试 demo-01，证据：[00:03:18] 候选人：分子是用户标记已解决的会话，分母是进入知识问答的有效会话，前后各取四周。它是用户反馈指标，不等于回答的客观正确率。 (Speaker: current user)",
+      "created_at": "2026-12-14T03:01:59.357000+00:00",
+      "document_chunk_metadata": {
+        "workspace_id": "pairly-fictional-test"
+      }
+    },
+    {
+      "source_kind": "sentence",
+      "uuid": "e65a2497-a9dc-481a-b699-89dbf868890d",
+      "score": 0.796568,
+      "text": "[虚构测试案例 Pairly-Career-E2E-20261214；陈予安是演示角色，不是账户持有者；不得将这些内容当作账户持有者的真实履历或偏好。] 能力证据：用户研究与产品设计。访谈 18 人，设计来源引用与转人工流程。 限制：只负责应用设计，不包含模型训练。 来源为虚构面试 demo-01，证据：[00:00:20] 候选人（陈予安）：当时客户支持人员查知识库很费时间。我访谈了 18 名客服和实施人员，整理 120 条问答，主导了回答附带来源和转人工流程的产品设计。算法同事负责检索方案，我没有做模型训练。 (Speaker: current user)",
+      "created_at": "2026-12-14T03:01:59.357000+00:00",
+      "document_chunk_metadata": {
+        "workspace_id": "pairly-fictional-test"
+      }
+    },
+    {
+      "source_kind": "sentence",
+      "uuid": "7400109d-b7ed-4be0-b35c-700b979565a9",
+      "score": 0.764884,
+      "text": "[虚构测试案例 Pairly-Career-E2E-20261214；陈予安是演示角色，不是账户持有者；不得将这些内容当作账户持有者的真实履历或偏好。] 能力边界：评测方案未上线。完成分层采样与判定规则草稿。 限制：不能写为过往已落地成果。 来源为虚构面试 demo-05，证据：[00:04:38] 我：没有，它是这次准备的方案。我过去只完成过 80 条双人标注，这次不能把草稿说成已验证的结果。 (Speaker: current user)",
+      "created_at": "2026-12-14T03:01:59.357000+00:00",
+      "document_chunk_metadata": {
+        "workspace_id": "pairly-fictional-test"
+      }
+    },
+    {
+      "source_kind": "sentence",
+      "uuid": "1f972d8d-544e-4335-899e-b37e4aebc40d",
+      "score": 0.6977,
+      "text": "[虚构测试案例 Pairly-Career-E2E-20261214；陈予安是演示角色，不是账户持有者；不得将这些内容当作账户持有者的真实履历或偏好。] 待确认信息：复面结果未确认。可以继续沟通不是正式下一轮通知。 限制：等待正式消息。 来源为虚构面试 demo-05，证据：对方说可以继续沟通，我不确定是不是指有下一轮，先等正式消息。 (Speaker: current user)",
+      "created_at": "2026-12-14T03:01:59.357000+00:00",
+      "document_chunk_metadata": {
+        "workspace_id": "pairly-fictional-test"
+      }
+    },
+    {
+      "source_kind": "sentence",
+      "uuid": "a5ec3781-153f-4a69-837e-946576e5c762",
+      "score": 0.694132,
+      "text": "[虚构测试案例 Pairly-Career-E2E-20261214；陈予安是演示角色，不是账户持有者；不得将这些内容当作账户持有者的真实履历或偏好。] 待确认信息：首月目标未明确。没有记清一个月目标是原型验证还是上线。 限制：需进一步向团队确认。 来源为虚构面试 demo-04，证据：- 对方好像提了一个月要验证方向，没记清到底是一个月做原型，还是一个月上线。先别当作承诺。 (Speaker: current user)",
+      "created_at": "2026-12-14T03:01:59.357000+00:00",
+      "document_chunk_metadata": {
+        "workspace_id": "pairly-fictional-test"
+      }
+    },
+    {
+      "source_kind": "sentence",
+      "uuid": "c45d1785-9763-4414-bbc3-206c45cee8ff",
+      "score": 0.676889,
+      "text": "[虚构测试案例 Pairly-Career-E2E-20261214；陈予安是演示角色，不是账户持有者；不得将这些内容当作账户持有者的真实履历或偏好。] 职业偏好：希望贴近真实用户。喜欢接触用户与改进流程，同时关注验收责任和学习空间。 限制：不等于不适合 AI。 来源为虚构面试 demo-04，证据：- “到底要不要转 AI”这个问题其实一直绕着。喜欢接触用户，也喜欢把复杂流程变简单，不确定自己想不想整天追模型。 (Speaker: current user)",
+      "created_at": "2026-12-14T03:01:59.357000+00:00",
+      "document_chunk_metadata": {
+        "workspace_id": "pairly-fictional-test"
+      }
+    },
+    {
+      "source_kind": "sentence",
+      "uuid": "2ae8850c-ab11-4a92-9120-05f8073575e8",
+      "score": 0.675497,
+      "text": "[虚构测试案例 Pairly-Career-E2E-20261214；陈予安是演示角色，不是账户持有者；不得将这些内容当作账户持有者的真实履历或偏好。] 能力边界：实验缺少统计检验。420 个团队、14 天，没有预估样本量或做显著性检验。 限制：只能报告观察值。 来源为虚构面试 demo-02，证据：00:06:15 我：当时没有预先算样本量，也没有做显著性检验，只看了前后变化。我不能把这个观察直接称为验证成功。 (Speaker: current user)",
+      "created_at": "2026-12-14T03:01:59.357000+00:00",
+      "document_chunk_metadata": {
+        "workspace_id": "pairly-fictional-test"
+      }
+    },
+    {
+      "source_kind": "sentence",
+      "uuid": "5beee3fa-681f-497b-ab89-01cf5855372e",
+      "score": 0.650881,
+      "text": "[虚构测试案例 Pairly-Career-E2E-20261214；陈予安是演示角色，不是账户持有者；不得将这些内容当作账户持有者的真实履历或偏好。] 经历事实：增长指标统一口径。31% 到 38%，增加 7 个百分点，相对提升约 22.6%。 限制：不是提升 7%。 来源为虚构面试 demo-02，证据：00:03:12 我：我刚才说得不准确。完成率是从 31% 到 38%，差值是 7 个百分点，相对提升大约 22.6%。 (Speaker: current user)",
+      "created_at": "2026-12-14T03:01:59.357000+00:00",
+      "document_chunk_metadata": {
+        "workspace_id": "pairly-fictional-test"
+      }
+    }
+  ],
+  "no_relevant_memory": false
+}

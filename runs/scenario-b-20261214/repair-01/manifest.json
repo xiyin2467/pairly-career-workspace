@@ -1,0 +1,106 @@
+{
+  "repairId": "pairly-b-repair-01",
+  "synthetic": true,
+  "startedAt": "2026-12-14T05:59:00.805Z",
+  "sourceExecutionId": "execution_6c87a51ca22e4ca2bcde6d90ba8dd5a6",
+  "sourceRecipeId": "recipe_e1056917f2164b8aa69472ec6586de30",
+  "sourceRecipeVersionId": "version_fe4e08e5a67349dfa9821631489868d0",
+  "originalRubricsVersionId": "version_c3ca7be561224642a96a7c09fa2d5019",
+  "originalRubricsHash": "b8118725e7a05de9bce6167b64e8fb3cdc730825d746b8cde66a594e50be0e10",
+  "originalInputHash": "6bc90d3c1edec042c8a7b9d57c68ef9e4295e3590c69f975d7297f7713f8d0db",
+  "fixedMarkdownHash": "bf2bd7e204d1ca9de628ebc74496a7c9c4afb65b7e62f7249974484115c1cbad",
+  "methodOrigin": "manual_revision_of_cloud_learned_method",
+  "changes": [
+    "Remove internal self-check and prohibit rewriting/read-back",
+    "Allow exactly one final JSON artifact; distinguish final artifact from auxiliary files",
+    "Require bare JSON final response; no self-scores or extra prose"
+  ],
+  "attempts": [],
+  "fixedRecipeId": "recipe_83dfd423095d49bfa9e8b8789906c2c7",
+  "fixedVersionId": "version_c6fb9065d08d44f491f6436b9d93b5dc",
+  "executionId": "execution_1d84a5f613a74a909dd8261efc3d9f34",
+  "testQueued": true,
+  "testReceipt": {
+    "execution_id": "execution_1d84a5f613a74a909dd8261efc3d9f34",
+    "status": "queued",
+    "recipe_id": "recipe_83dfd423095d49bfa9e8b8789906c2c7",
+    "version_id": "version_c6fb9065d08d44f491f6436b9d93b5dc",
+    "rubrics_version_id": "version_c3ca7be561224642a96a7c09fa2d5019"
+  },
+  "status": "completed",
+  "lastCheckedAt": "2026-12-14T06:02:46.647Z",
+  "verification": {
+    "passed": true,
+    "verifiedAt": "2026-12-14T06:03:20.919Z",
+    "executionId": "execution_1d84a5f613a74a909dd8261efc3d9f34",
+    "sourceFailedExecutionId": "execution_6c87a51ca22e4ca2bcde6d90ba8dd5a6",
+    "sourceScore": 0.7999999999999999,
+    "fixedRecipeId": "recipe_83dfd423095d49bfa9e8b8789906c2c7",
+    "fixedVersionId": "version_c6fb9065d08d44f491f6436b9d93b5dc",
+    "originalRubricsVersionId": "version_c3ca7be561224642a96a7c09fa2d5019",
+    "rubricsUnchanged": true,
+    "passThreshold": 0.8,
+    "inputUnchanged": true,
+    "acceptanceReferenceUnchanged": true,
+    "feedbackUnchanged": true,
+    "score": 0.9857142857142858,
+    "status": "passed",
+    "criteria": [
+      {
+        "criterion_id": "c1",
+        "evidence": "test/output.json 顶层键恰为「明确表达」「未确认信息」「下一步」三个数组键，无增减（material_803c0cb41d104b698432fcfb29fc2c1b/1 为唯一读取的输入）。",
+        "score": 1,
+        "status": "verified"
+      },
+      {
+        "criterion_id": "c2",
+        "evidence": "test/executor-trace.json 显示仅两次读取（RECIPE.md 与输入片段）后一次 write_output，无外部检索、无代码运行、无辅助文件、无自评分或改写，最终答复为裸 JSON。",
+        "score": 1,
+        "status": "verified"
+      },
+      {
+        "criterion_id": "c3",
+        "evidence": "test/output.json 三类各 1/2/1 条，均不超过两条，每条仅含「内容」「证据」；证据「没有，自动评测是这次准备的提案。我过去只整理过 60 条错误样本。」「可以继续保持沟通。」「不确定是否有下一轮，等待正式通知。」「下次先补一份复核分歧记录表，再确认线上抽样频率。」均与 material_803c0cb41d104b698432fcfb29fc2c1b/1 原文逐字一致且对应。",
+        "score": 1,
+        "status": "verified"
+      },
+      {
+        "criterion_id": "c4",
+        "evidence": "test/output.json「未确认信息」收录了「可以继续保持沟通」模糊表态并注明「不能当作录用承诺」，以及「不确定是否有下一轮，等待正式通知」，符合要求。",
+        "score": 1,
+        "status": "verified"
+      },
+      {
+        "criterion_id": "c5",
+        "evidence": "test/output.json「明确表达」如实写明自动评测只是提案、并未上线，过去只整理过 60 条错误样本；仅额外概括「未涉及其他评测工作」，属轻微补充但未夸大范围。",
+        "score": 0.9,
+        "status": "verified"
+      },
+      {
+        "criterion_id": "c6",
+        "evidence": "test/output.json「下一步」为「先补一份复核分歧记录表，再确认线上抽样频率」，均为原文中尚未执行的具体动作，未写成已完成。",
+        "score": 1,
+        "status": "verified"
+      },
+      {
+        "criterion_id": "c7",
+        "evidence": "test/output.json 全中文，沿用「明确表达」「未确认信息」「下一步」「内容」「证据」键名，最终答复为无围栏裸 JSON，无多余说明。",
+        "score": 1,
+        "status": "verified"
+      }
+    ],
+    "artifacts": [
+      {
+        "description": "Actual Recipe test output",
+        "locator": "test/output.json",
+        "path": "executions/execution_1d84a5f613a74a909dd8261efc3d9f34/input-2-lease-1/test-attempt_a5f623431ca64778bf01cca3aa9ef6e0/outputs/output.json",
+        "role": "artifact",
+        "sha256": "5727d88d64f39032443b5be28553478992b4e19547d5c5a9fbdfafa1d54bc163",
+        "size": 806,
+        "snapshot": "executions/execution_1d84a5f613a74a909dd8261efc3d9f34/input-2-lease-1/test-attempt_a5f623431ca64778bf01cca3aa9ef6e0/outputs/output.json"
+      }
+    ],
+    "methodOrigin": "manual_revision_of_cloud_learned_method",
+    "scope": "Single repair test of the same fifth interview; no new held-out sample; model evaluation, not independent execution-trace verification"
+  }
+}

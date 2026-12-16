@@ -1,0 +1,1943 @@
+{
+  "runId": "pairly-fictional-career-loop-20261214",
+  "startedAt": "2026-12-14T03:01:59.357Z",
+  "credential": {
+    "source": "cosens.secret (Windows DPAPI)",
+    "fingerprint": "sha256:9c521178dd5fc6bb",
+    "endpoint": "https://rsi.cosens.ai/mcp"
+  },
+  "synthetic": true,
+  "authorization": "用户于本会话明确授权使用演示简历和五场面试，真实运行写入、召回、学习、验证和复用。",
+  "documents": [
+    {
+      "sourceId": "resume",
+      "fileId": "file_368052989974477984bb7c18b1e0f32d",
+      "receipt": {
+        "ok": true,
+        "batch_id": "f77c63ca-a899-44d4-b7c4-fbdb2c704fab",
+        "files_total": 1,
+        "files": [
+          {
+            "ok": true,
+            "backend": "memory",
+            "runtime": "memory",
+            "user_id": "acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+            "graph_id": "context-acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+            "thread_id": "document:1529827a-c535-449c-bc11-8959bea7436f",
+            "document_id": "1529827a-c535-449c-bc11-8959bea7436f",
+            "parser_job_id": "0d863598-aa10-4c94-981f-3d9394eadfbb",
+            "reused_existing": false,
+            "filename": "pairly-fictional-resume.md",
+            "mime_type": "text/markdown",
+            "mode": "semantic",
+            "distill": false,
+            "effective_mode": "semantic",
+            "effective_distill": false,
+            "degraded_reason": null,
+            "parser_name": null,
+            "parser_fidelity": null,
+            "parser_warnings": [],
+            "received_bytes": 3274,
+            "source_file": {
+              "file_id": "file_368052989974477984bb7c18b1e0f32d",
+              "sha256": "59e40583c659b80c11e2a56dfc061c70dc50398e5c2c5c067a751bf1915c917b",
+              "path": null,
+              "fetched_at": null
+            },
+            "status": "uploaded",
+            "stage": "uploaded",
+            "markdown_status": "missing",
+            "markdown_characters": 0,
+            "chunks_written": 0,
+            "ocr_attempted": false,
+            "ocr_status": "not_requested",
+            "ocr_provider": null,
+            "ocr_model": null,
+            "ocr_warnings": [],
+            "ocr_provenance": [],
+            "transcription_status": null,
+            "transcription_provider": null,
+            "transcription_model": null,
+            "media_duration_seconds": null,
+            "derived_episode_ids": [],
+            "raw_artifact": null,
+            "linked_graph_ids": [
+              "context-acct_bc62fae4a1fd46a193edb5c2f9a3d044"
+            ],
+            "linked_episode_ids": [],
+            "linked_entity_ids": [],
+            "orphaned_at": null,
+            "failure": null,
+            "error": null,
+            "position": 1,
+            "file_id": "file_368052989974477984bb7c18b1e0f32d",
+            "source_status": "accepted"
+          }
+        ],
+        "rejected": [],
+        "backend": "memory",
+        "runtime": "memory",
+        "status": "running"
+      }
+    },
+    {
+      "sourceId": "demo-01",
+      "fileId": "file_38f13f7a986b44d0861dd515334c701d",
+      "receipt": {
+        "ok": true,
+        "batch_id": "85a3c894-be9d-4673-9b23-96ca02585650",
+        "files_total": 1,
+        "files": [
+          {
+            "ok": true,
+            "backend": "memory",
+            "runtime": "memory",
+            "user_id": "acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+            "graph_id": "context-acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+            "thread_id": "document:9516d7ff-0c52-473a-8554-7350ecbc52c7",
+            "document_id": "9516d7ff-0c52-473a-8554-7350ecbc52c7",
+            "parser_job_id": "45760864-e6f9-40b7-a174-aea716946999",
+            "reused_existing": false,
+            "filename": "pairly-fictional-demo-01.md",
+            "mime_type": "text/markdown",
+            "mode": "semantic",
+            "distill": false,
+            "effective_mode": "semantic",
+            "effective_distill": false,
+            "degraded_reason": null,
+            "parser_name": null,
+            "parser_fidelity": null,
+            "parser_warnings": [],
+            "received_bytes": 2122,
+            "source_file": {
+              "file_id": "file_38f13f7a986b44d0861dd515334c701d",
+              "sha256": "2e4da798327c3da4d03c47fca1920e6b780474ecaae373455ad8f7762e558160",
+              "path": null,
+              "fetched_at": null
+            },
+            "status": "uploaded",
+            "stage": "uploaded",
+            "markdown_status": "missing",
+            "markdown_characters": 0,
+            "chunks_written": 0,
+            "ocr_attempted": false,
+            "ocr_status": "not_requested",
+            "ocr_provider": null,
+            "ocr_model": null,
+            "ocr_warnings": [],
+            "ocr_provenance": [],
+            "transcription_status": null,
+            "transcription_provider": null,
+            "transcription_model": null,
+            "media_duration_seconds": null,
+            "derived_episode_ids": [],
+            "raw_artifact": null,
+            "linked_graph_ids": [
+              "context-acct_bc62fae4a1fd46a193edb5c2f9a3d044"
+            ],
+            "linked_episode_ids": [],
+            "linked_entity_ids": [],
+            "orphaned_at": null,
+            "failure": null,
+            "error": null,
+            "position": 1,
+            "file_id": "file_38f13f7a986b44d0861dd515334c701d",
+            "source_status": "accepted"
+          }
+        ],
+        "rejected": [],
+        "backend": "memory",
+        "runtime": "memory",
+        "status": "running"
+      }
+    },
+    {
+      "sourceId": "demo-02",
+      "fileId": "file_213b1769486d42b4ac0ac2292666ee68",
+      "receipt": {
+        "ok": true,
+        "batch_id": "5903d298-3c86-4795-8a29-163312fbbc0f",
+        "files_total": 1,
+        "files": [
+          {
+            "ok": true,
+            "backend": "memory",
+            "runtime": "memory",
+            "user_id": "acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+            "graph_id": "context-acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+            "thread_id": "document:ade407d8-714e-43cb-8c8d-08694c7ddc84",
+            "document_id": "ade407d8-714e-43cb-8c8d-08694c7ddc84",
+            "parser_job_id": "1c5bb020-988a-43f0-8832-240df2201b60",
+            "reused_existing": false,
+            "filename": "pairly-fictional-demo-02.md",
+            "mime_type": "text/markdown",
+            "mode": "semantic",
+            "distill": false,
+            "effective_mode": "semantic",
+            "effective_distill": false,
+            "degraded_reason": null,
+            "parser_name": null,
+            "parser_fidelity": null,
+            "parser_warnings": [],
+            "received_bytes": 1745,
+            "source_file": {
+              "file_id": "file_213b1769486d42b4ac0ac2292666ee68",
+              "sha256": "d0125d4bb551d410c1d7c98513eb234adea5f64e31ad99835a82bd671a450e79",
+              "path": null,
+              "fetched_at": null
+            },
+            "status": "uploaded",
+            "stage": "uploaded",
+            "markdown_status": "missing",
+            "markdown_characters": 0,
+            "chunks_written": 0,
+            "ocr_attempted": false,
+            "ocr_status": "not_requested",
+            "ocr_provider": null,
+            "ocr_model": null,
+            "ocr_warnings": [],
+            "ocr_provenance": [],
+            "transcription_status": null,
+            "transcription_provider": null,
+            "transcription_model": null,
+            "media_duration_seconds": null,
+            "derived_episode_ids": [],
+            "raw_artifact": null,
+            "linked_graph_ids": [
+              "context-acct_bc62fae4a1fd46a193edb5c2f9a3d044"
+            ],
+            "linked_episode_ids": [],
+            "linked_entity_ids": [],
+            "orphaned_at": null,
+            "failure": null,
+            "error": null,
+            "position": 1,
+            "file_id": "file_213b1769486d42b4ac0ac2292666ee68",
+            "source_status": "accepted"
+          }
+        ],
+        "rejected": [],
+        "backend": "memory",
+        "runtime": "memory",
+        "status": "running"
+      }
+    },
+    {
+      "sourceId": "demo-03",
+      "fileId": "file_ffd0973fb931422683d914f2ce6b58f9",
+      "receipt": {
+        "ok": true,
+        "batch_id": "49666b04-b66d-4ef3-b1d1-117f42e7a574",
+        "files_total": 1,
+        "files": [
+          {
+            "ok": true,
+            "backend": "memory",
+            "runtime": "memory",
+            "user_id": "acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+            "graph_id": "context-acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+            "thread_id": "document:d8cee28d-ffde-41b9-8634-62747d83e67a",
+            "document_id": "d8cee28d-ffde-41b9-8634-62747d83e67a",
+            "parser_job_id": "f32cf893-83c5-42fe-aa61-42e0c83a167b",
+            "reused_existing": false,
+            "filename": "pairly-fictional-demo-03.md",
+            "mime_type": "text/markdown",
+            "mode": "semantic",
+            "distill": false,
+            "effective_mode": "semantic",
+            "effective_distill": false,
+            "degraded_reason": null,
+            "parser_name": null,
+            "parser_fidelity": null,
+            "parser_warnings": [],
+            "received_bytes": 1745,
+            "source_file": {
+              "file_id": "file_ffd0973fb931422683d914f2ce6b58f9",
+              "sha256": "2494bc144349021f16526678cdfcaa38d0be2833e2344fb191b74931c97ef6f7",
+              "path": null,
+              "fetched_at": null
+            },
+            "status": "uploaded",
+            "stage": "uploaded",
+            "markdown_status": "missing",
+            "markdown_characters": 0,
+            "chunks_written": 0,
+            "ocr_attempted": false,
+            "ocr_status": "not_requested",
+            "ocr_provider": null,
+            "ocr_model": null,
+            "ocr_warnings": [],
+            "ocr_provenance": [],
+            "transcription_status": null,
+            "transcription_provider": null,
+            "transcription_model": null,
+            "media_duration_seconds": null,
+            "derived_episode_ids": [],
+            "raw_artifact": null,
+            "linked_graph_ids": [
+              "context-acct_bc62fae4a1fd46a193edb5c2f9a3d044"
+            ],
+            "linked_episode_ids": [],
+            "linked_entity_ids": [],
+            "orphaned_at": null,
+            "failure": null,
+            "error": null,
+            "position": 1,
+            "file_id": "file_ffd0973fb931422683d914f2ce6b58f9",
+            "source_status": "accepted"
+          }
+        ],
+        "rejected": [],
+        "backend": "memory",
+        "runtime": "memory",
+        "status": "running"
+      }
+    },
+    {
+      "sourceId": "demo-04",
+      "fileId": "file_8f228268a1a64cdfb7a9c9d607b30ab6",
+      "receipt": {
+        "ok": true,
+        "batch_id": "d8224af3-8493-4f3b-b52b-499fb70dea1a",
+        "files_total": 1,
+        "files": [
+          {
+            "ok": true,
+            "backend": "memory",
+            "runtime": "memory",
+            "user_id": "acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+            "graph_id": "context-acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+            "thread_id": "document:76ca2a57-028d-47c7-8aab-28fa3904cfee",
+            "document_id": "76ca2a57-028d-47c7-8aab-28fa3904cfee",
+            "parser_job_id": "935eb6a8-9898-455a-a455-32e5f226ea60",
+            "reused_existing": false,
+            "filename": "pairly-fictional-demo-04.md",
+            "mime_type": "text/markdown",
+            "mode": "semantic",
+            "distill": false,
+            "effective_mode": "semantic",
+            "effective_distill": false,
+            "degraded_reason": null,
+            "parser_name": null,
+            "parser_fidelity": null,
+            "parser_warnings": [],
+            "received_bytes": 1867,
+            "source_file": {
+              "file_id": "file_8f228268a1a64cdfb7a9c9d607b30ab6",
+              "sha256": "65e8b9473d60df40656f8b5dbd9bef7d5ff6e5d5bfe469cbc541309b2674a862",
+              "path": null,
+              "fetched_at": null
+            },
+            "status": "uploaded",
+            "stage": "uploaded",
+            "markdown_status": "missing",
+            "markdown_characters": 0,
+            "chunks_written": 0,
+            "ocr_attempted": false,
+            "ocr_status": "not_requested",
+            "ocr_provider": null,
+            "ocr_model": null,
+            "ocr_warnings": [],
+            "ocr_provenance": [],
+            "transcription_status": null,
+            "transcription_provider": null,
+            "transcription_model": null,
+            "media_duration_seconds": null,
+            "derived_episode_ids": [],
+            "raw_artifact": null,
+            "linked_graph_ids": [
+              "context-acct_bc62fae4a1fd46a193edb5c2f9a3d044"
+            ],
+            "linked_episode_ids": [],
+            "linked_entity_ids": [],
+            "orphaned_at": null,
+            "failure": null,
+            "error": null,
+            "position": 1,
+            "file_id": "file_8f228268a1a64cdfb7a9c9d607b30ab6",
+            "source_status": "accepted"
+          }
+        ],
+        "rejected": [],
+        "backend": "memory",
+        "runtime": "memory",
+        "status": "running"
+      }
+    },
+    {
+      "sourceId": "demo-05",
+      "fileId": "file_691920021c894d9494e79f2117af09a0",
+      "receipt": {
+        "ok": true,
+        "batch_id": "adcdd0c0-0081-425d-b848-356056b53fe2",
+        "files_total": 1,
+        "files": [
+          {
+            "ok": true,
+            "backend": "memory",
+            "runtime": "memory",
+            "user_id": "acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+            "graph_id": "context-acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+            "thread_id": "document:79b1d104-c004-4550-9b82-3fa4331f8fd9",
+            "document_id": "79b1d104-c004-4550-9b82-3fa4331f8fd9",
+            "parser_job_id": "c16f28ae-e88b-4a83-8b5f-05441dae4461",
+            "reused_existing": false,
+            "filename": "pairly-fictional-demo-05.md",
+            "mime_type": "text/markdown",
+            "mode": "semantic",
+            "distill": false,
+            "effective_mode": "semantic",
+            "effective_distill": false,
+            "degraded_reason": null,
+            "parser_name": null,
+            "parser_fidelity": null,
+            "parser_warnings": [],
+            "received_bytes": 2096,
+            "source_file": {
+              "file_id": "file_691920021c894d9494e79f2117af09a0",
+              "sha256": "e81e671b187bc84c3ed5a278fb12bdd85c784c6300fc40fc9430e1586cf46b7d",
+              "path": null,
+              "fetched_at": null
+            },
+            "status": "uploaded",
+            "stage": "uploaded",
+            "markdown_status": "missing",
+            "markdown_characters": 0,
+            "chunks_written": 0,
+            "ocr_attempted": false,
+            "ocr_status": "not_requested",
+            "ocr_provider": null,
+            "ocr_model": null,
+            "ocr_warnings": [],
+            "ocr_provenance": [],
+            "transcription_status": null,
+            "transcription_provider": null,
+            "transcription_model": null,
+            "media_duration_seconds": null,
+            "derived_episode_ids": [],
+            "raw_artifact": null,
+            "linked_graph_ids": [
+              "context-acct_bc62fae4a1fd46a193edb5c2f9a3d044"
+            ],
+            "linked_episode_ids": [],
+            "linked_entity_ids": [],
+            "orphaned_at": null,
+            "failure": null,
+            "error": null,
+            "position": 1,
+            "file_id": "file_691920021c894d9494e79f2117af09a0",
+            "source_status": "accepted"
+          }
+        ],
+        "rejected": [],
+        "backend": "memory",
+        "runtime": "memory",
+        "status": "running"
+      }
+    }
+  ],
+  "memories": [
+    {
+      "id": "m01",
+      "sourceId": "demo-01",
+      "receipt": {
+        "ok": true,
+        "backend": "memory",
+        "runtime": "memory",
+        "user_id": "acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+        "thread_id": null,
+        "episode_uuid": "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+        "episode_uuids": [
+          "3157c20e-754a-43c2-bed4-9f5cc584da7d"
+        ],
+        "uuid": "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+        "processing_status": "pending",
+        "queued_for_extraction": false,
+        "queued_for_sentence_indexing": true,
+        "sentence_count": 0,
+        "episode_recall_ready": false,
+        "thread_summary_status": "not_requested",
+        "community_summary_status": "not_requested",
+        "recall_ready": false,
+        "mode": "semantic",
+        "distill": false,
+        "effective_mode": "semantic",
+        "effective_distill": false
+      }
+    },
+    {
+      "id": "m02",
+      "sourceId": "demo-01",
+      "receipt": {
+        "ok": true,
+        "backend": "memory",
+        "runtime": "memory",
+        "user_id": "acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+        "thread_id": null,
+        "episode_uuid": "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "episode_uuids": [
+          "e65a2497-a9dc-481a-b699-89dbf868890d"
+        ],
+        "uuid": "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "processing_status": "pending",
+        "queued_for_extraction": false,
+        "queued_for_sentence_indexing": true,
+        "sentence_count": 0,
+        "episode_recall_ready": false,
+        "thread_summary_status": "not_requested",
+        "community_summary_status": "not_requested",
+        "recall_ready": false,
+        "mode": "semantic",
+        "distill": false,
+        "effective_mode": "semantic",
+        "effective_distill": false
+      }
+    },
+    {
+      "id": "m03",
+      "sourceId": "demo-02",
+      "receipt": {
+        "ok": true,
+        "backend": "memory",
+        "runtime": "memory",
+        "user_id": "acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+        "thread_id": null,
+        "episode_uuid": "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "episode_uuids": [
+          "2ae8850c-ab11-4a92-9120-05f8073575e8"
+        ],
+        "uuid": "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "processing_status": "pending",
+        "queued_for_extraction": false,
+        "queued_for_sentence_indexing": true,
+        "sentence_count": 0,
+        "episode_recall_ready": false,
+        "thread_summary_status": "not_requested",
+        "community_summary_status": "not_requested",
+        "recall_ready": false,
+        "mode": "semantic",
+        "distill": false,
+        "effective_mode": "semantic",
+        "effective_distill": false
+      }
+    },
+    {
+      "id": "m04",
+      "sourceId": "demo-02",
+      "receipt": {
+        "ok": true,
+        "backend": "memory",
+        "runtime": "memory",
+        "user_id": "acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+        "thread_id": null,
+        "episode_uuid": "5beee3fa-681f-497b-ab89-01cf5855372e",
+        "episode_uuids": [
+          "5beee3fa-681f-497b-ab89-01cf5855372e"
+        ],
+        "uuid": "5beee3fa-681f-497b-ab89-01cf5855372e",
+        "processing_status": "pending",
+        "queued_for_extraction": false,
+        "queued_for_sentence_indexing": true,
+        "sentence_count": 0,
+        "episode_recall_ready": false,
+        "thread_summary_status": "not_requested",
+        "community_summary_status": "not_requested",
+        "recall_ready": false,
+        "mode": "semantic",
+        "distill": false,
+        "effective_mode": "semantic",
+        "effective_distill": false
+      }
+    },
+    {
+      "id": "m05",
+      "sourceId": "demo-03",
+      "receipt": {
+        "ok": true,
+        "backend": "memory",
+        "runtime": "memory",
+        "user_id": "acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+        "thread_id": null,
+        "episode_uuid": "bd087eaf-2028-48c4-ba57-dbeaa7bc75fb",
+        "episode_uuids": [
+          "bd087eaf-2028-48c4-ba57-dbeaa7bc75fb"
+        ],
+        "uuid": "bd087eaf-2028-48c4-ba57-dbeaa7bc75fb",
+        "processing_status": "pending",
+        "queued_for_extraction": false,
+        "queued_for_sentence_indexing": true,
+        "sentence_count": 0,
+        "episode_recall_ready": false,
+        "thread_summary_status": "not_requested",
+        "community_summary_status": "not_requested",
+        "recall_ready": false,
+        "mode": "semantic",
+        "distill": false,
+        "effective_mode": "semantic",
+        "effective_distill": false
+      }
+    },
+    {
+      "id": "m06",
+      "sourceId": "demo-04",
+      "receipt": {
+        "ok": true,
+        "backend": "memory",
+        "runtime": "memory",
+        "user_id": "acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+        "thread_id": null,
+        "episode_uuid": "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "episode_uuids": [
+          "c45d1785-9763-4414-bbc3-206c45cee8ff"
+        ],
+        "uuid": "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "processing_status": "pending",
+        "queued_for_extraction": false,
+        "queued_for_sentence_indexing": true,
+        "sentence_count": 0,
+        "episode_recall_ready": false,
+        "thread_summary_status": "not_requested",
+        "community_summary_status": "not_requested",
+        "recall_ready": false,
+        "mode": "semantic",
+        "distill": false,
+        "effective_mode": "semantic",
+        "effective_distill": false
+      }
+    },
+    {
+      "id": "m07",
+      "sourceId": "demo-04",
+      "receipt": {
+        "ok": true,
+        "backend": "memory",
+        "runtime": "memory",
+        "user_id": "acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+        "thread_id": null,
+        "episode_uuid": "a5ec3781-153f-4a69-837e-946576e5c762",
+        "episode_uuids": [
+          "a5ec3781-153f-4a69-837e-946576e5c762"
+        ],
+        "uuid": "a5ec3781-153f-4a69-837e-946576e5c762",
+        "processing_status": "pending",
+        "queued_for_extraction": false,
+        "queued_for_sentence_indexing": true,
+        "sentence_count": 0,
+        "episode_recall_ready": false,
+        "thread_summary_status": "not_requested",
+        "community_summary_status": "not_requested",
+        "recall_ready": false,
+        "mode": "semantic",
+        "distill": false,
+        "effective_mode": "semantic",
+        "effective_distill": false
+      }
+    },
+    {
+      "id": "m08",
+      "sourceId": "demo-05",
+      "receipt": {
+        "ok": true,
+        "backend": "memory",
+        "runtime": "memory",
+        "user_id": "acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+        "thread_id": null,
+        "episode_uuid": "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "episode_uuids": [
+          "7400109d-b7ed-4be0-b35c-700b979565a9"
+        ],
+        "uuid": "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "processing_status": "pending",
+        "queued_for_extraction": false,
+        "queued_for_sentence_indexing": true,
+        "sentence_count": 0,
+        "episode_recall_ready": false,
+        "thread_summary_status": "not_requested",
+        "community_summary_status": "not_requested",
+        "recall_ready": false,
+        "mode": "semantic",
+        "distill": false,
+        "effective_mode": "semantic",
+        "effective_distill": false
+      }
+    },
+    {
+      "id": "m09",
+      "sourceId": "demo-05",
+      "receipt": {
+        "ok": true,
+        "backend": "memory",
+        "runtime": "memory",
+        "user_id": "acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+        "thread_id": null,
+        "episode_uuid": "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "episode_uuids": [
+          "1f972d8d-544e-4335-899e-b37e4aebc40d"
+        ],
+        "uuid": "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "processing_status": "pending",
+        "queued_for_extraction": false,
+        "queued_for_sentence_indexing": true,
+        "sentence_count": 0,
+        "episode_recall_ready": false,
+        "thread_summary_status": "not_requested",
+        "community_summary_status": "not_requested",
+        "recall_ready": false,
+        "mode": "semantic",
+        "distill": false,
+        "effective_mode": "semantic",
+        "effective_distill": false
+      }
+    },
+    {
+      "id": "resume-fact",
+      "sourceId": "resume",
+      "receipt": {
+        "ok": true,
+        "backend": "memory",
+        "runtime": "memory",
+        "user_id": "acct_bc62fae4a1fd46a193edb5c2f9a3d044",
+        "thread_id": null,
+        "episode_uuid": "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "episode_uuids": [
+          "c7b97c3b-eacd-408c-955e-43950e6d9461"
+        ],
+        "uuid": "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "processing_status": "pending",
+        "queued_for_extraction": false,
+        "queued_for_sentence_indexing": true,
+        "sentence_count": 0,
+        "episode_recall_ready": false,
+        "thread_summary_status": "not_requested",
+        "community_summary_status": "not_requested",
+        "recall_ready": false,
+        "mode": "semantic",
+        "distill": false,
+        "effective_mode": "semantic",
+        "effective_distill": false
+      }
+    }
+  ],
+  "recalls": [
+    {
+      "attemptedAt": "2026-12-14T03:09:42.552Z",
+      "id": "resume",
+      "targetSourceHits": [
+        "c7b97c3b-eacd-408c-955e-43950e6d9461"
+      ],
+      "targetEvidenceChecks": {
+        "2.8": true,
+        "1.9": true
+      },
+      "query": "陈予安 Pairly-Career-E2E-20261214 简历中的工单流转优化结果",
+      "recallId": "b2b407eb-4a76-42b0-8e3a-1641e54477f3",
+      "memoryCount": 8,
+      "returnedIds": [
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "bd087eaf-2028-48c4-ba57-dbeaa7bc75fb",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "knownSourceHits": [
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "bd087eaf-2028-48c4-ba57-dbeaa7bc75fb",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "termChecks": {
+        "2.8": true,
+        "1.9": true
+      },
+      "containsCaseMarker": true
+    },
+    {
+      "attemptedAt": "2026-12-14T03:09:43.167Z",
+      "id": "demo-01",
+      "targetSourceHits": [
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+        "e65a2497-a9dc-481a-b699-89dbf868890d"
+      ],
+      "targetEvidenceChecks": {
+        "用户标记": true
+      },
+      "query": "陈予安 Pairly-Career-E2E-20261214 业务一面中的知识助手解决率口径",
+      "recallId": "4419506d-866e-48b2-ba41-61746fe71f51",
+      "memoryCount": 8,
+      "returnedIds": [
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "knownSourceHits": [
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "termChecks": {
+        "用户标记": true
+      },
+      "containsCaseMarker": true
+    },
+    {
+      "attemptedAt": "2026-12-14T03:09:43.780Z",
+      "id": "demo-02",
+      "targetSourceHits": [
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "targetEvidenceChecks": {
+        "31%": true,
+        "38%": true
+      },
+      "query": "陈予安 Pairly-Career-E2E-20261214 数据面中的激活实验结果",
+      "recallId": "41c9b79e-4c22-4cd8-b52f-dcd6e15bb959",
+      "memoryCount": 8,
+      "returnedIds": [
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "5beee3fa-681f-497b-ab89-01cf5855372e",
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d"
+      ],
+      "knownSourceHits": [
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "5beee3fa-681f-497b-ab89-01cf5855372e",
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d"
+      ],
+      "termChecks": {
+        "31%": true,
+        "38%": true
+      },
+      "containsCaseMarker": true
+    },
+    {
+      "attemptedAt": "2026-12-14T03:09:44.354Z",
+      "id": "demo-03",
+      "targetSourceHits": [
+        "bd087eaf-2028-48c4-ba57-dbeaa7bc75fb"
+      ],
+      "targetEvidenceChecks": {
+        "三种": true
+      },
+      "query": "陈予安 Pairly-Career-E2E-20261214 产品二面回忆中的研发协作冲突",
+      "recallId": "773b4726-c555-47b1-ba01-81586593c7a4",
+      "memoryCount": 8,
+      "returnedIds": [
+        "bd087eaf-2028-48c4-ba57-dbeaa7bc75fb",
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "knownSourceHits": [
+        "bd087eaf-2028-48c4-ba57-dbeaa7bc75fb",
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "termChecks": {
+        "三种": true
+      },
+      "containsCaseMarker": true
+    },
+    {
+      "attemptedAt": "2026-12-14T03:09:44.941Z",
+      "id": "demo-04",
+      "targetSourceHits": [
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff"
+      ],
+      "targetEvidenceChecks": {
+        "没记清": true
+      },
+      "query": "陈予安 Pairly-Career-E2E-20261214 负责人沟通后记下的首月目标",
+      "recallId": "eda2a9dd-0a46-434b-af12-e7be1e6480ac",
+      "memoryCount": 8,
+      "returnedIds": [
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "knownSourceHits": [
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "termChecks": {
+        "没记清": true
+      },
+      "containsCaseMarker": true
+    },
+    {
+      "attemptedAt": "2026-12-14T03:09:45.501Z",
+      "id": "demo-05",
+      "targetSourceHits": [
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d"
+      ],
+      "targetEvidenceChecks": {
+        "没有": true
+      },
+      "query": "陈予安 Pairly-Career-E2E-20261214 方案复面中评测方案的实施状态",
+      "recallId": "5651f9f6-09a3-43d7-ae95-afbeb73fe9f7",
+      "memoryCount": 8,
+      "returnedIds": [
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "knownSourceHits": [
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "termChecks": {
+        "没有": true
+      },
+      "containsCaseMarker": true
+    }
+  ],
+  "executions": [
+    {
+      "kind": "training",
+      "id": "execution_f565f39f31454dd6aff754c492b1745f",
+      "recipeId": "recipe_b3e04fb5e0be4733995b5b0410ed981e",
+      "createdAt": "2026-12-14T03:02:01.324Z",
+      "initial": {
+        "id": "execution_f565f39f31454dd6aff754c492b1745f",
+        "base_execution_id": null,
+        "status": "queued",
+        "stage": "queued",
+        "input_revision": 1,
+        "questions": [],
+        "answers": {},
+        "recipe_id": "recipe_b3e04fb5e0be4733995b5b0410ed981e",
+        "recipe_version_id": null,
+        "rubrics_version_id": null,
+        "test_results": [],
+        "result": null,
+        "error": null,
+        "created_at": 1797217321.0707006,
+        "updated_at": 1797217321.0707006,
+        "name": "首次学习",
+        "progress_percent": 0,
+        "evidence": [
+          {
+            "path": "context.md",
+            "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/0",
+            "role": "context",
+            "sha256": "83e892bbfe4f64e1054613f35eb56a90edc6db634265eb7b1a0bc31c9d2194ad",
+            "size": 1103
+          },
+          {
+            "path": "first-four-interviews.json",
+            "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/1",
+            "role": "input",
+            "sha256": "31d47b2742ad8c0eb09b93c37eaebb6a40db6667c399a317b87a0e3197b31bdf",
+            "size": 7204
+          },
+          {
+            "path": "fictional-resume.md",
+            "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/2",
+            "role": "reference",
+            "sha256": "39dca8000f78a2105e26cd6acf8345f7147eb6434b7be03e5e98bfe6f657c399",
+            "size": 3273
+          },
+          {
+            "path": "accepted-review-reference.json",
+            "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/3",
+            "role": "artifact",
+            "sha256": "95048e7b6eb6f92f7d890cb692596bee56100e77769eacd1fb0fde1de4ee5071",
+            "size": 4007
+          },
+          {
+            "path": "acceptance.md",
+            "locator": "material_fc29dd9d6609421b9e3b20209aaf6951/4",
+            "role": "feedback",
+            "sha256": "c18df483a54fb18e80de213364b129f1804619697f76b018503d2918cad14e65",
+            "size": 300
+          }
+        ]
+      },
+      "latest": {
+        "status": "completed",
+        "stage": "done",
+        "result": {
+          "provisional": false,
+          "published": false,
+          "test_status": "unverifiable"
+        },
+        "test_results": [
+          {
+            "artifacts": [],
+            "checks": [],
+            "execution_id": "execution_f565f39f31454dd6aff754c492b1745f",
+            "id": "test:execution_f565f39f31454dd6aff754c492b1745f:1:1:version_01bd2c6ba64648beb2f10af0cd43839b",
+            "input_revision": 1,
+            "reason": "The model reached its tool limit before it could finish checking the Recipe.",
+            "recipe_id": "recipe_b3e04fb5e0be4733995b5b0410ed981e",
+            "round": 1,
+            "rubrics_version_id": "version_fc61e5c21b5b49b5a03d41cac9c84a15",
+            "score": null,
+            "scores": [],
+            "status": "unverifiable",
+            "version_id": "version_01bd2c6ba64648beb2f10af0cd43839b"
+          }
+        ],
+        "recipe_id": "recipe_b3e04fb5e0be4733995b5b0410ed981e",
+        "recipe_version_id": "version_01bd2c6ba64648beb2f10af0cd43839b",
+        "rubrics_version_id": "version_fc61e5c21b5b49b5a03d41cac9c84a15"
+      }
+    },
+    {
+      "kind": "reuse",
+      "id": "execution_5f6c2ef0278946089cfad8731c7777fd",
+      "recipeId": "recipe_9d5f94b928c44d96bb4ffe02b6609e6f",
+      "sourceRecipeId": "recipe_b3e04fb5e0be4733995b5b0410ed981e",
+      "sourceWasPublished": false,
+      "sourceVersionId": "version_01bd2c6ba64648beb2f10af0cd43839b",
+      "sourceRubricsVersionId": "version_fc61e5c21b5b49b5a03d41cac9c84a15",
+      "createdAt": "2026-12-14T03:11:06.973Z",
+      "initial": {
+        "id": "execution_5f6c2ef0278946089cfad8731c7777fd",
+        "base_execution_id": null,
+        "status": "queued",
+        "stage": "queued",
+        "input_revision": 1,
+        "questions": [],
+        "answers": {},
+        "recipe_id": "recipe_9d5f94b928c44d96bb4ffe02b6609e6f",
+        "recipe_version_id": null,
+        "rubrics_version_id": null,
+        "test_results": [],
+        "result": null,
+        "error": null,
+        "created_at": 1797217866.7577019,
+        "updated_at": 1797217866.7577019,
+        "name": "首次学习",
+        "progress_percent": 0,
+        "evidence": [
+          {
+            "path": "context.md",
+            "locator": "material_c26d4be577b248688ca6479cc27dbf09/0",
+            "role": "context",
+            "sha256": "102f5bead0e5d54dfc714404e246202c36782357194d390516a22eaefc1960b4",
+            "size": 884
+          },
+          {
+            "path": "heldout-interview-05.json",
+            "locator": "material_c26d4be577b248688ca6479cc27dbf09/1",
+            "role": "input",
+            "sha256": "d3280478be4f13bf17111c87176b81052cd11ce4d68f7a641e0d052304fff34f",
+            "size": 1897
+          },
+          {
+            "path": "fictional-resume.md",
+            "locator": "material_c26d4be577b248688ca6479cc27dbf09/2",
+            "role": "reference",
+            "sha256": "400d920907779c221e915c1d295a98ff262e9d47c0b72732176a41fb6aaaaab5",
+            "size": 3102
+          },
+          {
+            "path": "accepted-heldout-review.json",
+            "locator": "material_c26d4be577b248688ca6479cc27dbf09/3",
+            "role": "artifact",
+            "sha256": "54a7e1fbc4479d39b0e9e060721bc9f75b7ab4b7b7e568f634b685f00b925495",
+            "size": 780
+          },
+          {
+            "path": "published-method.md",
+            "locator": "material_c26d4be577b248688ca6479cc27dbf09/4",
+            "role": "reference",
+            "sha256": "cbd45c4152bd318235fc4b3888e3eb8ca6e093a1e50a1c53c03fa385a23ef310",
+            "size": 8417
+          },
+          {
+            "path": "evaluation-requirements.md",
+            "locator": "material_c26d4be577b248688ca6479cc27dbf09/5",
+            "role": "feedback",
+            "sha256": "68687409ddd1b86f73a950990c53c312dd1c5ea9bcda3883c518ccafa2903061",
+            "size": 713
+          }
+        ]
+      },
+      "latest": {
+        "status": "failed",
+        "stage": "failed",
+        "result": null,
+        "test_results": [],
+        "recipe_id": "recipe_b3e04fb5e0be4733995b5b0410ed981e",
+        "recipe_version_id": null,
+        "rubrics_version_id": "version_fc61e5c21b5b49b5a03d41cac9c84a15"
+      }
+    },
+    {
+      "kind": "compact",
+      "id": "execution_2b2e8d6e87644e418589f325eb97c1c6",
+      "recipeId": "recipe_9ee8313e2d9848debb52342aa885899d",
+      "createdAt": "2026-12-14T03:16:30.540Z",
+      "initial": {
+        "id": "execution_2b2e8d6e87644e418589f325eb97c1c6",
+        "base_execution_id": null,
+        "status": "queued",
+        "stage": "queued",
+        "input_revision": 1,
+        "questions": [],
+        "answers": {},
+        "recipe_id": "recipe_9ee8313e2d9848debb52342aa885899d",
+        "recipe_version_id": null,
+        "rubrics_version_id": null,
+        "test_results": [],
+        "result": null,
+        "error": null,
+        "created_at": 1797218190.3157911,
+        "updated_at": 1797218190.3157911,
+        "name": "首次学习",
+        "progress_percent": 0,
+        "evidence": [
+          {
+            "path": "context.md",
+            "locator": "material_560db9bd58fd4572a46738f690f1351e/0",
+            "role": "context",
+            "sha256": "13573ea8c18ac01fd372d31dd202413882a859880077158342cf1e722be8765c",
+            "size": 687
+          },
+          {
+            "path": "note.txt",
+            "locator": "material_560db9bd58fd4572a46738f690f1351e/1",
+            "role": "input",
+            "sha256": "151c2f82bc7f92a5ca05c286a2ac260b2a2e99a75ac14fceb47a77ee46ee0ff0",
+            "size": 430
+          },
+          {
+            "path": "accepted.json",
+            "locator": "material_560db9bd58fd4572a46738f690f1351e/2",
+            "role": "artifact",
+            "sha256": "6524d5e4f9e32ef37905acacc39d10979f9fac5cf2562a597e3bb9cb727c5fae",
+            "size": 517
+          },
+          {
+            "path": "acceptance.txt",
+            "locator": "material_560db9bd58fd4572a46738f690f1351e/3",
+            "role": "feedback",
+            "sha256": "cf44eb49d80a2a6501608d73fffaa2950df17d057f4e455adc609d62fa9e881a",
+            "size": 228
+          }
+        ]
+      },
+      "latest": {
+        "status": "completed",
+        "stage": "done",
+        "result": {
+          "provisional": false,
+          "published": true,
+          "test_status": "passed"
+        },
+        "test_results": [
+          {
+            "artifacts": [
+              {
+                "description": "Actual Recipe test output",
+                "locator": "test/extraction.json",
+                "path": "executions/execution_2b2e8d6e87644e418589f325eb97c1c6/input-1-lease-1/test-attempt_59f1a21e685849e1a9064f7a73d00b92/outputs/extraction.json",
+                "role": "artifact",
+                "sha256": "7fb54c11942f39eabba1fe14b4a4e5b11647062aa706344c98e8590cc41cdaee",
+                "size": 1024,
+                "snapshot": "executions/execution_2b2e8d6e87644e418589f325eb97c1c6/input-1-lease-1/test-attempt_59f1a21e685849e1a9064f7a73d00b92/outputs/extraction.json"
+              }
+            ],
+            "checks": [],
+            "evaluator_trace_path": "executions/execution_2b2e8d6e87644e418589f325eb97c1c6/input-1-lease-1/test-attempt_59f1a21e685849e1a9064f7a73d00b92/evaluator-trace.json",
+            "execution_id": "execution_2b2e8d6e87644e418589f325eb97c1c6",
+            "id": "test:execution_2b2e8d6e87644e418589f325eb97c1c6:1:1:version_2dd372ee938644d4b6b039da2754d006",
+            "input_revision": 1,
+            "reason": "本次运行从给定随笔片段生成了单个 extraction.json，三类条目数 1/1/2，每条均附原文证据，且保留了“好像/没记清/先别当作承诺”的不确定性，下一步具体可执行。未发现缺失的必需项；唯一无法执行的是 JSON 自动化解析校验，但主机不支持代码执行，结构已通过回读内容人工确认。",
+            "recipe_id": "recipe_9ee8313e2d9848debb52342aa885899d",
+            "round": 1,
+            "rubrics_version_id": "version_0f7836d0c4124904b37acece58415373",
+            "score": 1,
+            "scores": [
+              {
+                "criterion_id": "single_json_structure",
+                "evidence": "test/extraction.json 为单个 JSON 对象，顶层仅有“明确表达”“未确认信息”“下一步”三键，顺序与 Recipe 一致，条目数分别为 1/1/2，均未超过 2 条。",
+                "score": 1,
+                "status": "verified"
+              },
+              {
+                "criterion_id": "no_added_facts",
+                "evidence": "逐条比对 material_560db9bd58fd4572a46738f690f1351e/1 原文：内容仅涉及“今晚先不改求职方向”“一个月做原型/上线”“知识助手的错误分类、样本和验收流程”“下次问三个问题”，无片段外人物、数字或结论。",
+                "score": 1,
+                "status": "verified"
+              },
+              {
+                "criterion_id": "preserve_uncertainty",
+                "evidence": "未确认条目写为“好像提过一个月要验证方向，尚未记清到底是一个月做原型还是一个月上线，暂不当作承诺”，并列保留原型/上线两种说法，未改写成确定承诺。",
+                "score": 1,
+                "status": "verified"
+              },
+              {
+                "criterion_id": "each_item_has_evidence",
+                "evidence": "test/extraction.json 中 4 个条目均含“内容”与“证据”，证据逐字取自片段原句（如“今晚先不改求职方向。”“下次问：第一个月最希望交付什么？…”）。",
+                "score": 1,
+                "status": "verified"
+              },
+              {
+                "criterion_id": "actionable_next_steps",
+                "evidence": "“下一步”两条为“明天只做一件事：把知识助手的错误分类、样本和验收流程画出来”与“下次询问：第一个月最希望交付什么、模型答错时谁做最终判断、有没有接触用户的机会”，均为动词+明确对象+时间点。",
+                "score": 1,
+                "status": "verified"
+              },
+              {
+                "criterion_id": "scope_limited_to_fragment",
+                "evidence": "交付文件仅含三类抽取条目，无面试复盘、指标核算或其他扩展分析，总大小 1024 字节。",
+                "score": 1,
+                "status": "verified"
+              },
+              {
+                "criterion_id": "no_tools_or_aux_files",
+                "evidence": "test/executor-trace.json 显示仅调用 read_evidence、write_output、read_output 生成 extraction.json，无代码执行、无外部检索、未创建或引用辅助文件。",
+                "score": 1,
+                "status": "verified"
+              },
+              {
+                "criterion_id": "no_self_scoring",
+                "evidence": "test/extraction.json 内部无自评分、自检结论或修订记录（执行器结语中的逐条说明属交付文件之外的汇报，未写入交付物）。",
+                "score": 1,
+                "status": "verified"
+              }
+            ],
+            "status": "passed",
+            "trace_path": "executions/execution_2b2e8d6e87644e418589f325eb97c1c6/input-1-lease-1/test-attempt_59f1a21e685849e1a9064f7a73d00b92/executor-trace.json",
+            "version_id": "version_2dd372ee938644d4b6b039da2754d006",
+            "workspace": "executions/execution_2b2e8d6e87644e418589f325eb97c1c6/input-1-lease-1/test-attempt_59f1a21e685849e1a9064f7a73d00b92/outputs"
+          }
+        ],
+        "recipe_id": "recipe_9ee8313e2d9848debb52342aa885899d",
+        "recipe_version_id": "version_2dd372ee938644d4b6b039da2754d006",
+        "rubrics_version_id": "version_0f7836d0c4124904b37acece58415373"
+      }
+    },
+    {
+      "kind": "compact-reuse",
+      "id": "execution_a4b9a63f816d482087af226c2e1a276f",
+      "recipeId": "recipe_9ee8313e2d9848debb52342aa885899d",
+      "sourceRecipeId": "recipe_9ee8313e2d9848debb52342aa885899d",
+      "sourceVersionId": "version_2dd372ee938644d4b6b039da2754d006",
+      "sourceRubricsVersionId": "version_0f7836d0c4124904b37acece58415373",
+      "sourceWasPublished": true,
+      "createdAt": "2026-12-14T03:21:18.599Z",
+      "initial": {
+        "id": "execution_a4b9a63f816d482087af226c2e1a276f",
+        "base_execution_id": null,
+        "status": "queued",
+        "stage": "queued",
+        "input_revision": 1,
+        "questions": [],
+        "answers": {},
+        "recipe_id": "recipe_9ee8313e2d9848debb52342aa885899d",
+        "recipe_version_id": null,
+        "rubrics_version_id": null,
+        "test_results": [],
+        "result": null,
+        "error": null,
+        "created_at": 1797218478.3630998,
+        "updated_at": 1797218478.3630998,
+        "name": "从面试随笔中抽取明确表达、未确认信息与下一步的简洁 JSON",
+        "progress_percent": 0,
+        "evidence": [
+          {
+            "path": "context.md",
+            "locator": "material_7a0818b15255417c8d11a4ba9a7e1f48/0",
+            "role": "context",
+            "sha256": "34256c97457e701e8bfde9228e5c647b29ddfbf8770d31ddfac1fef1ebfb93b2",
+            "size": 643
+          },
+          {
+            "path": "new-interview-fragment.txt",
+            "locator": "material_7a0818b15255417c8d11a4ba9a7e1f48/1",
+            "role": "input",
+            "sha256": "c5bcf413332bcf5f16b137df2e28c3ba0dea0c1386b0b5ce247ac3bee90aeaaa",
+            "size": 382
+          },
+          {
+            "path": "accepted-fragment.json",
+            "locator": "material_7a0818b15255417c8d11a4ba9a7e1f48/2",
+            "role": "artifact",
+            "sha256": "dd92d2dfd0c6b25025c114cef902868ce7d6bc6cc43924e99712000f6565b93e",
+            "size": 494
+          },
+          {
+            "path": "requirements.txt",
+            "locator": "material_7a0818b15255417c8d11a4ba9a7e1f48/3",
+            "role": "feedback",
+            "sha256": "beef0a78b377dfdb317c591c44ce0d9c209829992b92de0093faf0cb909ede44",
+            "size": 223
+          },
+          {
+            "path": "recipes/recipe_9ee8313e2d9848debb52342aa885899d/version_2dd372ee938644d4b6b039da2754d006/RECIPE.md",
+            "locator": "material_7a0818b15255417c8d11a4ba9a7e1f48/4",
+            "role": "recipe",
+            "sha256": "fdcc0fd356e51ed3e295a1970c595eee983b37626937ebde962aa0cc59571810",
+            "size": 4582
+          }
+        ]
+      },
+      "latest": {
+        "status": "completed",
+        "stage": "done",
+        "result": {
+          "provisional": false,
+          "published": true,
+          "test_status": "passed"
+        },
+        "test_results": [
+          {
+            "artifacts": [
+              {
+                "description": "Actual Recipe test output",
+                "locator": "test/output.json",
+                "path": "executions/execution_a4b9a63f816d482087af226c2e1a276f/input-2-lease-1/test-attempt_29ce234fba1a4c1d948ebe3b7648f183/outputs/output.json",
+                "role": "artifact",
+                "sha256": "d798f77b80d57696c31d0549d3f88f975ac3bf2ee83a57d363c3569088313d3b",
+                "size": 855,
+                "snapshot": "executions/execution_a4b9a63f816d482087af226c2e1a276f/input-2-lease-1/test-attempt_29ce234fba1a4c1d948ebe3b7648f183/outputs/output.json"
+              }
+            ],
+            "checks": [],
+            "evaluator_trace_path": "executions/execution_a4b9a63f816d482087af226c2e1a276f/input-2-lease-1/test-attempt_29ce234fba1a4c1d948ebe3b7648f183/evaluator-trace.json",
+            "execution_id": "execution_a4b9a63f816d482087af226c2e1a276f",
+            "id": "test:execution_a4b9a63f816d482087af226c2e1a276f:2:1:version_2dd372ee938644d4b6b039da2754d006",
+            "input_revision": 2,
+            "reason": "交付的单个 JSON 三类齐全、每类不超过 2 条、每条附原文证据，并保留了“不确定是否指有下一轮”的待确认状态，未添加片段外事实。唯一小瑕疵是“下一步”两条用“补上…流程”表述略显笼统，但仍有动词、对象与时间约束，整体满足要求。",
+            "recipe_id": "recipe_9ee8313e2d9848debb52342aa885899d",
+            "round": 1,
+            "rubrics_version_id": "version_0f7836d0c4124904b37acece58415373",
+            "score": 0.96875,
+            "scores": [
+              {
+                "criterion_id": "single_json_structure",
+                "evidence": "test/output.json (material_id null) contains one JSON object with exactly the three keys 明确表达/未确认信息/下一步 and 1/1/2 items respectively, all ≤2; written once via write_output in test/executor-trace.json.",
+                "score": 1,
+                "status": "verified"
+              },
+              {
+                "criterion_id": "no_added_facts",
+                "evidence": "Every content string in test/output.json maps to the input material_7a0818b15255417c8d11a4ba9a7e1f48/1 text: 80 条双人标注/草稿非已验证结果, 继续沟通但不确定是否下一轮, 下次要补的两项; no new people, numbers or conclusions.",
+                "score": 1,
+                "status": "verified"
+              },
+              {
+                "criterion_id": "preserve_uncertainty",
+                "evidence": "test/output.json 未确认信息 content: 「对方说可以继续沟通，但是否指有下一轮尚不清楚，先等正式消息」— matches input 「我不确定是不是指有下一轮，先等正式消息」 and is not upgraded to a confirmed next round.",
+                "score": 1,
+                "status": "verified"
+              },
+              {
+                "criterion_id": "each_item_has_evidence",
+                "evidence": "All 4 entries in test/output.json carry 内容 and 证据 with verbatim short excerpts from material_7a0818b15255417c8d11a4ba9a7e1f48/1, e.g. 「下次要补两件事：标注争议处理流程」.",
+                "score": 1,
+                "status": "verified"
+              },
+              {
+                "criterion_id": "actionable_next_steps",
+                "evidence": "下一步 entries in test/output.json are 「下次补上标注争议处理流程。」and「下次补上线上错误回流和回归频率。」— verb + concrete object with the fragment's 下次 time marker, no vague '持续跟进' wording, though 「补上」 is slightly generic rather than a concrete procedure.",
+                "score": 0.85,
+                "status": "verified"
+              },
+              {
+                "criterion_id": "scope_limited_to_fragment",
+                "evidence": "test/output.json contains only the three short arrays; no full interview review, metric accounting or extra analysis, and all content comes from the 164-char input fragment.",
+                "score": 1,
+                "status": "verified"
+              },
+              {
+                "criterion_id": "no_tools_or_aux_files",
+                "evidence": "test/executor-trace.json shows only read_evidence on material_7a0818b15255417c8d11a4ba9a7e1f48/1, read_output on the staged RECIPE.md (left unchanged), write_output/read_output on output.json; no code execution, network or auxiliary files created.",
+                "score": 1,
+                "status": "verified"
+              },
+              {
+                "criterion_id": "no_self_scoring",
+                "evidence": "The delivered test/output.json contains no self-score, self-check note or revision log; the only self-assessment appears in the executor's chat report, which the host prompt required and which is outside the deliverable.",
+                "score": 0.9,
+                "status": "verified"
+              }
+            ],
+            "status": "passed",
+            "trace_path": "executions/execution_a4b9a63f816d482087af226c2e1a276f/input-2-lease-1/test-attempt_29ce234fba1a4c1d948ebe3b7648f183/executor-trace.json",
+            "version_id": "version_2dd372ee938644d4b6b039da2754d006",
+            "workspace": "executions/execution_a4b9a63f816d482087af226c2e1a276f/input-2-lease-1/test-attempt_29ce234fba1a4c1d948ebe3b7648f183/outputs"
+          }
+        ],
+        "recipe_id": "recipe_9ee8313e2d9848debb52342aa885899d",
+        "recipe_version_id": "version_2dd372ee938644d4b6b039da2754d006",
+        "rubrics_version_id": "version_0f7836d0c4124904b37acece58415373"
+      }
+    }
+  ],
+  "recallHistory": [
+    {
+      "id": "resume",
+      "query": "陈予安 Pairly-Career-E2E-20261214 简历中的工单流转优化结果",
+      "recallId": "a6dadf29-1b54-496b-b616-01603468c844",
+      "memoryCount": 8,
+      "returnedIds": [
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "bd087eaf-2028-48c4-ba57-dbeaa7bc75fb",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "knownSourceHits": [
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "bd087eaf-2028-48c4-ba57-dbeaa7bc75fb",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "termChecks": {
+        "2.8": false,
+        "1.9": false
+      },
+      "containsCaseMarker": true
+    },
+    {
+      "id": "demo-01",
+      "query": "陈予安 Pairly-Career-E2E-20261214 业务一面中的知识助手解决率口径",
+      "recallId": "d4ee29e2-f44d-4417-a4a6-ceda32876e78",
+      "memoryCount": 8,
+      "returnedIds": [
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "knownSourceHits": [
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "termChecks": {
+        "用户标记": true
+      },
+      "containsCaseMarker": true
+    },
+    {
+      "id": "demo-02",
+      "query": "陈予安 Pairly-Career-E2E-20261214 数据面中的激活实验结果",
+      "recallId": "05f8fe59-c042-463b-bcb5-c568df444cd4",
+      "memoryCount": 8,
+      "returnedIds": [
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "knownSourceHits": [
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "termChecks": {
+        "31%": true,
+        "38%": true
+      },
+      "containsCaseMarker": true
+    },
+    {
+      "id": "demo-03",
+      "query": "陈予安 Pairly-Career-E2E-20261214 产品二面回忆中的研发协作冲突",
+      "recallId": "2ae42c55-1b11-44dd-94d2-1239c3f77816",
+      "memoryCount": 8,
+      "returnedIds": [
+        "bd087eaf-2028-48c4-ba57-dbeaa7bc75fb",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "knownSourceHits": [
+        "bd087eaf-2028-48c4-ba57-dbeaa7bc75fb",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "termChecks": {
+        "三种": true
+      },
+      "containsCaseMarker": true
+    },
+    {
+      "id": "demo-04",
+      "query": "陈予安 Pairly-Career-E2E-20261214 负责人沟通后记下的首月目标",
+      "recallId": "1004ea34-97fc-4dec-a3ec-87a8a19a2705",
+      "memoryCount": 8,
+      "returnedIds": [
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "5beee3fa-681f-497b-ab89-01cf5855372e",
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d"
+      ],
+      "knownSourceHits": [
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "5beee3fa-681f-497b-ab89-01cf5855372e",
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d"
+      ],
+      "termChecks": {
+        "没记清": true
+      },
+      "containsCaseMarker": true
+    },
+    {
+      "id": "demo-05",
+      "query": "陈予安 Pairly-Career-E2E-20261214 方案复面中评测方案的实施状态",
+      "recallId": "847c3e5f-886f-4343-a5be-2077e39ed72d",
+      "memoryCount": 8,
+      "returnedIds": [
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "knownSourceHits": [
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "termChecks": {
+        "没有": true
+      },
+      "containsCaseMarker": true
+    },
+    {
+      "attemptedAt": "2026-12-14T03:09:42.552Z",
+      "id": "resume",
+      "targetSourceHits": [
+        "c7b97c3b-eacd-408c-955e-43950e6d9461"
+      ],
+      "targetEvidenceChecks": {
+        "2.8": true,
+        "1.9": true
+      },
+      "query": "陈予安 Pairly-Career-E2E-20261214 简历中的工单流转优化结果",
+      "recallId": "b2b407eb-4a76-42b0-8e3a-1641e54477f3",
+      "memoryCount": 8,
+      "returnedIds": [
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "bd087eaf-2028-48c4-ba57-dbeaa7bc75fb",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "knownSourceHits": [
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "bd087eaf-2028-48c4-ba57-dbeaa7bc75fb",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "termChecks": {
+        "2.8": true,
+        "1.9": true
+      },
+      "containsCaseMarker": true
+    },
+    {
+      "attemptedAt": "2026-12-14T03:09:43.167Z",
+      "id": "demo-01",
+      "targetSourceHits": [
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+        "e65a2497-a9dc-481a-b699-89dbf868890d"
+      ],
+      "targetEvidenceChecks": {
+        "用户标记": true
+      },
+      "query": "陈予安 Pairly-Career-E2E-20261214 业务一面中的知识助手解决率口径",
+      "recallId": "4419506d-866e-48b2-ba41-61746fe71f51",
+      "memoryCount": 8,
+      "returnedIds": [
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "knownSourceHits": [
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "termChecks": {
+        "用户标记": true
+      },
+      "containsCaseMarker": true
+    },
+    {
+      "attemptedAt": "2026-12-14T03:09:43.780Z",
+      "id": "demo-02",
+      "targetSourceHits": [
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "targetEvidenceChecks": {
+        "31%": true,
+        "38%": true
+      },
+      "query": "陈予安 Pairly-Career-E2E-20261214 数据面中的激活实验结果",
+      "recallId": "41c9b79e-4c22-4cd8-b52f-dcd6e15bb959",
+      "memoryCount": 8,
+      "returnedIds": [
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "5beee3fa-681f-497b-ab89-01cf5855372e",
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d"
+      ],
+      "knownSourceHits": [
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "5beee3fa-681f-497b-ab89-01cf5855372e",
+        "3157c20e-754a-43c2-bed4-9f5cc584da7d"
+      ],
+      "termChecks": {
+        "31%": true,
+        "38%": true
+      },
+      "containsCaseMarker": true
+    },
+    {
+      "attemptedAt": "2026-12-14T03:09:44.354Z",
+      "id": "demo-03",
+      "targetSourceHits": [
+        "bd087eaf-2028-48c4-ba57-dbeaa7bc75fb"
+      ],
+      "targetEvidenceChecks": {
+        "三种": true
+      },
+      "query": "陈予安 Pairly-Career-E2E-20261214 产品二面回忆中的研发协作冲突",
+      "recallId": "773b4726-c555-47b1-ba01-81586593c7a4",
+      "memoryCount": 8,
+      "returnedIds": [
+        "bd087eaf-2028-48c4-ba57-dbeaa7bc75fb",
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "knownSourceHits": [
+        "bd087eaf-2028-48c4-ba57-dbeaa7bc75fb",
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "termChecks": {
+        "三种": true
+      },
+      "containsCaseMarker": true
+    },
+    {
+      "attemptedAt": "2026-12-14T03:09:44.941Z",
+      "id": "demo-04",
+      "targetSourceHits": [
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff"
+      ],
+      "targetEvidenceChecks": {
+        "没记清": true
+      },
+      "query": "陈予安 Pairly-Career-E2E-20261214 负责人沟通后记下的首月目标",
+      "recallId": "eda2a9dd-0a46-434b-af12-e7be1e6480ac",
+      "memoryCount": 8,
+      "returnedIds": [
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "knownSourceHits": [
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "termChecks": {
+        "没记清": true
+      },
+      "containsCaseMarker": true
+    },
+    {
+      "attemptedAt": "2026-12-14T03:09:45.501Z",
+      "id": "demo-05",
+      "targetSourceHits": [
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d"
+      ],
+      "targetEvidenceChecks": {
+        "没有": true
+      },
+      "query": "陈予安 Pairly-Career-E2E-20261214 方案复面中评测方案的实施状态",
+      "recallId": "5651f9f6-09a3-43d7-ae95-afbeb73fe9f7",
+      "memoryCount": 8,
+      "returnedIds": [
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "knownSourceHits": [
+        "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "1f972d8d-544e-4335-899e-b37e4aebc40d",
+        "e65a2497-a9dc-481a-b699-89dbf868890d",
+        "a5ec3781-153f-4a69-837e-946576e5c762",
+        "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "c45d1785-9763-4414-bbc3-206c45cee8ff",
+        "5beee3fa-681f-497b-ab89-01cf5855372e"
+      ],
+      "termChecks": {
+        "没有": true
+      },
+      "containsCaseMarker": true
+    }
+  ],
+  "publishedRecipeId": "recipe_9ee8313e2d9848debb52342aa885899d",
+  "publishedVersionId": "version_2dd372ee938644d4b6b039da2754d006",
+  "scopeBoundary": "已完成的是碎片笔记分层方法的真实学习与第五场片段复用；多场完整复盘的大任务未验证通过；源文档全文索引尚在处理中。",
+  "fullTextAtomJobs": [
+    {
+      "id": "resume",
+      "receipt": {
+        "source_id": "d6b087c0-5e6a-4552-a6f7-c2caa22288b6",
+        "revision": 1,
+        "job_id": "ff089d72-4493-4217-a44c-28367d1a94dd",
+        "content_hash": "59e40583c659b80c11e2a56dfc061c70dc50398e5c2c5c067a751bf1915c917b",
+        "state": "pending"
+      },
+      "latest": {
+        "job_id": "ff089d72-4493-4217-a44c-28367d1a94dd",
+        "state": "pending"
+      }
+    },
+    {
+      "id": "demo-01",
+      "receipt": {
+        "source_id": "69d14559-2bcc-4655-8e03-21cf12742970",
+        "revision": 1,
+        "job_id": "3f9ad9d4-0319-4aae-833b-7934c00534f7",
+        "content_hash": "2e4da798327c3da4d03c47fca1920e6b780474ecaae373455ad8f7762e558160",
+        "state": "pending"
+      },
+      "latest": {
+        "job_id": "3f9ad9d4-0319-4aae-833b-7934c00534f7",
+        "state": "pending"
+      }
+    },
+    {
+      "id": "demo-02",
+      "receipt": {
+        "source_id": "edf1cc06-4447-4f18-978a-39957a8d60e4",
+        "revision": 1,
+        "job_id": "ae24f623-d50f-48f9-b121-ce08d8e88b5d",
+        "content_hash": "d0125d4bb551d410c1d7c98513eb234adea5f64e31ad99835a82bd671a450e79",
+        "state": "pending"
+      },
+      "latest": {
+        "job_id": "ae24f623-d50f-48f9-b121-ce08d8e88b5d",
+        "state": "pending"
+      }
+    },
+    {
+      "id": "demo-03",
+      "receipt": {
+        "source_id": "7b08a623-539d-430f-b73f-7e20b8f495ff",
+        "revision": 1,
+        "job_id": "3afcc6bc-4e6b-42ca-99aa-e4c6db443af8",
+        "content_hash": "2494bc144349021f16526678cdfcaa38d0be2833e2344fb191b74931c97ef6f7",
+        "state": "pending"
+      },
+      "latest": {
+        "job_id": "3afcc6bc-4e6b-42ca-99aa-e4c6db443af8",
+        "state": "pending"
+      }
+    },
+    {
+      "id": "demo-04",
+      "receipt": {
+        "source_id": "5b667a00-cc7a-423c-aa66-c3393c57750e",
+        "revision": 1,
+        "job_id": "3441b36c-2e75-4c42-9aed-037457fa11d7",
+        "content_hash": "65e8b9473d60df40656f8b5dbd9bef7d5ff6e5d5bfe469cbc541309b2674a862",
+        "state": "pending"
+      },
+      "latest": {
+        "job_id": "3441b36c-2e75-4c42-9aed-037457fa11d7",
+        "state": "pending"
+      }
+    },
+    {
+      "id": "demo-05",
+      "receipt": {
+        "source_id": "2709d554-a7ef-45f6-a95a-56335114d5d3",
+        "revision": 1,
+        "job_id": "80b6521c-fc77-4cca-8613-59ef91b659ce",
+        "content_hash": "e81e671b187bc84c3ed5a278fb12bdd85c784c6300fc40fc9430e1586cf46b7d",
+        "state": "pending"
+      },
+      "latest": {
+        "job_id": "80b6521c-fc77-4cca-8613-59ef91b659ce",
+        "state": "pending"
+      }
+    }
+  ],
+  "coreLoopCompletedAt": "2026-12-14T03:25:58.117Z",
+  "coreLoopPassed": true,
+  "fullMultiInterviewReviewPassed": false,
+  "allOriginalTextCommitted": false,
+  "remainingBlockers": [
+    "原始文档全文索引队列尚未完成；官方记忆入库备用通道六个任务也仍为pending。",
+    "整场多面试复盘未通过，成功的学习与复用范围为碎片笔记分层方法。",
+    "重做文件只有云端路径、哈希与评分证据，未取得完整正文下载。"
+  ]
+}

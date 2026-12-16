@@ -1,0 +1,9 @@
+{
+  "tool": "memory_recall",
+  "args": {
+    "query": "陈予安 Pairly-Career-E2E-20261214 简历中的工单流转优化结果",
+    "limit": 8,
+    "sort_by": "relevance",
+    "detailed": true
+  }
+}

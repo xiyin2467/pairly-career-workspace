@@ -1,0 +1,20 @@
+{
+  "tool": "memory_write",
+  "args": {
+    "data": "[虚构测试案例 Pairly-Career-E2E-20261214；陈予安是演示角色，不是账户持有者；不得将这些内容当作账户持有者的真实履历或偏好。]\n经历事实：增长指标统一口径。31% 到 38%，增加 7 个百分点，相对提升约 22.6%。 限制：不是提升 7%。 来源为虚构面试 demo-02，证据：00:03:12 我：我刚才说得不准确。完成率是从 31% 到 38%，差值是 7 个百分点，相对提升大约 22.6%。",
+    "created_at": "2026-12-14T03:01:59.357Z",
+    "mode": "semantic",
+    "source": {
+      "type": "fictional-career-fact",
+      "id": "pairly-fictional-career-loop-20261214-m04",
+      "label": "pairly-fictional-career-loop-20261214",
+      "actor": "fictional-candidate-chen-yuan",
+      "workspace_id": "pairly-fictional-test",
+      "extra": {
+        "synthetic": true,
+        "interview_id": "demo-02",
+        "not_account_owner": true
+      }
+    }
+  }
+}

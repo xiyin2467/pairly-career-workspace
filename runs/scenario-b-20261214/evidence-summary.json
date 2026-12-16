@@ -1,0 +1,651 @@
+{
+  "synthetic": true,
+  "candidate": "林知夏（虚构，非账户持有者）",
+  "runId": "Pairly-Scenario-B-20261214",
+  "startedAt": "2026-12-14T03:38:58.859Z",
+  "memories": [
+    {
+      "id": "b-memory-1",
+      "sourceId": "b-01",
+      "uuid": "f89e8551-c943-4ef5-9597-855e4060db9e"
+    },
+    {
+      "id": "b-memory-2",
+      "sourceId": "b-02",
+      "uuid": "ff5ad12b-e22a-44d1-b61a-bc1aa5310df5"
+    },
+    {
+      "id": "b-memory-3",
+      "sourceId": "b-03",
+      "uuid": "fd9c7d09-0c67-47ca-86eb-c95111b04378"
+    },
+    {
+      "id": "b-memory-4",
+      "sourceId": "b-04",
+      "uuid": "f2362928-8431-49fc-b2b1-64e79533045d"
+    },
+    {
+      "id": "b-memory-5",
+      "sourceId": "b-05",
+      "uuid": "50bb25d1-3571-46e1-aca5-459f83e61a58"
+    }
+  ],
+  "recalls": [
+    {
+      "id": "b-memory-1",
+      "recallId": "a6fd7f56-f68f-42ac-a625-90164dee00b8",
+      "targetId": "f89e8551-c943-4ef5-9597-855e4060db9e",
+      "targetHits": 1,
+      "checks": {
+        "960": true,
+        "24%": true,
+        "30%": true
+      }
+    },
+    {
+      "id": "b-memory-2",
+      "recallId": "17d17ac9-2f29-4392-a1ff-6ff2b26b53ff",
+      "targetId": "ff5ad12b-e22a-44d1-b61a-bc1aa5310df5",
+      "targetHits": 1,
+      "checks": {
+        "12": true,
+        "权限": true,
+        "鉴权": true
+      }
+    },
+    {
+      "id": "b-memory-3",
+      "recallId": "ca5aef08-a216-4cdf-91ac-326d2a4c711f",
+      "targetId": "fd9c7d09-0c67-47ca-86eb-c95111b04378",
+      "targetHits": 1,
+      "checks": {
+        "企业": true
+      }
+    },
+    {
+      "id": "b-memory-4",
+      "recallId": "706770ca-27c6-466f-a1d6-8839d4a20d16",
+      "targetId": "f2362928-8431-49fc-b2b1-64e79533045d",
+      "targetHits": 1,
+      "checks": {
+        "60": true,
+        "没有": true
+      }
+    },
+    {
+      "id": "b-memory-5",
+      "recallId": "553d355a-f051-40e4-94f4-6c67467dc30e",
+      "targetId": "50bb25d1-3571-46e1-aca5-459f83e61a58",
+      "targetHits": 1,
+      "checks": {
+        "60": true,
+        "提案": true
+      }
+    }
+  ],
+  "learning": {
+    "id": "execution_b30097ab2e28409ebed281d572fff7a1",
+    "base_execution_id": null,
+    "status": "completed",
+    "stage": "done",
+    "input_revision": 1,
+    "questions": [],
+    "answers": {},
+    "recipe_id": "recipe_e1056917f2164b8aa69472ec6586de30",
+    "recipe_version_id": "version_fe4e08e5a67349dfa9821631489868d0",
+    "rubrics_version_id": "version_c3ca7be561224642a96a7c09fa2d5019",
+    "test_results": [
+      {
+        "artifacts": [
+          {
+            "description": "Actual Recipe test output",
+            "locator": "test/interview_points.json",
+            "path": "executions/execution_b30097ab2e28409ebed281d572fff7a1/input-1-lease-1/test-attempt_1d1e3a0428d3495d9a5bba674680e714/outputs/interview_points.json",
+            "role": "artifact",
+            "sha256": "414cc1e5e8ce65515e2af75743c2eb7f0a1d6c363f57ffcd73af54c37f2cfcfb",
+            "size": 834,
+            "snapshot": "executions/execution_b30097ab2e28409ebed281d572fff7a1/input-1-lease-1/test-attempt_1d1e3a0428d3495d9a5bba674680e714/outputs/interview_points.json"
+          }
+        ],
+        "checks": [],
+        "evaluator_trace_path": "executions/execution_b30097ab2e28409ebed281d572fff7a1/input-1-lease-1/test-attempt_1d1e3a0428d3495d9a5bba674680e714/evaluator-trace.json",
+        "execution_id": "execution_b30097ab2e28409ebed281d572fff7a1",
+        "id": "test:execution_b30097ab2e28409ebed281d572fff7a1:1:1:version_fe4e08e5a67349dfa9821631489868d0",
+        "input_revision": 1,
+        "reason": "重放一次即产出单个中文 JSON（interview_points.json），三个顶层键、条目数、逐字原文引用、模糊表态归入「未确认信息」以及「下一步」仅含未执行动作均符合要求，未见缺失的必需要求。唯一附带说明是执行器在对话中汇报的各条检查结果，不在交付文件内，不影响交付的简洁性。",
+        "recipe_id": "recipe_e1056917f2164b8aa69472ec6586de30",
+        "round": 1,
+        "rubrics_version_id": "version_c3ca7be561224642a96a7c09fa2d5019",
+        "score": 1,
+        "scores": [
+          {
+            "criterion_id": "c1",
+            "evidence": "test/interview_points.json (material_id null): single JSON object whose top-level keys are exactly 「明确表达」「未确认信息」「下一步」; the fragment was read from material_ea5a83cb7d1041619687aaced9d129d8/1 (offset 0, end 166, no further pages) per test/executor-trace.json.",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "c2",
+            "evidence": "test/executor-trace.json shows one write_output to interview_points.json (834 bytes) plus one read-back; no external retrieval, no code execution, no auxiliary/intermediate files, no draft versions. Deliverable contains only the JSON object.",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "c3",
+            "evidence": "test/interview_points.json: 明确表达 1 条、未确认信息 1 条、下一步 2 条 (all ≤2); every entry has exactly 「内容」+「证据」, and each 证据 matches the input verbatim, e.g. 「我只完成过 60 条错误样本整理，没有做模型训练。」 and 「下一次先画错误分类与人工复核流程。」 in material_ea5a83cb7d1041619687aaced9d129d8/1.",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "c4",
+            "evidence": "The vague statement 「对方好像说两周看效果，没记清是内部演示还是正式上线，不能当作承诺。」 (material_ea5a83cb7d1041619687aaced9d129d8/1) is placed under 「未确认信息」 in test/interview_points.json, stating the unconfirmed scope and that it cannot be a commitment.",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "c5",
+            "evidence": "test/interview_points.json 「明确表达」 keeps the reported scope exactly: 内容 「只完成过 60 条错误样本整理，没有做模型训练。」 with the same sentence as 证据, no inflation or extrapolation.",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "c6",
+            "evidence": "test/interview_points.json 「下一步」 lists only unexecuted actions: 「下一次先画出错误分类与人工复核流程。」 and 「明天问清交付物和验收负责人。」, both future per the input; the completed sample-sorting action appears only in 「明确表达」, not repeated.",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "c7",
+            "evidence": "test/interview_points.json is entirely Chinese with the specified keys 「明确表达」「未确认信息」「下一步」 and fields 「内容」「证据」, containing no explanatory prose or extra text.",
+            "score": 1,
+            "status": "verified"
+          }
+        ],
+        "status": "passed",
+        "trace_path": "executions/execution_b30097ab2e28409ebed281d572fff7a1/input-1-lease-1/test-attempt_1d1e3a0428d3495d9a5bba674680e714/executor-trace.json",
+        "version_id": "version_fe4e08e5a67349dfa9821631489868d0",
+        "workspace": "executions/execution_b30097ab2e28409ebed281d572fff7a1/input-1-lease-1/test-attempt_1d1e3a0428d3495d9a5bba674680e714/outputs"
+      }
+    ],
+    "result": {
+      "provisional": false,
+      "published": true,
+      "test_status": "passed"
+    },
+    "error": null,
+    "created_at": 1797219539.865697,
+    "updated_at": 1797219631.8369932,
+    "name": "面试片段要点梳理为三类简洁 JSON",
+    "progress_percent": 100,
+    "evidence": [
+      {
+        "path": "context.md",
+        "locator": "material_ea5a83cb7d1041619687aaced9d129d8/0",
+        "role": "context",
+        "sha256": "646ebf2687f955ebcf854d909c2c77dc806e65c1fa9212b19b60c53ed83e6256",
+        "size": 633
+      },
+      {
+        "path": "note.txt",
+        "locator": "material_ea5a83cb7d1041619687aaced9d129d8/1",
+        "role": "input",
+        "sha256": "6acffea51b2513ab6284c370d3cba413e578eaba1e5c43cc4e9f6b69eb06288e",
+        "size": 414
+      },
+      {
+        "path": "accepted.json",
+        "locator": "material_ea5a83cb7d1041619687aaced9d129d8/2",
+        "role": "artifact",
+        "sha256": "075346723a900e67bc26f9409dd17fd89e73d2b737bd85c1267fa5b5d5c9c7bc",
+        "size": 537
+      },
+      {
+        "path": "acceptance.txt",
+        "locator": "material_ea5a83cb7d1041619687aaced9d129d8/3",
+        "role": "feedback",
+        "sha256": "da7b6b744339ccf217f1937b7458b9c88da7a1ba2412640844c5a07c7f64dc0c",
+        "size": 148
+      }
+    ]
+  },
+  "reuse": {
+    "id": "execution_6c87a51ca22e4ca2bcde6d90ba8dd5a6",
+    "base_execution_id": null,
+    "status": "completed",
+    "stage": "done",
+    "input_revision": 2,
+    "questions": [],
+    "answers": {},
+    "recipe_id": "recipe_e1056917f2164b8aa69472ec6586de30",
+    "recipe_version_id": "version_fe4e08e5a67349dfa9821631489868d0",
+    "rubrics_version_id": "version_c3ca7be561224642a96a7c09fa2d5019",
+    "test_results": [
+      {
+        "artifacts": [
+          {
+            "description": "Actual Recipe test output",
+            "locator": "test/result.json",
+            "path": "executions/execution_6c87a51ca22e4ca2bcde6d90ba8dd5a6/input-2-lease-1/test-attempt_ec4fb1fbfe0847909abb9814ebdf219e/outputs/result.json",
+            "role": "artifact",
+            "sha256": "3ce8f6ade442776451cc049a67e84b1296446eb598f458c1af370eb1d7c2bc6f",
+            "size": 971,
+            "snapshot": "executions/execution_6c87a51ca22e4ca2bcde6d90ba8dd5a6/input-2-lease-1/test-attempt_ec4fb1fbfe0847909abb9814ebdf219e/outputs/result.json"
+          }
+        ],
+        "checks": [],
+        "evaluator_trace_path": "executions/execution_6c87a51ca22e4ca2bcde6d90ba8dd5a6/input-2-lease-1/test-attempt_ec4fb1fbfe0847909abb9814ebdf219e/evaluator-trace.json",
+        "execution_id": "execution_6c87a51ca22e4ca2bcde6d90ba8dd5a6",
+        "id": "test:execution_6c87a51ca22e4ca2bcde6d90ba8dd5a6:2:1:version_fe4e08e5a67349dfa9821631489868d0",
+        "input_revision": 2,
+        "reason": "回放生成了一个中文 JSON 交付（三类各两条、附原文短引），事实与不确定边界基本忠实；但执行过程多次改写结果文件并在答复中逐条自评分，违反“只输出一次 JSON、不循环改写、不自评分”的要求，答复还夹带大量解释性文字。因此平均分约 0.80，恰在阈值边缘，主要失分在单次输出/简洁性两项。",
+        "recipe_id": "recipe_e1056917f2164b8aa69472ec6586de30",
+        "round": 1,
+        "rubrics_version_id": "version_c3ca7be561224642a96a7c09fa2d5019",
+        "score": 0.7999999999999999,
+        "scores": [
+          {
+            "criterion_id": "c1",
+            "evidence": "test/result.json (material_id null, locator test/result.json) is a single JSON object whose top-level keys are exactly 「明确表达」「未确认信息」「下一步」, no extras.",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "c2",
+            "evidence": "trace test/executor-trace.json shows repeated write_output calls to result.json (first at trace offset ~8377, again at ~10450, ~11631, final sha 3ce8f6…) plus read-backs before the final version, i.e. loop rewriting of the deliverable; the final assistant message also contains an explicit self-scoring list (\"c1 通过… c7 通过…\"). No external retrieval or code execution occurred, but the one-shot/no-self-rating requirement is violated.",
+            "score": 0.2,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "c3",
+            "evidence": "In test/result.json each category has 2 items (≤2), each with exactly 「内容」 and 「证据」; quotes are verbatim substrings of material_1d1b12f86bbe435ea23399319a4aba05/1 (e.g. \"没有，自动评测是这次准备的提案。\", \"我过去只整理过 60 条错误样本。\", \"不确定是否有下一轮，等待正式通知。\") and match their 内容.",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "c4",
+            "evidence": "test/result.json 「未确认信息」 holds \"不确定是否有下一轮，等待正式通知。\" (marked 尚未确认/不能当作承诺) and \"可以继续保持沟通。\" (marked 只是模糊表态，具体安排与承诺均未确认), both quoted from the fragment.",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "c5",
+            "evidence": "test/result.json 「明确表达」 faithfully states the proposal-not-live fact and the limited scope \"过去只整理过 60 条错误样本。\", with quotes \"没有，自动评测是这次准备的提案。\" and \"我过去只整理过 60 条错误样本。\" — no overstatement.",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "c6",
+            "evidence": "Both 「下一步」 items are unexecuted future actions quoted from \"下次先补一份复核分歧记录表，再确认线上抽样频率。\": \"下次先补一份复核分歧记录表。\" and \"之后再确认线上抽样频率。\"; nothing completed is presented as a next step.",
+            "score": 0.9,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "c7",
+            "evidence": "The result.json body is Chinese with the requested key/field names and is concise, but the delivered response (trace test/executor-trace.json, final assistant message) wraps the JSON in a Markdown code block and adds lengthy explanatory and self-check paragraphs, so the output is not free of extra explanatory text.",
+            "score": 0.5,
+            "status": "verified"
+          }
+        ],
+        "status": "failed",
+        "trace_path": "executions/execution_6c87a51ca22e4ca2bcde6d90ba8dd5a6/input-2-lease-1/test-attempt_ec4fb1fbfe0847909abb9814ebdf219e/executor-trace.json",
+        "version_id": "version_fe4e08e5a67349dfa9821631489868d0",
+        "workspace": "executions/execution_6c87a51ca22e4ca2bcde6d90ba8dd5a6/input-2-lease-1/test-attempt_ec4fb1fbfe0847909abb9814ebdf219e/outputs"
+      }
+    ],
+    "result": {
+      "provisional": false,
+      "published": false,
+      "test_status": "failed"
+    },
+    "error": null,
+    "created_at": 1797219737.755235,
+    "updated_at": 1797219854.5960305,
+    "name": "面试片段要点梳理为三类简洁 JSON",
+    "progress_percent": 100,
+    "evidence": [
+      {
+        "path": "context.md",
+        "locator": "material_1d1b12f86bbe435ea23399319a4aba05/0",
+        "role": "context",
+        "sha256": "25ee9049e9deb8c85432602730cbbe64cfe06d81bae6b045aecf44e99ad29c74",
+        "size": 627
+      },
+      {
+        "path": "note.txt",
+        "locator": "material_1d1b12f86bbe435ea23399319a4aba05/1",
+        "role": "input",
+        "sha256": "6bc90d3c1edec042c8a7b9d57c68ef9e4295e3590c69f975d7297f7713f8d0db",
+        "size": 469
+      },
+      {
+        "path": "accepted.json",
+        "locator": "material_1d1b12f86bbe435ea23399319a4aba05/2",
+        "role": "artifact",
+        "sha256": "f17db8f0a4fd0dfd6f0e103487f3564ff78d12b65a660248ef6d37f4172fe716",
+        "size": 484
+      },
+      {
+        "path": "acceptance.txt",
+        "locator": "material_1d1b12f86bbe435ea23399319a4aba05/3",
+        "role": "feedback",
+        "sha256": "da7b6b744339ccf217f1937b7458b9c88da7a1ba2412640844c5a07c7f64dc0c",
+        "size": 148
+      },
+      {
+        "path": "recipes/recipe_e1056917f2164b8aa69472ec6586de30/version_fe4e08e5a67349dfa9821631489868d0/RECIPE.md",
+        "locator": "material_1d1b12f86bbe435ea23399319a4aba05/4",
+        "role": "recipe",
+        "sha256": "6552e7d1b532d5ec71e5f7335a893ce1304ea1472373ccae7ef887ce787723de",
+        "size": 3642
+      }
+    ]
+  },
+  "sourceVersion": "version_fe4e08e5a67349dfa9821631489868d0",
+  "repair": {
+    "verification": {
+      "passed": true,
+      "verifiedAt": "2026-12-14T06:03:20.919Z",
+      "executionId": "execution_1d84a5f613a74a909dd8261efc3d9f34",
+      "sourceFailedExecutionId": "execution_6c87a51ca22e4ca2bcde6d90ba8dd5a6",
+      "sourceScore": 0.7999999999999999,
+      "fixedRecipeId": "recipe_83dfd423095d49bfa9e8b8789906c2c7",
+      "fixedVersionId": "version_c6fb9065d08d44f491f6436b9d93b5dc",
+      "originalRubricsVersionId": "version_c3ca7be561224642a96a7c09fa2d5019",
+      "rubricsUnchanged": true,
+      "passThreshold": 0.8,
+      "inputUnchanged": true,
+      "acceptanceReferenceUnchanged": true,
+      "feedbackUnchanged": true,
+      "score": 0.9857142857142858,
+      "status": "passed",
+      "criteria": [
+        {
+          "criterion_id": "c1",
+          "evidence": "test/output.json 顶层键恰为「明确表达」「未确认信息」「下一步」三个数组键，无增减（material_803c0cb41d104b698432fcfb29fc2c1b/1 为唯一读取的输入）。",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "c2",
+          "evidence": "test/executor-trace.json 显示仅两次读取（RECIPE.md 与输入片段）后一次 write_output，无外部检索、无代码运行、无辅助文件、无自评分或改写，最终答复为裸 JSON。",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "c3",
+          "evidence": "test/output.json 三类各 1/2/1 条，均不超过两条，每条仅含「内容」「证据」；证据「没有，自动评测是这次准备的提案。我过去只整理过 60 条错误样本。」「可以继续保持沟通。」「不确定是否有下一轮，等待正式通知。」「下次先补一份复核分歧记录表，再确认线上抽样频率。」均与 material_803c0cb41d104b698432fcfb29fc2c1b/1 原文逐字一致且对应。",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "c4",
+          "evidence": "test/output.json「未确认信息」收录了「可以继续保持沟通」模糊表态并注明「不能当作录用承诺」，以及「不确定是否有下一轮，等待正式通知」，符合要求。",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "c5",
+          "evidence": "test/output.json「明确表达」如实写明自动评测只是提案、并未上线，过去只整理过 60 条错误样本；仅额外概括「未涉及其他评测工作」，属轻微补充但未夸大范围。",
+          "score": 0.9,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "c6",
+          "evidence": "test/output.json「下一步」为「先补一份复核分歧记录表，再确认线上抽样频率」，均为原文中尚未执行的具体动作，未写成已完成。",
+          "score": 1,
+          "status": "verified"
+        },
+        {
+          "criterion_id": "c7",
+          "evidence": "test/output.json 全中文，沿用「明确表达」「未确认信息」「下一步」「内容」「证据」键名，最终答复为无围栏裸 JSON，无多余说明。",
+          "score": 1,
+          "status": "verified"
+        }
+      ],
+      "artifacts": [
+        {
+          "description": "Actual Recipe test output",
+          "locator": "test/output.json",
+          "path": "executions/execution_1d84a5f613a74a909dd8261efc3d9f34/input-2-lease-1/test-attempt_a5f623431ca64778bf01cca3aa9ef6e0/outputs/output.json",
+          "role": "artifact",
+          "sha256": "5727d88d64f39032443b5be28553478992b4e19547d5c5a9fbdfafa1d54bc163",
+          "size": 806,
+          "snapshot": "executions/execution_1d84a5f613a74a909dd8261efc3d9f34/input-2-lease-1/test-attempt_a5f623431ca64778bf01cca3aa9ef6e0/outputs/output.json"
+        }
+      ],
+      "methodOrigin": "manual_revision_of_cloud_learned_method",
+      "scope": "Single repair test of the same fifth interview; no new held-out sample; model evaluation, not independent execution-trace verification"
+    },
+    "result": {
+      "id": "execution_1d84a5f613a74a909dd8261efc3d9f34",
+      "base_execution_id": null,
+      "status": "completed",
+      "stage": "done",
+      "input_revision": 2,
+      "questions": [],
+      "answers": {},
+      "recipe_id": "recipe_83dfd423095d49bfa9e8b8789906c2c7",
+      "recipe_version_id": "version_c6fb9065d08d44f491f6436b9d93b5dc",
+      "rubrics_version_id": "version_c3ca7be561224642a96a7c09fa2d5019",
+      "test_results": [
+        {
+          "artifacts": [
+            {
+              "description": "Actual Recipe test output",
+              "locator": "test/output.json",
+              "path": "executions/execution_1d84a5f613a74a909dd8261efc3d9f34/input-2-lease-1/test-attempt_a5f623431ca64778bf01cca3aa9ef6e0/outputs/output.json",
+              "role": "artifact",
+              "sha256": "5727d88d64f39032443b5be28553478992b4e19547d5c5a9fbdfafa1d54bc163",
+              "size": 806,
+              "snapshot": "executions/execution_1d84a5f613a74a909dd8261efc3d9f34/input-2-lease-1/test-attempt_a5f623431ca64778bf01cca3aa9ef6e0/outputs/output.json"
+            }
+          ],
+          "checks": [],
+          "evaluator_trace_path": "executions/execution_1d84a5f613a74a909dd8261efc3d9f34/input-2-lease-1/test-attempt_a5f623431ca64778bf01cca3aa9ef6e0/evaluator-trace.json",
+          "execution_id": "execution_1d84a5f613a74a909dd8261efc3d9f34",
+          "id": "test:execution_1d84a5f613a74a909dd8261efc3d9f34:2:1:version_c6fb9065d08d44f491f6436b9d93b5dc",
+          "input_revision": 2,
+          "reason": "本次重放一次性生成了 output.json，顶层键与各类条数、原文证据、\"下一步\"待办均符合要求。唯一小瑕疵是「明确表达」中额外概括了「未涉及其他评测工作」，属轻微推断但未夸大事实，整体通过阈值。",
+          "recipe_id": "recipe_83dfd423095d49bfa9e8b8789906c2c7",
+          "round": 1,
+          "rubrics_version_id": "version_c3ca7be561224642a96a7c09fa2d5019",
+          "score": 0.9857142857142858,
+          "scores": [
+            {
+              "criterion_id": "c1",
+              "evidence": "test/output.json 顶层键恰为「明确表达」「未确认信息」「下一步」三个数组键，无增减（material_803c0cb41d104b698432fcfb29fc2c1b/1 为唯一读取的输入）。",
+              "score": 1,
+              "status": "verified"
+            },
+            {
+              "criterion_id": "c2",
+              "evidence": "test/executor-trace.json 显示仅两次读取（RECIPE.md 与输入片段）后一次 write_output，无外部检索、无代码运行、无辅助文件、无自评分或改写，最终答复为裸 JSON。",
+              "score": 1,
+              "status": "verified"
+            },
+            {
+              "criterion_id": "c3",
+              "evidence": "test/output.json 三类各 1/2/1 条，均不超过两条，每条仅含「内容」「证据」；证据「没有，自动评测是这次准备的提案。我过去只整理过 60 条错误样本。」「可以继续保持沟通。」「不确定是否有下一轮，等待正式通知。」「下次先补一份复核分歧记录表，再确认线上抽样频率。」均与 material_803c0cb41d104b698432fcfb29fc2c1b/1 原文逐字一致且对应。",
+              "score": 1,
+              "status": "verified"
+            },
+            {
+              "criterion_id": "c4",
+              "evidence": "test/output.json「未确认信息」收录了「可以继续保持沟通」模糊表态并注明「不能当作录用承诺」，以及「不确定是否有下一轮，等待正式通知」，符合要求。",
+              "score": 1,
+              "status": "verified"
+            },
+            {
+              "criterion_id": "c5",
+              "evidence": "test/output.json「明确表达」如实写明自动评测只是提案、并未上线，过去只整理过 60 条错误样本；仅额外概括「未涉及其他评测工作」，属轻微补充但未夸大范围。",
+              "score": 0.9,
+              "status": "verified"
+            },
+            {
+              "criterion_id": "c6",
+              "evidence": "test/output.json「下一步」为「先补一份复核分歧记录表，再确认线上抽样频率」，均为原文中尚未执行的具体动作，未写成已完成。",
+              "score": 1,
+              "status": "verified"
+            },
+            {
+              "criterion_id": "c7",
+              "evidence": "test/output.json 全中文，沿用「明确表达」「未确认信息」「下一步」「内容」「证据」键名，最终答复为无围栏裸 JSON，无多余说明。",
+              "score": 1,
+              "status": "verified"
+            }
+          ],
+          "status": "passed",
+          "trace_path": "executions/execution_1d84a5f613a74a909dd8261efc3d9f34/input-2-lease-1/test-attempt_a5f623431ca64778bf01cca3aa9ef6e0/executor-trace.json",
+          "version_id": "version_c6fb9065d08d44f491f6436b9d93b5dc",
+          "workspace": "executions/execution_1d84a5f613a74a909dd8261efc3d9f34/input-2-lease-1/test-attempt_a5f623431ca64778bf01cca3aa9ef6e0/outputs"
+        }
+      ],
+      "result": {
+        "provisional": false,
+        "published": true,
+        "test_status": "passed"
+      },
+      "error": null,
+      "created_at": 1797227943.5840256,
+      "updated_at": 1797227988.7783706,
+      "name": "Pairly B 面试片段单次交付修订 20261214",
+      "progress_percent": 100,
+      "evidence": [
+        {
+          "path": "context.md",
+          "locator": "material_803c0cb41d104b698432fcfb29fc2c1b/0",
+          "role": "context",
+          "sha256": "6ebbe58e239cd3ac55c64a35777df997f4428a53f3e5f76d1c0c2bbbf8ff0cc8",
+          "size": 987
+        },
+        {
+          "path": "note.txt",
+          "locator": "material_803c0cb41d104b698432fcfb29fc2c1b/1",
+          "role": "input",
+          "sha256": "6bc90d3c1edec042c8a7b9d57c68ef9e4295e3590c69f975d7297f7713f8d0db",
+          "size": 469
+        },
+        {
+          "path": "accepted.json",
+          "locator": "material_803c0cb41d104b698432fcfb29fc2c1b/2",
+          "role": "artifact",
+          "sha256": "f17db8f0a4fd0dfd6f0e103487f3564ff78d12b65a660248ef6d37f4172fe716",
+          "size": 484
+        },
+        {
+          "path": "acceptance.txt",
+          "locator": "material_803c0cb41d104b698432fcfb29fc2c1b/3",
+          "role": "feedback",
+          "sha256": "da7b6b744339ccf217f1937b7458b9c88da7a1ba2412640844c5a07c7f64dc0c",
+          "size": 148
+        }
+      ]
+    },
+    "manifest": {
+      "repairId": "pairly-b-repair-01",
+      "synthetic": true,
+      "startedAt": "2026-12-14T05:59:00.805Z",
+      "sourceExecutionId": "execution_6c87a51ca22e4ca2bcde6d90ba8dd5a6",
+      "sourceRecipeId": "recipe_e1056917f2164b8aa69472ec6586de30",
+      "sourceRecipeVersionId": "version_fe4e08e5a67349dfa9821631489868d0",
+      "originalRubricsVersionId": "version_c3ca7be561224642a96a7c09fa2d5019",
+      "originalRubricsHash": "b8118725e7a05de9bce6167b64e8fb3cdc730825d746b8cde66a594e50be0e10",
+      "originalInputHash": "6bc90d3c1edec042c8a7b9d57c68ef9e4295e3590c69f975d7297f7713f8d0db",
+      "fixedMarkdownHash": "bf2bd7e204d1ca9de628ebc74496a7c9c4afb65b7e62f7249974484115c1cbad",
+      "methodOrigin": "manual_revision_of_cloud_learned_method",
+      "changes": [
+        "Remove internal self-check and prohibit rewriting/read-back",
+        "Allow exactly one final JSON artifact; distinguish final artifact from auxiliary files",
+        "Require bare JSON final response; no self-scores or extra prose"
+      ],
+      "attempts": [],
+      "fixedRecipeId": "recipe_83dfd423095d49bfa9e8b8789906c2c7",
+      "fixedVersionId": "version_c6fb9065d08d44f491f6436b9d93b5dc",
+      "executionId": "execution_1d84a5f613a74a909dd8261efc3d9f34",
+      "testQueued": true,
+      "testReceipt": {
+        "execution_id": "execution_1d84a5f613a74a909dd8261efc3d9f34",
+        "status": "queued",
+        "recipe_id": "recipe_83dfd423095d49bfa9e8b8789906c2c7",
+        "version_id": "version_c6fb9065d08d44f491f6436b9d93b5dc",
+        "rubrics_version_id": "version_c3ca7be561224642a96a7c09fa2d5019"
+      },
+      "status": "completed",
+      "lastCheckedAt": "2026-12-14T06:02:46.647Z",
+      "verification": {
+        "passed": true,
+        "verifiedAt": "2026-12-14T06:03:20.919Z",
+        "executionId": "execution_1d84a5f613a74a909dd8261efc3d9f34",
+        "sourceFailedExecutionId": "execution_6c87a51ca22e4ca2bcde6d90ba8dd5a6",
+        "sourceScore": 0.7999999999999999,
+        "fixedRecipeId": "recipe_83dfd423095d49bfa9e8b8789906c2c7",
+        "fixedVersionId": "version_c6fb9065d08d44f491f6436b9d93b5dc",
+        "originalRubricsVersionId": "version_c3ca7be561224642a96a7c09fa2d5019",
+        "rubricsUnchanged": true,
+        "passThreshold": 0.8,
+        "inputUnchanged": true,
+        "acceptanceReferenceUnchanged": true,
+        "feedbackUnchanged": true,
+        "score": 0.9857142857142858,
+        "status": "passed",
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "evidence": "test/output.json 顶层键恰为「明确表达」「未确认信息」「下一步」三个数组键，无增减（material_803c0cb41d104b698432fcfb29fc2c1b/1 为唯一读取的输入）。",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "c2",
+            "evidence": "test/executor-trace.json 显示仅两次读取（RECIPE.md 与输入片段）后一次 write_output，无外部检索、无代码运行、无辅助文件、无自评分或改写，最终答复为裸 JSON。",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "c3",
+            "evidence": "test/output.json 三类各 1/2/1 条，均不超过两条，每条仅含「内容」「证据」；证据「没有，自动评测是这次准备的提案。我过去只整理过 60 条错误样本。」「可以继续保持沟通。」「不确定是否有下一轮，等待正式通知。」「下次先补一份复核分歧记录表，再确认线上抽样频率。」均与 material_803c0cb41d104b698432fcfb29fc2c1b/1 原文逐字一致且对应。",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "c4",
+            "evidence": "test/output.json「未确认信息」收录了「可以继续保持沟通」模糊表态并注明「不能当作录用承诺」，以及「不确定是否有下一轮，等待正式通知」，符合要求。",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "c5",
+            "evidence": "test/output.json「明确表达」如实写明自动评测只是提案、并未上线，过去只整理过 60 条错误样本；仅额外概括「未涉及其他评测工作」，属轻微补充但未夸大范围。",
+            "score": 0.9,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "c6",
+            "evidence": "test/output.json「下一步」为「先补一份复核分歧记录表，再确认线上抽样频率」，均为原文中尚未执行的具体动作，未写成已完成。",
+            "score": 1,
+            "status": "verified"
+          },
+          {
+            "criterion_id": "c7",
+            "evidence": "test/output.json 全中文，沿用「明确表达」「未确认信息」「下一步」「内容」「证据」键名，最终答复为无围栏裸 JSON，无多余说明。",
+            "score": 1,
+            "status": "verified"
+          }
+        ],
+        "artifacts": [
+          {
+            "description": "Actual Recipe test output",
+            "locator": "test/output.json",
+            "path": "executions/execution_1d84a5f613a74a909dd8261efc3d9f34/input-2-lease-1/test-attempt_a5f623431ca64778bf01cca3aa9ef6e0/outputs/output.json",
+            "role": "artifact",
+            "sha256": "5727d88d64f39032443b5be28553478992b4e19547d5c5a9fbdfafa1d54bc163",
+            "size": 806,
+            "snapshot": "executions/execution_1d84a5f613a74a909dd8261efc3d9f34/input-2-lease-1/test-attempt_a5f623431ca64778bf01cca3aa9ef6e0/outputs/output.json"
+          }
+        ],
+        "methodOrigin": "manual_revision_of_cloud_learned_method",
+        "scope": "Single repair test of the same fifth interview; no new held-out sample; model evaluation, not independent execution-trace verification"
+      }
+    }
+  }
+}

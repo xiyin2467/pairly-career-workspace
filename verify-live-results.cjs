@@ -1,0 +1,30 @@
+const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=require('fs')
+;(async()=>{
+ const b=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe'})
+ try{
+ const data=JSON.parse(fs.readFileSync('runs/career-loop-20261214/evidence-summary.json'))
+ assert.equal(data.compact.result.published,true)
+ assert.equal(data.compact.test_results[0].status,'passed')
+ assert.equal(data.compactReuse.test_results[0].status,'passed')
+ assert.equal(data.compact.recipe_version_id,data.compactReuse.test_results[0].version_id)
+ assert.equal(data.compact.rubrics_version_id,data.compactReuse.test_results[0].rubrics_version_id)
+ assert.equal(data.memories.length,10)
+ assert.ok(data.recalls.every(r=>r.targetSourceHits.length&&Object.values(r.targetEvidenceChecks).every(Boolean)))
+ assert.equal(data.recallFeedback.stored,6)
+ const p=await b.newPage({viewport:{width:1440,height:1000}}),errors=[]
+ p.on('pageerror',e=>errors.push(e.message))
+ await p.goto('http://127.0.0.1:3786/live-results.html')
+ assert.match(await p.locator('body').innerText(),/0.96875/)
+ await p.screenshot({path:'live-results-preview.png'})
+ await p.setViewportSize({width:390,height:844})
+ assert.equal(await p.evaluate(()=>document.body.scrollWidth),390)
+ await p.goto('http://127.0.0.1:3786/demo.html')
+ await p.locator('nav').getByText('方法进化',{exact:true}).click()
+ assert.match(await p.locator('.live-evidence').innerText(),/0.96875/)
+ await p.getByText('查看真实生成的方法',{exact:true}).click()
+ assert.match(await p.locator('dialog').innerText(),/version_2dd372ee938644d4b6b039da2754d006/)
+ assert.deepEqual(errors,[])
+ console.log('PASS - genuine cloud receipts, matching trained/reused version and rubrics, six evidence recalls, live results desktop/mobile and method content')
+ }finally{await b.close()}
+})().catch(e=>{console.error(e);process.exitCode=1})
+

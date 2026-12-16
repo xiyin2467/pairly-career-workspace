@@ -1,0 +1,33 @@
+{
+  "checkedAt": "2026-12-14T03:58:05.359Z",
+  "timeZone": "Asia/Shanghai",
+  "credential": {
+    "source": "cosens.secret (Windows DPAPI)",
+    "fingerprint": "sha256:9c521178dd5fc6bb",
+    "endpoint": "https://rsi.cosens.ai/mcp"
+  },
+  "checks": [
+    {
+      "tool": "user_get",
+      "success": true
+    },
+    {
+      "tool": "rsi_recipe_list",
+      "success": true,
+      "total": 44,
+      "published": 15
+    },
+    {
+      "tool": "memory_recall",
+      "success": true,
+      "hasMemoryArray": true
+    },
+    {
+      "tool": "rsi_recipe_get",
+      "success": true
+    }
+  ],
+  "writesPerformed": false,
+  "learningExecutionsCreated": 0,
+  "success": true
+}

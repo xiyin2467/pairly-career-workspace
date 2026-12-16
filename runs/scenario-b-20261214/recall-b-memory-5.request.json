@@ -1,0 +1,9 @@
+{
+  "tool": "memory_recall",
+  "args": {
+    "query": "[虚构测试 Pairly-Scenario-B-20261214，林知夏不是账户持有者；禁止视为本人履历。] 自动评测是提案，过去只整理过 60 条错误样本。",
+    "limit": 10,
+    "detailed": true,
+    "sort_by": "relevance"
+  }
+}

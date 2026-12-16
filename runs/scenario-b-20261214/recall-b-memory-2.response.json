@@ -1,0 +1,112 @@
+{
+  "recall_id": "17d17ac9-2f29-4392-a1ff-6ff2b26b53ff",
+  "ok": "success",
+  "query": "[虚构测试 Pairly-Scenario-B-20261214，林知夏不是账户持有者；禁止视为本人履历。] 访谈 12 名管理员，设计权限申请和审批流程。",
+  "memories": [
+    {
+      "source_kind": "sentence",
+      "uuid": "ff5ad12b-e22a-44d1-b61a-bc1aa5310df5",
+      "score": 0.917254,
+      "text": "[虚构测试 Pairly-Scenario-B-20261214，林知夏不是账户持有者；禁止视为本人履历。] 访谈 12 名管理员，设计权限申请和审批流程。 限制：没有开发鉴权服务；三家试点的结果不能外推。 证据：00:00:18 我：我访谈了 12 名管理员，设计权限申请和审批流程。研发负责鉴权实现，我没有开发鉴权服务。 (Speaker: current user)",
+      "created_at": "2026-12-14T03:38:58.859000+00:00",
+      "document_chunk_metadata": {
+        "workspace_id": "pairly-fictional-b"
+      }
+    },
+    {
+      "source_kind": "sentence",
+      "uuid": "fd9c7d09-0c67-47ca-86eb-c95111b04378",
+      "score": 0.861175,
+      "text": "[虚构测试 Pairly-Scenario-B-20261214，林知夏不是账户持有者；禁止视为本人履历。] 留存按企业统计，不按登录用户。 限制：面试官评价是回忆大意；两个访谈不能代表总体。 证据：我讲了留存报表，按企业而不是登录用户统计。面试官好像说我的口径比较清楚，这只是记得的大意。 (Speaker: current user)",
+      "created_at": "2026-12-14T03:38:58.859000+00:00",
+      "document_chunk_metadata": {
+        "workspace_id": "pairly-fictional-b"
+      }
+    },
+    {
+      "source_kind": "sentence",
+      "uuid": "50bb25d1-3571-46e1-aca5-459f83e61a58",
+      "score": 0.856548,
+      "text": "[虚构测试 Pairly-Scenario-B-20261214，林知夏不是账户持有者；禁止视为本人履历。] 自动评测是提案，过去只整理过 60 条错误样本。 限制：下一轮未确认，等待正式通知。 证据：[00:00:18] 我：没有，自动评测是这次准备的提案。我过去只整理过 60 条错误样本。 (Speaker: current user)",
+      "created_at": "2026-12-14T03:38:58.859000+00:00",
+      "document_chunk_metadata": {
+        "workspace_id": "pairly-fictional-b"
+      }
+    },
+    {
+      "source_kind": "sentence",
+      "uuid": "f2362928-8431-49fc-b2b1-64e79533045d",
+      "score": 0.844803,
+      "text": "[虚构测试 Pairly-Scenario-B-20261214，林知夏不是账户持有者；禁止视为本人履历。] 我只完成过 60 条错误样本整理，没有做模型训练。 限制：两周是演示还是上线尚未确认。 证据：我只完成过 60 条错误样本整理，没有做模型训练。 (Speaker: current user)",
+      "created_at": "2026-12-14T03:38:58.859000+00:00",
+      "document_chunk_metadata": {
+        "workspace_id": "pairly-fictional-b"
+      }
+    },
+    {
+      "source_kind": "sentence",
+      "uuid": "e65a2497-a9dc-481a-b699-89dbf868890d",
+      "score": 0.747608,
+      "text": "[虚构测试案例 Pairly-Career-E2E-20261214；陈予安是演示角色，不是账户持有者；不得将这些内容当作账户持有者的真实履历或偏好。] 能力证据：用户研究与产品设计。访谈 18 人，设计来源引用与转人工流程。 限制：只负责应用设计，不包含模型训练。 来源为虚构面试 demo-01，证据：[00:00:20] 候选人（陈予安）：当时客户支持人员查知识库很费时间。我访谈了 18 名客服和实施人员，整理 120 条问答，主导了回答附带来源和转人工流程的产品设计。算法同事负责检索方案，我没有做模型训练。 (Speaker: current user)",
+      "created_at": "2026-12-14T03:01:59.357000+00:00",
+      "document_chunk_metadata": {
+        "workspace_id": "pairly-fictional-test"
+      }
+    },
+    {
+      "source_kind": "sentence",
+      "uuid": "a5ec3781-153f-4a69-837e-946576e5c762",
+      "score": 0.71274,
+      "text": "[虚构测试案例 Pairly-Career-E2E-20261214；陈予安是演示角色，不是账户持有者；不得将这些内容当作账户持有者的真实履历或偏好。] 待确认信息：首月目标未明确。没有记清一个月目标是原型验证还是上线。 限制：需进一步向团队确认。 来源为虚构面试 demo-04，证据：- 对方好像提了一个月要验证方向，没记清到底是一个月做原型，还是一个月上线。先别当作承诺。 (Speaker: current user)",
+      "created_at": "2026-12-14T03:01:59.357000+00:00",
+      "document_chunk_metadata": {
+        "workspace_id": "pairly-fictional-test"
+      }
+    },
+    {
+      "source_kind": "sentence",
+      "uuid": "1f972d8d-544e-4335-899e-b37e4aebc40d",
+      "score": 0.694476,
+      "text": "[虚构测试案例 Pairly-Career-E2E-20261214；陈予安是演示角色，不是账户持有者；不得将这些内容当作账户持有者的真实履历或偏好。] 待确认信息：复面结果未确认。可以继续沟通不是正式下一轮通知。 限制：等待正式消息。 来源为虚构面试 demo-05，证据：对方说可以继续沟通，我不确定是不是指有下一轮，先等正式消息。 (Speaker: current user)",
+      "created_at": "2026-12-14T03:01:59.357000+00:00",
+      "document_chunk_metadata": {
+        "workspace_id": "pairly-fictional-test"
+      }
+    },
+    {
+      "source_kind": "episode",
+      "uuid": "f89e8551-c943-4ef5-9597-855e4060db9e",
+      "score": 0.531162,
+      "text": "[虚构测试 Pairly-Scenario-B-20261214，林知夏不是账户持有者；禁止视为本人履历。] 使用 SQL 核对 960 个企业试用账户，七日报表完成率从 24% 到 30%。 限制：同期换渠道，没有随机对照，不能归因。 证据：[00:00:18] 我：我用 SQL 核对了 960 个企业试用账户，七日内完成首次报表的比例从 24% 到 30%，增加 6 个百分点。 (Speaker: current user)",
+      "created_at": "2026-12-14T03:38:58.859000+00:00",
+      "document_chunk_metadata": {
+        "workspace_id": "pairly-fictional-b"
+      }
+    },
+    {
+      "source_kind": "episode",
+      "uuid": "c45d1785-9763-4414-bbc3-206c45cee8ff",
+      "score": 0.490467,
+      "text": "[虚构测试案例 Pairly-Career-E2E-20261214；陈予安是演示角色，不是账户持有者；不得将这些内容当作账户持有者的真实履历或偏好。] 职业偏好：希望贴近真实用户。喜欢接触用户与改进流程，同时关注验收责任和学习空间。 限制：不等于不适合 AI。 来源为虚构面试 demo-04，证据：- “到底要不要转 AI”这个问题其实一直绕着。喜欢接触用户，也喜欢把复杂流程变简单，不确定自己想不想整天追模型。 (Speaker: current user)",
+      "created_at": "2026-12-14T03:01:59.357000+00:00",
+      "document_chunk_metadata": {
+        "workspace_id": "pairly-fictional-test"
+      }
+    },
+    {
+      "source_kind": "relation",
+      "uuid": "0a621e9f-00bb-4a9f-8393-f403d57394b0",
+      "score": 0.473588,
+      "text": "绘制流转图，设计分派规则、超时提醒和负责人看板；上线前邀请运营进行流程演练",
+      "sources": [
+        "s1"
+      ]
+    }
+  ],
+  "no_relevant_memory": false,
+  "sources": {
+    "s1": {
+      "episode_uuid": "094937cd-7b63-5957-8b08-de54b753a52e"
+    }
+  }
+}

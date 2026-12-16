@@ -1,0 +1,18 @@
+{
+  "tool": "memory_write",
+  "args": {
+    "data": "[虚构测试 Pairly-Scenario-B-20261214，林知夏不是账户持有者；禁止视为本人履历。] 使用 SQL 核对 960 个企业试用账户，七日报表完成率从 24% 到 30%。 限制：同期换渠道，没有随机对照，不能归因。 证据：[00:00:18] 我：我用 SQL 核对了 960 个企业试用账户，七日内完成首次报表的比例从 24% 到 30%，增加 6 个百分点。",
+    "mode": "semantic",
+    "created_at": "2026-12-14T03:38:58.859Z",
+    "source": {
+      "id": "Pairly-Scenario-B-20261214-b-memory-1",
+      "label": "Pairly-Scenario-B-20261214",
+      "workspace_id": "pairly-fictional-b",
+      "extra": {
+        "synthetic": true,
+        "not_account_owner": true,
+        "interview_id": "b-01"
+      }
+    }
+  }
+}

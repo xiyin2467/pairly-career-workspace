@@ -1,0 +1,56 @@
+{
+  "id": "execution_a4b9a63f816d482087af226c2e1a276f",
+  "base_execution_id": null,
+  "status": "queued",
+  "stage": "queued",
+  "input_revision": 1,
+  "questions": [],
+  "answers": {},
+  "recipe_id": "recipe_9ee8313e2d9848debb52342aa885899d",
+  "recipe_version_id": null,
+  "rubrics_version_id": null,
+  "test_results": [],
+  "result": null,
+  "error": null,
+  "created_at": 1797218478.3630998,
+  "updated_at": 1797218478.3630998,
+  "name": "从面试随笔中抽取明确表达、未确认信息与下一步的简洁 JSON",
+  "progress_percent": 0,
+  "evidence": [
+    {
+      "path": "context.md",
+      "locator": "material_7a0818b15255417c8d11a4ba9a7e1f48/0",
+      "role": "context",
+      "sha256": "34256c97457e701e8bfde9228e5c647b29ddfbf8770d31ddfac1fef1ebfb93b2",
+      "size": 643
+    },
+    {
+      "path": "new-interview-fragment.txt",
+      "locator": "material_7a0818b15255417c8d11a4ba9a7e1f48/1",
+      "role": "input",
+      "sha256": "c5bcf413332bcf5f16b137df2e28c3ba0dea0c1386b0b5ce247ac3bee90aeaaa",
+      "size": 382
+    },
+    {
+      "path": "accepted-fragment.json",
+      "locator": "material_7a0818b15255417c8d11a4ba9a7e1f48/2",
+      "role": "artifact",
+      "sha256": "dd92d2dfd0c6b25025c114cef902868ce7d6bc6cc43924e99712000f6565b93e",
+      "size": 494
+    },
+    {
+      "path": "requirements.txt",
+      "locator": "material_7a0818b15255417c8d11a4ba9a7e1f48/3",
+      "role": "feedback",
+      "sha256": "beef0a78b377dfdb317c591c44ce0d9c209829992b92de0093faf0cb909ede44",
+      "size": 223
+    },
+    {
+      "path": "recipes/recipe_9ee8313e2d9848debb52342aa885899d/version_2dd372ee938644d4b6b039da2754d006/RECIPE.md",
+      "locator": "material_7a0818b15255417c8d11a4ba9a7e1f48/4",
+      "role": "recipe",
+      "sha256": "fdcc0fd356e51ed3e295a1970c595eee983b37626937ebde962aa0cc59571810",
+      "size": 4582
+    }
+  ]
+}

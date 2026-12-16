@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "object_type": "document",
+  "document": {
+    "updated_at": "2026-12-14T03:14:23.371939+00:00",
+    "thread_id": "document:9516d7ff-0c52-473a-8554-7350ecbc52c7",
+    "status": "queued",
+    "extraction_status": "not_started",
+    "document_id": "9516d7ff-0c52-473a-8554-7350ecbc52c7"
+  }
+}

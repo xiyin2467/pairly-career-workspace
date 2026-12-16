@@ -1,0 +1,37 @@
+{
+  "tool": "recall_feedback",
+  "args": {
+    "items": [
+      {
+        "recall_id": "b2b407eb-4a76-42b0-8e3a-1641e54477f3",
+        "uuid": "c7b97c3b-eacd-408c-955e-43950e6d9461",
+        "verdict": "used"
+      },
+      {
+        "recall_id": "4419506d-866e-48b2-ba41-61746fe71f51",
+        "uuid": "3157c20e-754a-43c2-bed4-9f5cc584da7d",
+        "verdict": "used"
+      },
+      {
+        "recall_id": "41c9b79e-4c22-4cd8-b52f-dcd6e15bb959",
+        "uuid": "2ae8850c-ab11-4a92-9120-05f8073575e8",
+        "verdict": "used"
+      },
+      {
+        "recall_id": "773b4726-c555-47b1-ba01-81586593c7a4",
+        "uuid": "bd087eaf-2028-48c4-ba57-dbeaa7bc75fb",
+        "verdict": "used"
+      },
+      {
+        "recall_id": "eda2a9dd-0a46-434b-af12-e7be1e6480ac",
+        "uuid": "a5ec3781-153f-4a69-837e-946576e5c762",
+        "verdict": "used"
+      },
+      {
+        "recall_id": "5651f9f6-09a3-43d7-ae95-afbeb73fe9f7",
+        "uuid": "7400109d-b7ed-4be0-b35c-700b979565a9",
+        "verdict": "used"
+      }
+    ]
+  }
+}
